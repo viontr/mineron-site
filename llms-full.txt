@@ -116,7 +116,7 @@ You can start with a single command and learn the rest as you go. The same guide
 
 Your miner digs on its own, even while you are away. The blocks pile up in your storage.
 
-1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.
+1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them. The **Where to?** menu is at the bottom of every page and lists the pages related to it, with **All places** at the end.
 2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.
 3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.
 4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.
@@ -591,7 +591,7 @@ Başlamak için tek komut yeter, gerisini oynadıkça öğrenirsin. Aynı rehber
 
 Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.
 
-1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.
+1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır. **Nereye gidelim?** menüsü her sayfanın altında durur, o sayfayla ilgili yerleri gösterir. En sonundaki **Bütün yerler** hepsini açar.
 2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.
 3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.
 4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.
