@@ -1,46 +1,72 @@
 // Sayfaları üretir: node build.mjs. Metinler burada, .html dosyaları elle değiştirilmez.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { art, edge } from './art.mjs';
+import { llms } from './llms.mjs';
 
 const SITE = 'https://mineron.vion.tr';
 const SUPPORT = 'https://discord.gg/bF3w5rBbpp';
-const INVITE = 'https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands'.replaceAll('&', '&amp;');
-const UPDATED = { en: '27 December 2026', tr: '27 Aralık 2026' };
+const INVITE = 'https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands';
+const UPDATED = '2026-12-27'; // Koşullar ve Gizlilik: sayfada yazan tarih
+const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
 
 const UI = {
     en: {
-        other: 'Türkçe', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', support: 'Support server', invite: 'Add to Discord',
+        other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', faqLink: 'FAQ', support: 'Support server', invite: 'Add to Discord',
         terms: 'Terms of Service', privacy: 'Privacy Policy',
+        title: 'Mineron: Idle Mining Game Bot for Discord',
+        description: 'Free idle mining game bot for Discord. Your miner digs while you are away. Sell blocks, hunt 49 animals, go fishing and beat bosses with your clan.',
         lead: 'An idle mining game for Discord',
-        homeText: 'Your miner keeps digging while you are away. Come back, sell the blocks and go deeper.',
+        homeText: 'Mineron is a free Discord bot with a mining game you play on your own server. Your miner keeps digging while you are away. Come back, sell the blocks and go deeper.',
         tryIt: 'Try it: sell the blocks or dig some more.',
         game: { player: 'Miner', place: 'Overworld', digs: 'Digs', perMinute: 'min', pickaxe: 'Stone Pickaxe', storage: 'Barrel', level: 'Lvl', sell: 'Sell', upgrade: 'Upgrade', mine: 'Mine', hunt: 'Hunt', fish: 'Fish', garden: 'Garden', clan: 'Clan' },
-        gear: ['Dig, sell, upgrade', 'A better pickaxe digs faster, and a bigger storage lets you stay away longer. Crates, daily quests and boosters help you along the way.'],
+        gear: ['Dig, sell, upgrade', 'A better pickaxe digs faster, and a bigger storage lets you stay away longer. There are 9 dimensions to reach, and the ores in each new one are worth more. Crates, daily quests and boosters help you along the way.'],
         side: ['While your miner works', [
-            ['Go hunting', 'Catch animals with `/hunt`. Each one gives a small bonus that stays forever.'],
+            ['Go hunting', 'There are 49 animals to catch with `/hunt`. Each one gives a small bonus that stays forever.'],
             ['Go fishing', 'What you catch with `/fish` is sold right away. Sometimes you pull up a treasure too.'],
             ['Grow a garden', 'Plant flowers with `/flower`. They never wither, so harvest whenever you like.'],
         ]],
         clan: ['Beat the boss with your clan', 'Start a clan or join one with `/clan view`. Every hunt and every fish hits the weekly boss, and everyone who hit it gets a reward when it falls. You also share a farm, where you grow crops together.'],
         again: ['Start over, come back stronger', 'A rebirth resets your money and gear, but you sell for more forever. Later, prestige brings tokens for new upgrades.'],
+        faq: ['Frequently asked questions', [
+            ['How do I add Mineron to my Discord server?', 'Press **Add to Discord**, choose your server and confirm. You need the Manage Server permission there. Then type `/play` in a channel and your camp opens.'],
+            ['Is Mineron free?', 'Yes. Nothing in it costs real money. You earn everything by playing, even VIP.'],
+            ['Does my miner work while I am offline?', 'Yes. It digs until your storage is full, then it waits for you to sell. A bigger storage lets you stay away longer.'],
+            ['Is my progress the same on every server?', 'Yes. It belongs to your Discord account, so you continue from the same place on every server that has Mineron.'],
+            ['Can Mineron read our messages?', 'No. It works with slash commands and buttons, and doesn\'t ask Discord for access to your messages. It needs four permissions: view channels, send messages, embed links and use external emojis.'],
+            ['Do I need Minecraft to play?', 'No. You play Mineron entirely in Discord, on a computer or a phone. There is nothing to install.'],
+            ['Which languages does it speak?', 'English and Turkish. If your Discord is in Turkish, Mineron speaks Turkish. In every other language you see English.'],
+            ['Can I turn the betting games off?', 'Yes. An admin can turn off slot, coin flip and blackjack for the whole server with `/gambling`. They only use the money in the game.'],
+        ]],
         last: 'Add Mineron to your server and type `/play` to start.',
         mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
     },
     tr: {
-        other: 'English', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
+        other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', faqLink: 'Sorular', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
         terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
+        title: 'Mineron: Türkçe Discord Madencilik Oyunu Botu',
+        description: 'Discord için ücretsiz madencilik oyunu botu. Madencin sen yokken de kazar. Blokları sat, 49 hayvanı avla, balık tut, klanınla boss\'ları yen.',
         lead: 'Discord\'da oynanan bir madencilik oyunu',
-        homeText: 'Madencin sen yokken de kazmaya devam eder. Döndüğünde blokları satar, daha derine inersin.',
+        homeText: 'Mineron, sunucuna ekleyip oynayabileceğin ücretsiz bir Discord oyun botu. Madencin sen yokken de kazmaya devam eder. Döndüğünde blokları satar, daha derine inersin.',
         tryIt: 'Dene: blokları sat veya biraz daha kaz.',
         game: { player: 'Madenci', place: 'Üst Dünya', digs: 'Kazı', perMinute: 'dk', pickaxe: 'Taş Kazma', storage: 'Varil', level: 'Sv.', sell: 'Sat', upgrade: 'Yükselt', mine: 'Kaz', hunt: 'Avlan', fish: 'Balık', garden: 'Bahçe', clan: 'Klan' },
-        gear: ['Kaz, sat, geliştir', 'Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre uzak kalabilirsin. Kasalar, günlük görevler ve güçlendirmeler de sana yardım eder.'],
+        gear: ['Kaz, sat, geliştir', 'Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre uzak kalabilirsin. Açılacak 9 boyut var, her yenisinin madenleri daha değerli. Kasalar, günlük görevler ve güçlendirmeler de sana yardım eder.'],
         side: ['Madencin çalışırken', [
-            ['Ava çık', '`/hunt` ile hayvan yakala. Her biri sana hiç gitmeyen küçük bir bonus verir.'],
+            ['Ava çık', '`/hunt` ile yakalayabileceğin 49 hayvan var. Her biri sana hiç gitmeyen küçük bir bonus verir.'],
             ['Balık tut', '`/fish` ile tuttuğun balık hemen satılır. Bazen oltaya hazine de takılır.'],
             ['Bahçe yetiştir', '`/flower` ile çiçek ek. Çiçekler solmaz, istediğin zaman toplarsın.'],
         ]],
         clan: ['Klanınla boss\'u yen', '`/clan view` ile klan kur veya birine katıl. Her av ve her balık haftalık boss\'a vurur, boss yenilince vuran herkes ödül alır. Ortak tarlanızda birlikte ürün de yetiştirirsiniz.'],
         again: ['Baştan başla, daha güçlü dön', 'Rebirth paranı ve ekipmanını sıfırlar ama bundan sonra her şeyi daha pahalıya satarsın. İlerledikçe prestij açılır, jetonlarıyla yeni yükseltmeler alırsın.'],
+        faq: ['Sık sorulan sorular', [
+            ['Mineron\'u sunucuma nasıl eklerim?', '**Discord\'a ekle** düğmesine bas, sunucunu seç ve onayla. O sunucuda Sunucuyu Yönet iznin olmalı. Sonra bir kanala `/play` yaz, kampın açılır.'],
+            ['Mineron ücretsiz mi?', 'Evet. Gerçek parayla satılan hiçbir şey yok. VIP dahil her şeyi oynayarak kazanırsın.'],
+            ['Madencim ben yokken de çalışır mı?', 'Evet. Depon dolana kadar kazar, sonra satmanı bekler. Depon büyüdükçe daha uzun süre uzak kalabilirsin.'],
+            ['İlerlemem her sunucuda aynı mı?', 'Evet. İlerlemen Discord hesabına bağlı, Mineron\'un olduğu her sunucuda kaldığın yerden devam edersin.'],
+            ['Mineron mesajlarımızı okuyabilir mi?', 'Hayır. Komutlar ve düğmelerle çalışır, Discord\'dan mesajlarına erişim istemez. Dört izin yeter: kanalları görmek, mesaj göndermek, bağlantı yerleştirmek ve harici emoji kullanmak.'],
+            ['Oynamak için Minecraft gerekir mi?', 'Hayır. Mineron baştan sona Discord\'da oynanır, bilgisayardan da telefondan da. Bir şey indirmen gerekmez.'],
+            ['Mineron Türkçe mi?', 'Evet. Discord\'un Türkçeyse Mineron da Türkçe konuşur, başka bir dildeyse İngilizce. Komut adları her zaman İngilizcedir.'],
+            ['Bahis oyunları kapatılabilir mi?', 'Evet. Bir yönetici `/gambling` ile slot, yazı tura ve blackjack\'i bütün sunucuda kapatabilir. Bu oyunlarda da yalnızca oyundaki para kullanılır.'],
+        ]],
         last: 'Mineron\'u sunucuna ekle, başlamak için `/play` yaz.',
         mojang: 'Mineron resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur.',
     },
@@ -249,9 +275,12 @@ const html = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
     .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>');
 const list = (items) => `<ul>${items.map((item) => `<li>${html(item)}</li>`).join('')}</ul>`;
 const block = (part) => (Array.isArray(part) ? list(part) : `<p>${html(part)}</p>`);
+const attr = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+const plain = (text) => text.replace(/\*\*(.+?)\*\*/g, '$1').replace(/`(.+?)`/g, '$1');
+const dateOf = (locale) => new Date(UPDATED).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const pathOf = (locale, page) => `/${locale === 'tr' ? 'tr/' : ''}${page === 'index' ? '' : page}`;
 
-const layout = (locale, page, { title, description, body }) => {
+const layout = (locale, page, { title, description, body, data }) => {
     const t = UI[locale];
     const other = locale === 'en' ? 'tr' : 'en';
     const link = (name, label) => (name === page ? `<span aria-current="page">${label}</span>` : `<a href="${pathOf(locale, name)}">${label}</a>`);
@@ -261,27 +290,36 @@ const layout = (locale, page, { title, description, body }) => {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="${description}">
+<meta name="description" content="${attr(description)}">
 <meta name="theme-color" content="#0a1028">
-<meta property="og:title" content="${title}">
-<meta property="og:description" content="${description}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mineron">
+<meta property="og:locale" content="${locale === 'tr' ? 'tr_TR' : 'en_US'}">
+<meta property="og:title" content="${attr(title)}">
+<meta property="og:description" content="${attr(description)}">
 <meta property="og:image" content="${SITE}/banner.png">
+<meta property="og:image:width" content="1360">
+<meta property="og:image:height" content="480">
+<meta property="og:image:alt" content="${attr(UI[locale].bannerAlt)}">
 <meta property="og:url" content="${SITE}${pathOf(locale, page)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 <link rel="alternate" hreflang="en" href="${SITE}${pathOf('en', page)}">
 <link rel="alternate" hreflang="tr" href="${SITE}${pathOf('tr', page)}">
-<link rel="icon" href="/icon.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="alternate" hreflang="x-default" href="${SITE}${pathOf('en', page)}">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<link rel="stylesheet" href="/style.css">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
 </head>
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
-<a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="Mineron"></a>
-<nav class="wrap">${link('index', t.home)}${link('terms', t.terms)}${link('privacy', t.privacy)}<a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a></nav>
+<a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="${attr(page === 'index' ? t.bannerAlt : t.home)}" fetchpriority="high"></a>
+<nav class="wrap">${link('index', t.home)}<a href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
 </header>
 ${body}
 <footer class="wrap">
-<p><a href="${SUPPORT}">${t.support}</a></p>
+<nav>${link('terms', t.terms)}${link('privacy', t.privacy)}<a href="${SUPPORT}">${t.support}</a><a href="/llms.txt">llms.txt</a></nav>
 <p>${t.mojang}</p>
 </footer>
 </body>
@@ -294,10 +332,10 @@ const doc = (locale, page) => {
     const { intro, short, sections } = PAGES[page][locale];
     return layout(locale, page, {
         title: `${t[page]} · Mineron`,
-        description: intro.replaceAll('"', '&quot;'),
+        description: intro,
         body: `<main class="wrap">
 <h1>${t[page]}</h1>
-<p class="date">${t.updated}: ${UPDATED[locale]}</p>
+<p class="date">${t.updated}: ${dateOf(locale)}</p>
 <p class="intro">${html(intro)}</p>
 <section class="short"><h2>${t.short}</h2>${list(short)}</section>
 <div class="columns">
@@ -329,18 +367,39 @@ const gameCard = ({ game: g, tryIt }) => {
 </div>`;
 };
 
+// Arama motorlarının okuduğu özet (schema.org). Sayfada yazmayan bir şey söylemez.
+const homeData = (locale) => {
+    const t = UI[locale];
+    const url = SITE + pathOf(locale, 'index');
+    return {
+        '@context': 'https://schema.org',
+        '@graph': [
+            { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'Mineron', url: `${SITE}/`, inLanguage: ['en', 'tr'] },
+            {
+                '@type': ['VideoGame', 'SoftwareApplication'], '@id': `${SITE}/#game`, name: 'Mineron', url, description: t.description,
+                image: `${SITE}/banner.png`, installUrl: INVITE, applicationCategory: 'GameApplication', operatingSystem: 'Discord', gamePlatform: 'Discord',
+                genre: ['Idle game', 'Mining game'], inLanguage: ['en', 'tr'], isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+            },
+            { '@type': 'FAQPage', '@id': `${url}#faq`, inLanguage: locale, mainEntity: t.faq[1].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: plain(text) } })) },
+        ],
+    };
+};
+
 const home = (locale) => {
     const t = UI[locale];
-    const actions = `<p class="actions"><a class="main" href="${INVITE}">${t.invite}</a><a href="${SUPPORT}">${t.support}</a></p>`;
+    const actions = `<p class="actions"><a class="main" href="${attr(INVITE)}">${t.invite}</a><a href="${SUPPORT}">${t.support}</a></p>`;
     const [sideTitle, sides] = t.side;
+    const [faqTitle, questions] = t.faq;
     return layout(locale, 'index', {
-        title: 'Mineron',
-        description: t.homeText,
+        title: t.title,
+        description: t.description,
+        data: homeData(locale),
         body: `<main>
 <section class="wrap start"><div><h1>${html(t.lead)}</h1><p class="intro">${html(t.homeText)}</p>${actions}</div>${gameCard(t)}</section>
 <section class="layer stone" id="gear">${edge('gear')}<div class="wrap pair">${art('pickaxe')}<div><h2>${html(t.gear[0])}</h2><p>${html(t.gear[1])}</p></div></div></section>
 <section class="layer moss" id="side">${edge('side')}<div class="wrap"><h2>${html(sideTitle)}</h2><div class="three">${['paw', 'fish', 'flower'].map((name, i) => `<div>${art(name)}<h3>${html(sides[i][0])}</h3><p>${html(sides[i][1])}</p></div>`).join('')}</div></div></section>
 <section class="layer magma" id="clan">${edge('clan')}<div class="wrap pair turn">${art('boss')}<div><h2>${html(t.clan[0])}</h2><p>${html(t.clan[1])}</p></div></div></section>
+<section class="layer deep" id="faq">${edge('faq')}<div class="wrap"><h2>${html(faqTitle)}</h2><div class="faq">${questions.map(([question, answer]) => `<div><h3>${html(question)}</h3><p>${html(answer)}</p></div>`).join('')}</div></div></section>
 <section class="layer core" id="again">${edge('again')}<div class="wrap pair">${art('crystal')}<div><h2>${html(t.again[0])}</h2><p>${html(t.again[1])}</p><p>${html(t.last)}</p>${actions}</div></div></section>
 </main>
 <script src="/card.js"></script>`,
@@ -352,6 +411,13 @@ for (const [locale, dir] of [['en', ''], ['tr', 'tr/']]) {
     writeFileSync(`${dir}index.html`, home(locale));
     for (const page of Object.keys(PAGES)) writeFileSync(`${dir}${page}.html`, doc(locale, page));
 }
+for (const [name, text] of Object.entries(llms({ site: SITE, support: SUPPORT, invite: INVITE, ui: UI, pages: PAGES, dateOf }))) writeFileSync(name, text);
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${['index', ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `<url><loc>${SITE}${pathOf(locale, page)}</loc><lastmod>${page === 'index' ? HOME_UPDATED : UPDATED}</lastmod>${[['en', 'en'], ['tr', 'tr'], ['x-default', 'en']].map(([lang, to]) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${SITE}${pathOf(to, page)}"/>`).join('')}</url>`)).join('\n')}
+</urlset>
+`);
 for (const page of Object.keys(PAGES)) {
     const [en, tr] = ['en', 'tr'].map((locale) => PAGES[page][locale].sections);
     console.log(page, en.length, tr.length, en.every(([, parts], i) => JSON.stringify(parts.map((p) => (Array.isArray(p) ? p.length : 0))) === JSON.stringify(tr[i][1].map((p) => (Array.isArray(p) ? p.length : 0)))) ? 'iki dil aynı yapıda' : 'YAPI FARKLI');

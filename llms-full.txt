@@ -1,0 +1,447 @@
+# Mineron
+
+> Mineron is a free idle mining game bot for Discord. Your miner keeps digging while you are away. You come back, sell the blocks, upgrade your gear, hunt, fish, grow a garden and beat bosses with your clan. It speaks English and Turkish.
+
+## Key facts
+
+- Type: Discord bot, an idle (incremental) game with its own in-game economy
+- Price: free. Nothing in it is sold for real money, VIP is earned by playing
+- How to start: [add Mineron to a server](https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands) and type `/play`. You need the Manage Server permission to add it
+- How it is played: slash commands, and mostly the buttons on one panel. It works on computers and phones, with nothing to install
+- Offline progress: the miner digs until the storage is full, then waits for you to sell
+- Progress: one profile per Discord account, the same on every server that has Mineron
+- Content: 9 dimensions, 49 animals, 8 branches, 14 talismans, 14 crystals, fishing, a garden, daily quests, crates, rebirth and prestige
+- Playing together: clans with weekly bosses and a shared farm, a world boss, parties, partners, a weekly race, event weeks and leaderboards
+- Languages: Turkish when your Discord is in Turkish, English in every other language. Command names are always in English
+- Permissions: view channels, send messages, embed links and use external emojis. It can't read messages
+- Betting games: slot, coin flip and blackjack use only the money in the game. Admins can turn them off with `/gambling`
+- Mineron is not an official Minecraft product, and you don't need Minecraft to play
+
+## Good fit
+
+- Servers that want a game members can play in short visits during the day
+- Players who like idle games, collecting, clans and leaderboards
+- Turkish-speaking servers: the whole game is in Turkish too
+
+## Not a good fit
+
+- Servers that want their own currency, shop or prices: the economy is the same everywhere
+- Servers that want text commands with a prefix: Mineron only has slash commands
+
+## Main commands
+
+- `/play`: opens your camp, where you sell, dig, upgrade and reach every page
+- `/guide`: explains the whole game
+- `/hunt`, `/fish`, `/flower`: hunting, fishing and the garden
+- `/clan view`: your clan, or a list of clans to join
+- `/quest`: your daily quests
+- `/daily`: a free crate every day
+- `/event`: event weeks and special days
+- `/top`: leaderboards
+- `/help`: every command
+
+Support server: https://discord.gg/bF3w5rBbpp
+
+---
+
+# An idle mining game for Discord
+
+Source: https://mineron.vion.tr/
+
+Mineron is a free Discord bot with a mining game you play on your own server. Your miner keeps digging while you are away. Come back, sell the blocks and go deeper.
+
+## Dig, sell, upgrade
+
+A better pickaxe digs faster, and a bigger storage lets you stay away longer. There are 9 dimensions to reach, and the ores in each new one are worth more. Crates, daily quests and boosters help you along the way.
+
+## While your miner works
+
+- Go hunting: There are 49 animals to catch with `/hunt`. Each one gives a small bonus that stays forever.
+- Go fishing: What you catch with `/fish` is sold right away. Sometimes you pull up a treasure too.
+- Grow a garden: Plant flowers with `/flower`. They never wither, so harvest whenever you like.
+
+## Beat the boss with your clan
+
+Start a clan or join one with `/clan view`. Every hunt and every fish hits the weekly boss, and everyone who hit it gets a reward when it falls. You also share a farm, where you grow crops together.
+
+## Start over, come back stronger
+
+A rebirth resets your money and gear, but you sell for more forever. Later, prestige brings tokens for new upgrades.
+
+Add Mineron to your server and type `/play` to start.
+
+## Frequently asked questions
+
+### How do I add Mineron to my Discord server?
+
+Press **Add to Discord**, choose your server and confirm. You need the Manage Server permission there. Then type `/play` in a channel and your camp opens.
+
+### Is Mineron free?
+
+Yes. Nothing in it costs real money. You earn everything by playing, even VIP.
+
+### Does my miner work while I am offline?
+
+Yes. It digs until your storage is full, then it waits for you to sell. A bigger storage lets you stay away longer.
+
+### Is my progress the same on every server?
+
+Yes. It belongs to your Discord account, so you continue from the same place on every server that has Mineron.
+
+### Can Mineron read our messages?
+
+No. It works with slash commands and buttons, and doesn't ask Discord for access to your messages. It needs four permissions: view channels, send messages, embed links and use external emojis.
+
+### Do I need Minecraft to play?
+
+No. You play Mineron entirely in Discord, on a computer or a phone. There is nothing to install.
+
+### Which languages does it speak?
+
+English and Turkish. If your Discord is in Turkish, Mineron speaks Turkish. In every other language you see English.
+
+### Can I turn the betting games off?
+
+Yes. An admin can turn off slot, coin flip and blackjack for the whole server with `/gambling`. They only use the money in the game.
+
+---
+
+# Privacy Policy
+
+Source: https://mineron.vion.tr/privacy
+Last updated: 27 December 2026
+
+Mineron is a game bot on Discord. This page explains what we store when you play, why we need it and how you can delete it.
+
+## In short
+
+- We store your Discord ID, your display name and your progress in the game.
+- Mineron can't read the messages in your server. It only receives the commands, buttons and forms you use.
+- We don't sell your data or use it for ads.
+- You can delete your profile at any time with `/deleteprofile`.
+
+## What we store
+
+- **Your Discord ID and display name.** The ID tells us which profile is yours. The name is what other players see.
+- **Your progress.** Money, levels, items, settings, race and event results, how long you have played and when you last did.
+- **What you do with others.** Your clan, party, partner and event teammate, and any invites and applications that are waiting.
+- **Notifications, if you turn them on.** What you want to hear about and the language we write to you in.
+- **Server settings.** When an admin uses `/gambling`, we store the server's ID and whether the betting games are on.
+- **Error records.** When something breaks, our server writes down what went wrong. The record can include a command name or a Discord ID. Newer records push out the old ones.
+
+## What we don't store
+
+Mineron doesn't ask Discord for access to your messages. Discord doesn't share your email address, password or IP address with Mineron. Nothing in Mineron costs real money, so we have no payment details either.
+
+Your profile picture appears on your cards, but it comes straight from Discord and we don't keep a copy.
+
+## Why we need it
+
+We use this data to run the game: to keep your progress, show the leaderboards, send the notifications you asked for and give out rank roles on our own server. We also use it to fix bugs and stop cheating.
+
+## Who can see it
+
+- **Other players.** Your display name, picture and progress appear on leaderboards, in clans and parties, and on your profile, which anyone can open with `/profile`. They are the same on every server that has Mineron.
+- **The Mineron team.** Only we can reach the database. It runs on a server we rent from a hosting company.
+- **Discord.** What you do on Discord also falls under [Discord's Privacy Policy](https://discord.com/privacy).
+
+We don't give your data to anyone else unless the law requires it.
+
+## How long we keep it
+
+We keep your profile until you delete it, so your progress is still there when you come back after a long break. A clan is deleted when its last member leaves, and parties end on their own.
+
+After you delete your profile, a copy can stay in an older backup until we delete that backup. We only use backups to recover from a failure.
+
+## Deleting your data
+
+Use `/deleteprofile` in any server that has Mineron. It deletes your profile, your race and event records, and takes you out of your clan, party and partnership. This can't be undone.
+
+Your ID or name can stay in a few records you shared with others, such as the event result of an old teammate. Write to us and we will remove those too.
+
+You can also ask us for a copy of your data or have something corrected. We answer within 30 days.
+
+Removing Mineron from a server doesn't delete the profiles of the people who play there. If you want the server's own settings deleted, write to us.
+
+## Age
+
+You must be old enough to use Discord in your country, which means at least 13. If we learn that a player is younger, we delete their profile.
+
+## Changes to this page
+
+When we change what we store, we update this page and the date at the top. We announce important changes on our support server.
+
+## Contact
+
+For questions and requests about your data, write to us on the [Mineron support server](https://discord.gg/bF3w5rBbpp).
+
+---
+
+# Terms of Service
+
+Source: https://mineron.vion.tr/terms
+Last updated: 27 December 2026
+
+These terms apply when you play Mineron or add it to your Discord server. By using Mineron you accept them. If you don't agree with them, please don't use the bot.
+
+## In short
+
+- Mineron is free. Everything in it is earned by playing and has no value in real money.
+- Play fair: no macros, self-bots, scripts or abuse of bugs.
+- The game can change, stop working for a while or close.
+- You can leave at any time and delete your profile with `/deleteprofile`.
+
+## Who can play
+
+You must be old enough to use Discord in your country, which means at least 13. Discord's [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines) also apply while you play.
+
+## Money and items in the game
+
+Money, crowns, crates, VIP and everything else in Mineron exist only in the game. They have no value in real money and can't be exchanged for it. We don't sell them, and you may not buy or sell them for real money either.
+
+The betting games use only money from the game, so you can't win or lose anything real. Server admins can turn them off with `/gambling`.
+
+## Fair play
+
+You may not:
+
+- play with macros, self-bots, scripts or other automation,
+- use a bug to get ahead instead of reporting it,
+- sell or buy accounts, items or progress for real money,
+- try to break, overload or get into Mineron or its server.
+
+## Names and texts you write
+
+Other players see your display name and the name you give your clan. Don't use insults, hate speech, sexual content, ads or someone else's personal information in them. We can change or remove names that break this rule.
+
+## If you break these terms
+
+We can take back what you gained unfairly, reset your profile or stop you or your server from using Mineron. If you think we made a mistake, tell us on the support server and we will look at it again.
+
+## If you add Mineron to a server
+
+You decide which permissions the bot gets and in which channels it works. You can remove it whenever you want.
+
+## Changes and outages
+
+We keep working on Mineron, so prices, chances, rewards and rules in the game can change. The bot can be offline for a while, and one day we may close it.
+
+We try to protect your progress but can't promise that it will never be lost. Mineron is provided as it is, without any guarantee. As far as the law allows, we are not responsible for losses that come from using it. Your legal rights as a consumer stay the same.
+
+## Leaving
+
+You can stop playing at any time. `/deleteprofile` deletes your profile. The [Privacy Policy](https://mineron.vion.tr/privacy) explains what we store.
+
+## Other companies
+
+Mineron is an independent project. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. It is not made or endorsed by Discord.
+
+## Changes to these terms
+
+When we change these terms, we update this page and the date at the top. We announce important changes on our support server. If you keep playing after a change, you accept the new terms.
+
+## Contact
+
+If you have a question, write to us on the [Mineron support server](https://discord.gg/bF3w5rBbpp).
+
+---
+
+# Discord'da oynanan bir madencilik oyunu
+
+Kaynak: https://mineron.vion.tr/tr/
+
+Mineron, sunucuna ekleyip oynayabileceğin ücretsiz bir Discord oyun botu. Madencin sen yokken de kazmaya devam eder. Döndüğünde blokları satar, daha derine inersin.
+
+## Kaz, sat, geliştir
+
+Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre uzak kalabilirsin. Açılacak 9 boyut var, her yenisinin madenleri daha değerli. Kasalar, günlük görevler ve güçlendirmeler de sana yardım eder.
+
+## Madencin çalışırken
+
+- Ava çık: `/hunt` ile yakalayabileceğin 49 hayvan var. Her biri sana hiç gitmeyen küçük bir bonus verir.
+- Balık tut: `/fish` ile tuttuğun balık hemen satılır. Bazen oltaya hazine de takılır.
+- Bahçe yetiştir: `/flower` ile çiçek ek. Çiçekler solmaz, istediğin zaman toplarsın.
+
+## Klanınla boss'u yen
+
+`/clan view` ile klan kur veya birine katıl. Her av ve her balık haftalık boss'a vurur, boss yenilince vuran herkes ödül alır. Ortak tarlanızda birlikte ürün de yetiştirirsiniz.
+
+## Baştan başla, daha güçlü dön
+
+Rebirth paranı ve ekipmanını sıfırlar ama bundan sonra her şeyi daha pahalıya satarsın. İlerledikçe prestij açılır, jetonlarıyla yeni yükseltmeler alırsın.
+
+Mineron'u sunucuna ekle, başlamak için `/play` yaz.
+
+## Sık sorulan sorular
+
+### Mineron'u sunucuma nasıl eklerim?
+
+**Discord'a ekle** düğmesine bas, sunucunu seç ve onayla. O sunucuda Sunucuyu Yönet iznin olmalı. Sonra bir kanala `/play` yaz, kampın açılır.
+
+### Mineron ücretsiz mi?
+
+Evet. Gerçek parayla satılan hiçbir şey yok. VIP dahil her şeyi oynayarak kazanırsın.
+
+### Madencim ben yokken de çalışır mı?
+
+Evet. Depon dolana kadar kazar, sonra satmanı bekler. Depon büyüdükçe daha uzun süre uzak kalabilirsin.
+
+### İlerlemem her sunucuda aynı mı?
+
+Evet. İlerlemen Discord hesabına bağlı, Mineron'un olduğu her sunucuda kaldığın yerden devam edersin.
+
+### Mineron mesajlarımızı okuyabilir mi?
+
+Hayır. Komutlar ve düğmelerle çalışır, Discord'dan mesajlarına erişim istemez. Dört izin yeter: kanalları görmek, mesaj göndermek, bağlantı yerleştirmek ve harici emoji kullanmak.
+
+### Oynamak için Minecraft gerekir mi?
+
+Hayır. Mineron baştan sona Discord'da oynanır, bilgisayardan da telefondan da. Bir şey indirmen gerekmez.
+
+### Mineron Türkçe mi?
+
+Evet. Discord'un Türkçeyse Mineron da Türkçe konuşur, başka bir dildeyse İngilizce. Komut adları her zaman İngilizcedir.
+
+### Bahis oyunları kapatılabilir mi?
+
+Evet. Bir yönetici `/gambling` ile slot, yazı tura ve blackjack'i bütün sunucuda kapatabilir. Bu oyunlarda da yalnızca oyundaki para kullanılır.
+
+---
+
+# Gizlilik Politikası
+
+Kaynak: https://mineron.vion.tr/tr/privacy
+Son güncelleme: 27 Aralık 2026
+
+Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri sakladığımızı, bunlara neden ihtiyacımız olduğunu ve nasıl silebileceğini anlatıyoruz.
+
+## Kısaca
+
+- Discord ID'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.
+- Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.
+- Verilerini satmıyoruz, reklam için de kullanmıyoruz.
+- Profilini istediğin zaman `/deleteprofile` ile silebilirsin.
+
+## Neleri saklıyoruz
+
+- **Discord ID'n ve görünen adın.** ID, hangi profilin sana ait olduğunu gösterir. Öbür oyuncular adını görür.
+- **İlerlemen.** Paran, seviyelerin, eşyaların, ayarların, yarış ve etkinlik sonuçların, ne kadar oynadığın ve en son ne zaman oynadığın.
+- **Başkalarıyla yaptıkların.** Klanın, partin, partnerin, etkinlikteki takım arkadaşın, bekleyen davetlerin ve başvuruların.
+- **Açtıysan bildirimlerin.** Nelerden haber almak istediğin ve sana hangi dilde yazacağımız.
+- **Sunucu ayarları.** Bir yönetici `/gambling` kullanınca sunucunun ID'sini ve bahis oyunlarının açık olup olmadığını saklarız.
+- **Hata kayıtları.** Bir şey bozulduğunda sunucumuz neyin ters gittiğini yazar. Kayıtta komutun adı veya bir Discord ID'si bulunabilir. Yeni kayıtlar geldikçe eskiler silinir.
+
+## Neleri saklamıyoruz
+
+Mineron, Discord'dan mesajlarına erişim istemez. Discord da e-posta adresini, şifreni ve IP adresini Mineron'la paylaşmaz. Mineron'da gerçek parayla satılan bir şey olmadığı için ödeme bilgin de bizde yok.
+
+Kartlarında görünen profil resmin Discord'dan gelir, kopyasını tutmayız.
+
+## Neden ihtiyacımız var
+
+Bu verileri oyunu çalıştırmak için kullanıyoruz: ilerlemeni korumak, sıralamaları göstermek, istediğin bildirimleri göndermek ve kendi sunucumuzda rütbe rollerini vermek. Hataları düzeltirken ve hileyi önlerken de bunlara bakarız.
+
+## Kimler görebilir
+
+- **Öbür oyuncular.** Görünen adın, resmin ve ilerlemen sıralamalarda, klanlarda, partilerde ve profilinde görünür. Profilini herkes `/profile` ile açabilir. Bunlar Mineron'un olduğu her sunucuda aynıdır.
+- **Mineron ekibi.** Veri tabanına yalnızca biz ulaşabiliriz. Bir barındırma şirketinden kiraladığımız sunucuda durur.
+- **Discord.** Discord'da yaptıkların [Discord'un Gizlilik Politikası](https://discord.com/privacy) kapsamına da girer.
+
+Yasa zorunlu tutmadıkça verilerini başka kimseye vermeyiz.
+
+## Ne kadar süre saklıyoruz
+
+Profilini sen silene kadar saklarız. Böylece uzun bir aradan sonra döndüğünde ilerlemeni yerinde bulursun. Son üyesi ayrılan klan silinir, partiler de kendiliğinden biter.
+
+Profilini sildikten sonra eski bir yedekte kopyası kalabilir, o yedeği sildiğimizde o da gider. Yedekleri yalnızca bir arızadan sonra oyunu geri getirmek için kullanırız.
+
+## Verilerini silmek
+
+Mineron'un olduğu herhangi bir sunucuda `/deleteprofile` yaz. Profilin, yarış ve etkinlik kayıtların silinir. Klanından ve partinden çıkarsın, partnerliğin de biter. Bu işlem geri alınamaz.
+
+Başkalarıyla ortak birkaç kayıtta ID'n veya adın kalabilir. Eski takım arkadaşının etkinlik sonucu buna örnek. Bize yazarsan onları da sileriz.
+
+Verilerinin bir kopyasını veya yanlış bir bilginin düzeltilmesini de isteyebilirsin. 30 gün içinde cevap veririz.
+
+Mineron'u bir sunucudan çıkarmak, orada oynayanların profillerini silmez. Sunucunun kendi ayarlarının silinmesini istersen bize yaz.
+
+## Yaş sınırı
+
+Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Daha küçük olduğunu öğrendiğimiz oyuncuların profilini sileriz.
+
+## Bu sayfadaki değişiklikler
+
+Sakladıklarımız değişince bu sayfayı ve üstteki tarihi güncelleriz. Önemli değişiklikleri destek sunucumuzda duyururuz.
+
+## İletişim
+
+Verilerinle ilgili soruların ve isteklerin için bize [Mineron destek sunucusundan](https://discord.gg/bF3w5rBbpp) yazabilirsin.
+
+---
+
+# Hizmet Koşulları
+
+Kaynak: https://mineron.vion.tr/tr/terms
+Son güncelleme: 27 Aralık 2026
+
+Mineron'u oynarken veya Discord sunucuna eklediğinde bu koşullar geçerlidir. Mineron'u kullanarak bunları kabul etmiş olursun. Kabul etmiyorsan lütfen botu kullanma.
+
+## Kısaca
+
+- Mineron ücretsizdir. Oyundaki her şey oynayarak kazanılır ve gerçek parada bir karşılığı yoktur.
+- Adil oyna: makro, self-bot, script ve hatalardan yararlanmak yasak.
+- Oyun değişebilir, bir süre çalışmayabilir veya kapanabilir.
+- İstediğin zaman bırakabilir, profilini `/deleteprofile` ile silebilirsin.
+
+## Kimler oynayabilir
+
+Ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Oynarken Discord'un [Hizmet Koşulları](https://discord.com/terms) ve [Topluluk Kuralları](https://discord.com/guidelines) da geçerlidir.
+
+## Oyundaki para ve eşyalar
+
+Para, taç, kasa, VIP ve Mineron'daki diğer her şey yalnızca oyunun içinde vardır. Gerçek parada karşılıkları yoktur, paraya da çevrilemezler. Biz bunları satmıyoruz, sen de gerçek parayla alıp satamazsın.
+
+Bahis oyunları yalnızca oyun parasıyla oynanır, gerçek bir şey kazanmaz veya kaybetmezsin. Sunucu yöneticileri bu oyunları `/gambling` ile kapatabilir.
+
+## Adil oyun
+
+Şunlar yasak:
+
+- makro, self-bot, script veya başka bir otomasyonla oynamak,
+- bulduğun bir hatayı bildirmek yerine ondan yararlanmak,
+- hesap, eşya veya ilerlemeyi gerçek parayla alıp satmak,
+- Mineron'u veya sunucusunu bozmaya, aşırı yüklemeye ya da içine sızmaya çalışmak.
+
+## Yazdığın adlar ve metinler
+
+Görünen adını ve klanına verdiğin adı öbür oyuncular görür. Bunlarda hakaret, nefret söylemi, cinsel içerik, reklam veya başkasının kişisel bilgisi olamaz. Kurala uymayan adları değiştirebilir veya kaldırabiliriz.
+
+## Koşullara uymazsan
+
+Haksız kazandıklarını geri alabilir, profilini sıfırlayabilir, senin veya sunucunun Mineron'u kullanmasını engelleyebiliriz. Yanlış karar verdiğimizi düşünüyorsan destek sunucusunda bize anlat, yeniden bakarız.
+
+## Mineron'u sunucuna eklersen
+
+Botun hangi izinleri alacağına ve hangi kanallarda çalışacağına sen karar verirsin. İstediğin zaman çıkarabilirsin.
+
+## Değişiklikler ve kesintiler
+
+Mineron'u geliştirmeye devam ediyoruz, bu yüzden oyundaki fiyatlar, ihtimaller, ödüller ve kurallar değişebilir. Bot bir süre kapalı kalabilir, bir gün tamamen kapatabiliriz de.
+
+İlerlemeni korumaya çalışıyoruz ama hiç kaybolmayacağına söz veremeyiz. Mineron'u olduğu gibi, garanti vermeden sunuyoruz. Yasaların izin verdiği ölçüde, kullanımından doğan kayıplardan sorumlu değiliz. Tüketici olarak yasal hakların aynen geçerlidir.
+
+## Bırakmak
+
+Oynamayı istediğin zaman bırakabilirsin. `/deleteprofile` profilini siler. Neleri sakladığımızı [Gizlilik Politikası](https://mineron.vion.tr/tr/privacy) anlatır.
+
+## Diğer şirketler
+
+Mineron bağımsız bir projedir. Resmî bir Minecraft ürünü değildir, Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur. Discord'un yaptığı veya desteklediği bir ürün de değildir.
+
+## Bu koşullardaki değişiklikler
+
+Koşullar değişince bu sayfayı ve üstteki tarihi güncelleriz. Önemli değişiklikleri destek sunucumuzda duyururuz. Değişiklikten sonra oynamaya devam edersen yeni koşulları kabul etmiş olursun.
+
+## İletişim
+
+Bir sorun olursa bize [Mineron destek sunucusundan](https://discord.gg/bF3w5rBbpp) yazabilirsin.
