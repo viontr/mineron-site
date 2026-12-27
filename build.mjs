@@ -1,0 +1,311 @@
+// Sayfaları üretir: node build.mjs. Metinler burada, .html dosyaları elle değiştirilmez.
+import { mkdirSync, writeFileSync } from 'node:fs';
+
+const SITE = 'https://mineron.vion.tr';
+const SUPPORT = 'https://discord.gg/bF3w5rBbpp';
+const INVITE = 'https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands'.replaceAll('&', '&amp;');
+const UPDATED = { en: '27 December 2026', tr: '27 Aralık 2026' };
+
+const UI = {
+    en: {
+        other: 'Türkçe', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', support: 'Support server', invite: 'Add to Discord',
+        terms: 'Terms of Service', privacy: 'Privacy Policy',
+        lead: 'An idle mining game for Discord',
+        homeText: 'Your miner keeps digging while you are away. Add the bot to your server and type `/play` to start. Sell blocks, upgrade your gear, hunt, fish, grow a garden and beat bosses with your clan.',
+        mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
+    },
+    tr: {
+        other: 'English', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
+        terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
+        lead: 'Discord\'da oynanan bir madencilik oyunu',
+        homeText: 'Madencin sen yokken de kazmaya devam eder. Botu sunucuna ekle, başlamak için `/play` yaz. Blok sat, ekipmanını geliştir, avlan, balık tut, bahçe yetiştir, klanınla boss\'ları yen.',
+        mojang: 'Mineron resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur.',
+    },
+};
+
+const PAGES = {
+    privacy: {
+        en: {
+            intro: 'Mineron is a game bot on Discord. This page explains what we store when you play, why we need it and how you can delete it.',
+            short: [
+                'We store your Discord ID, your display name and your progress in the game.',
+                'Mineron can\'t read the messages in your server. It only receives the commands, buttons and forms you use.',
+                'We don\'t sell your data or use it for ads.',
+                'You can delete your profile at any time with `/deleteprofile`.',
+            ],
+            sections: [
+                ['What we store', [[
+                    '**Your Discord ID and display name.** The ID tells us which profile is yours. The name is what other players see.',
+                    '**Your progress.** Money, levels, items, settings, race and event results, how long you have played and when you last did.',
+                    '**What you do with others.** Your clan, party, partner and event teammate, and any invites and applications that are waiting.',
+                    '**Notifications, if you turn them on.** What you want to hear about and the language we write to you in.',
+                    '**Server settings.** When an admin uses `/gambling`, we store the server\'s ID and whether the betting games are on.',
+                    '**Error records.** When something breaks, our server writes down what went wrong. The record can include a command name or a Discord ID. Newer records push out the old ones.',
+                ]]],
+                ['What we don\'t store', [
+                    'Mineron doesn\'t ask Discord for access to your messages. Discord doesn\'t share your email address, password or IP address with Mineron. Nothing in Mineron costs real money, so we have no payment details either.',
+                    'Your profile picture appears on your cards, but it comes straight from Discord and we don\'t keep a copy.',
+                ]],
+                ['Why we need it', [
+                    'We use this data to run the game: to keep your progress, show the leaderboards, send the notifications you asked for and give out rank roles on our own server. We also use it to fix bugs and stop cheating.',
+                ]],
+                ['Who can see it', [[
+                    '**Other players.** Your display name, picture and progress appear on leaderboards, in clans and parties, and on your profile, which anyone can open with `/profile`. They are the same on every server that has Mineron.',
+                    '**The Mineron team.** Only we can reach the database. It runs on a server we rent from a hosting company.',
+                    '**Discord.** What you do on Discord also falls under [Discord\'s Privacy Policy](https://discord.com/privacy).',
+                ], 'We don\'t give your data to anyone else unless the law requires it.']],
+                ['How long we keep it', [
+                    'We keep your profile until you delete it, so your progress is still there when you come back after a long break. A clan is deleted when its last member leaves, and parties end on their own.',
+                    'After you delete your profile, a copy can stay in an older backup until we delete that backup. We only use backups to recover from a failure.',
+                ]],
+                ['Deleting your data', [
+                    'Use `/deleteprofile` in any server that has Mineron. It deletes your profile, your race and event records, and takes you out of your clan, party and partnership. This can\'t be undone.',
+                    'Your ID or name can stay in a few records you shared with others, such as the event result of an old teammate. Write to us and we will remove those too.',
+                    'You can also ask us for a copy of your data or have something corrected. We answer within 30 days.',
+                    'Removing Mineron from a server doesn\'t delete the profiles of the people who play there. If you want the server\'s own settings deleted, write to us.',
+                ]],
+                ['Age', [
+                    'You must be old enough to use Discord in your country, which means at least 13. If we learn that a player is younger, we delete their profile.',
+                ]],
+                ['Changes to this page', [
+                    'When we change what we store, we update this page and the date at the top. We announce important changes on our support server.',
+                ]],
+                ['Contact', [`For questions and requests about your data, write to us on the [Mineron support server](${SUPPORT}).`]],
+            ],
+        },
+        tr: {
+            intro: 'Mineron, Discord\'da çalışan bir oyun botu. Bu sayfada, oynarken neleri sakladığımızı, bunlara neden ihtiyacımız olduğunu ve nasıl silebileceğini anlatıyoruz.',
+            short: [
+                'Discord ID\'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.',
+                'Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.',
+                'Verilerini satmıyoruz, reklam için de kullanmıyoruz.',
+                'Profilini istediğin zaman `/deleteprofile` ile silebilirsin.',
+            ],
+            sections: [
+                ['Neleri saklıyoruz', [[
+                    '**Discord ID\'n ve görünen adın.** ID, hangi profilin sana ait olduğunu gösterir. Öbür oyuncular adını görür.',
+                    '**İlerlemen.** Paran, seviyelerin, eşyaların, ayarların, yarış ve etkinlik sonuçların, ne kadar oynadığın ve en son ne zaman oynadığın.',
+                    '**Başkalarıyla yaptıkların.** Klanın, partin, partnerin, etkinlikteki takım arkadaşın, bekleyen davetlerin ve başvuruların.',
+                    '**Açtıysan bildirimlerin.** Nelerden haber almak istediğin ve sana hangi dilde yazacağımız.',
+                    '**Sunucu ayarları.** Bir yönetici `/gambling` kullanınca sunucunun ID\'sini ve bahis oyunlarının açık olup olmadığını saklarız.',
+                    '**Hata kayıtları.** Bir şey bozulduğunda sunucumuz neyin ters gittiğini yazar. Kayıtta komutun adı veya bir Discord ID\'si bulunabilir. Yeni kayıtlar geldikçe eskiler silinir.',
+                ]]],
+                ['Neleri saklamıyoruz', [
+                    'Mineron, Discord\'dan mesajlarına erişim istemez. Discord da e-posta adresini, şifreni ve IP adresini Mineron\'la paylaşmaz. Mineron\'da gerçek parayla satılan bir şey olmadığı için ödeme bilgin de bizde yok.',
+                    'Kartlarında görünen profil resmin Discord\'dan gelir, kopyasını tutmayız.',
+                ]],
+                ['Neden ihtiyacımız var', [
+                    'Bu verileri oyunu çalıştırmak için kullanıyoruz: ilerlemeni korumak, sıralamaları göstermek, istediğin bildirimleri göndermek ve kendi sunucumuzda rütbe rollerini vermek. Hataları düzeltirken ve hileyi önlerken de bunlara bakarız.',
+                ]],
+                ['Kimler görebilir', [[
+                    '**Öbür oyuncular.** Görünen adın, resmin ve ilerlemen sıralamalarda, klanlarda, partilerde ve profilinde görünür. Profilini herkes `/profile` ile açabilir. Bunlar Mineron\'un olduğu her sunucuda aynıdır.',
+                    '**Mineron ekibi.** Veri tabanına yalnızca biz ulaşabiliriz. Bir barındırma şirketinden kiraladığımız sunucuda durur.',
+                    '**Discord.** Discord\'da yaptıkların [Discord\'un Gizlilik Politikası](https://discord.com/privacy) kapsamına da girer.',
+                ], 'Yasa zorunlu tutmadıkça verilerini başka kimseye vermeyiz.']],
+                ['Ne kadar süre saklıyoruz', [
+                    'Profilini sen silene kadar saklarız. Böylece uzun bir aradan sonra döndüğünde ilerlemeni yerinde bulursun. Son üyesi ayrılan klan silinir, partiler de kendiliğinden biter.',
+                    'Profilini sildikten sonra eski bir yedekte kopyası kalabilir, o yedeği sildiğimizde o da gider. Yedekleri yalnızca bir arızadan sonra oyunu geri getirmek için kullanırız.',
+                ]],
+                ['Verilerini silmek', [
+                    'Mineron\'un olduğu herhangi bir sunucuda `/deleteprofile` yaz. Profilin, yarış ve etkinlik kayıtların silinir. Klanından ve partinden çıkarsın, partnerliğin de biter. Bu işlem geri alınamaz.',
+                    'Başkalarıyla ortak birkaç kayıtta ID\'n veya adın kalabilir. Eski takım arkadaşının etkinlik sonucu buna örnek. Bize yazarsan onları da sileriz.',
+                    'Verilerinin bir kopyasını veya yanlış bir bilginin düzeltilmesini de isteyebilirsin. 30 gün içinde cevap veririz.',
+                    'Mineron\'u bir sunucudan çıkarmak, orada oynayanların profillerini silmez. Sunucunun kendi ayarlarının silinmesini istersen bize yaz.',
+                ]],
+                ['Yaş sınırı', [
+                    'Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Daha küçük olduğunu öğrendiğimiz oyuncuların profilini sileriz.',
+                ]],
+                ['Bu sayfadaki değişiklikler', [
+                    'Sakladıklarımız değişince bu sayfayı ve üstteki tarihi güncelleriz. Önemli değişiklikleri destek sunucumuzda duyururuz.',
+                ]],
+                ['İletişim', [`Verilerinle ilgili soruların ve isteklerin için bize [Mineron destek sunucusundan](${SUPPORT}) yazabilirsin.`]],
+            ],
+        },
+    },
+    terms: {
+        en: {
+            intro: 'These terms apply when you play Mineron or add it to your Discord server. By using Mineron you accept them. If you don\'t agree with them, please don\'t use the bot.',
+            short: [
+                'Mineron is free. Everything in it is earned by playing and has no value in real money.',
+                'Play fair: no macros, self-bots, scripts or abuse of bugs.',
+                'The game can change, stop working for a while or close.',
+                'You can leave at any time and delete your profile with `/deleteprofile`.',
+            ],
+            sections: [
+                ['Who can play', [
+                    'You must be old enough to use Discord in your country, which means at least 13. Discord\'s [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines) also apply while you play.',
+                ]],
+                ['Money and items in the game', [
+                    'Money, crowns, crates, VIP and everything else in Mineron exist only in the game. They have no value in real money and can\'t be exchanged for it. We don\'t sell them, and you may not buy or sell them for real money either.',
+                    'The betting games use only money from the game, so you can\'t win or lose anything real. Server admins can turn them off with `/gambling`.',
+                ]],
+                ['Fair play', ['You may not:', [
+                    'play with macros, self-bots, scripts or other automation,',
+                    'use a bug to get ahead instead of reporting it,',
+                    'sell or buy accounts, items or progress for real money,',
+                    'try to break, overload or get into Mineron or its server.',
+                ]]],
+                ['Names and texts you write', [
+                    'Other players see your display name and the name you give your clan. Don\'t use insults, hate speech, sexual content, ads or someone else\'s personal information in them. We can change or remove names that break this rule.',
+                ]],
+                ['If you break these terms', [
+                    'We can take back what you gained unfairly, reset your profile or stop you or your server from using Mineron. If you think we made a mistake, tell us on the support server and we will look at it again.',
+                ]],
+                ['If you add Mineron to a server', [
+                    'You decide which permissions the bot gets and in which channels it works. You can remove it whenever you want.',
+                ]],
+                ['Changes and outages', [
+                    'We keep working on Mineron, so prices, chances, rewards and rules in the game can change. The bot can be offline for a while, and one day we may close it.',
+                    'We try to protect your progress but can\'t promise that it will never be lost. Mineron is provided as it is, without any guarantee. As far as the law allows, we are not responsible for losses that come from using it. Your legal rights as a consumer stay the same.',
+                ]],
+                ['Leaving', [
+                    'You can stop playing at any time. `/deleteprofile` deletes your profile. The [Privacy Policy](privacy) explains what we store.',
+                ]],
+                ['Other companies', [
+                    'Mineron is an independent project. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. It is not made or endorsed by Discord.',
+                ]],
+                ['Changes to these terms', [
+                    'When we change these terms, we update this page and the date at the top. We announce important changes on our support server. If you keep playing after a change, you accept the new terms.',
+                ]],
+                ['Contact', [`If you have a question, write to us on the [Mineron support server](${SUPPORT}).`]],
+            ],
+        },
+        tr: {
+            intro: 'Mineron\'u oynarken veya Discord sunucuna eklediğinde bu koşullar geçerlidir. Mineron\'u kullanarak bunları kabul etmiş olursun. Kabul etmiyorsan lütfen botu kullanma.',
+            short: [
+                'Mineron ücretsizdir. Oyundaki her şey oynayarak kazanılır ve gerçek parada bir karşılığı yoktur.',
+                'Adil oyna: makro, self-bot, script ve hatalardan yararlanmak yasak.',
+                'Oyun değişebilir, bir süre çalışmayabilir veya kapanabilir.',
+                'İstediğin zaman bırakabilir, profilini `/deleteprofile` ile silebilirsin.',
+            ],
+            sections: [
+                ['Kimler oynayabilir', [
+                    'Ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Oynarken Discord\'un [Hizmet Koşulları](https://discord.com/terms) ve [Topluluk Kuralları](https://discord.com/guidelines) da geçerlidir.',
+                ]],
+                ['Oyundaki para ve eşyalar', [
+                    'Para, taç, kasa, VIP ve Mineron\'daki diğer her şey yalnızca oyunun içinde vardır. Gerçek parada karşılıkları yoktur, paraya da çevrilemezler. Biz bunları satmıyoruz, sen de gerçek parayla alıp satamazsın.',
+                    'Bahis oyunları yalnızca oyun parasıyla oynanır, gerçek bir şey kazanmaz veya kaybetmezsin. Sunucu yöneticileri bu oyunları `/gambling` ile kapatabilir.',
+                ]],
+                ['Adil oyun', ['Şunlar yasak:', [
+                    'makro, self-bot, script veya başka bir otomasyonla oynamak,',
+                    'bulduğun bir hatayı bildirmek yerine ondan yararlanmak,',
+                    'hesap, eşya veya ilerlemeyi gerçek parayla alıp satmak,',
+                    'Mineron\'u veya sunucusunu bozmaya, aşırı yüklemeye ya da içine sızmaya çalışmak.',
+                ]]],
+                ['Yazdığın adlar ve metinler', [
+                    'Görünen adını ve klanına verdiğin adı öbür oyuncular görür. Bunlarda hakaret, nefret söylemi, cinsel içerik, reklam veya başkasının kişisel bilgisi olamaz. Kurala uymayan adları değiştirebilir veya kaldırabiliriz.',
+                ]],
+                ['Koşullara uymazsan', [
+                    'Haksız kazandıklarını geri alabilir, profilini sıfırlayabilir, senin veya sunucunun Mineron\'u kullanmasını engelleyebiliriz. Yanlış karar verdiğimizi düşünüyorsan destek sunucusunda bize anlat, yeniden bakarız.',
+                ]],
+                ['Mineron\'u sunucuna eklersen', [
+                    'Botun hangi izinleri alacağına ve hangi kanallarda çalışacağına sen karar verirsin. İstediğin zaman çıkarabilirsin.',
+                ]],
+                ['Değişiklikler ve kesintiler', [
+                    'Mineron\'u geliştirmeye devam ediyoruz, bu yüzden oyundaki fiyatlar, ihtimaller, ödüller ve kurallar değişebilir. Bot bir süre kapalı kalabilir, bir gün tamamen kapatabiliriz de.',
+                    'İlerlemeni korumaya çalışıyoruz ama hiç kaybolmayacağına söz veremeyiz. Mineron\'u olduğu gibi, garanti vermeden sunuyoruz. Yasaların izin verdiği ölçüde, kullanımından doğan kayıplardan sorumlu değiliz. Tüketici olarak yasal hakların aynen geçerlidir.',
+                ]],
+                ['Bırakmak', [
+                    'Oynamayı istediğin zaman bırakabilirsin. `/deleteprofile` profilini siler. Neleri sakladığımızı [Gizlilik Politikası](privacy) anlatır.',
+                ]],
+                ['Diğer şirketler', [
+                    'Mineron bağımsız bir projedir. Resmî bir Minecraft ürünü değildir, Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur. Discord\'un yaptığı veya desteklediği bir ürün de değildir.',
+                ]],
+                ['Bu koşullardaki değişiklikler', [
+                    'Koşullar değişince bu sayfayı ve üstteki tarihi güncelleriz. Önemli değişiklikleri destek sunucumuzda duyururuz. Değişiklikten sonra oynamaya devam edersen yeni koşulları kabul etmiş olursun.',
+                ]],
+                ['İletişim', [`Bir sorun olursa bize [Mineron destek sunucusundan](${SUPPORT}) yazabilirsin.`]],
+            ],
+        },
+    },
+};
+
+const html = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`(.+?)`/g, '<code>$1</code>')
+    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>');
+const list = (items) => `<ul>${items.map((item) => `<li>${html(item)}</li>`).join('')}</ul>`;
+const block = (part) => (Array.isArray(part) ? list(part) : `<p>${html(part)}</p>`);
+const pathOf = (locale, page) => `/${locale === 'tr' ? 'tr/' : ''}${page === 'index' ? '' : page}`;
+
+const layout = (locale, page, { title, description, body }) => {
+    const t = UI[locale];
+    const other = locale === 'en' ? 'tr' : 'en';
+    const link = (name, label) => (name === page ? `<span aria-current="page">${label}</span>` : `<a href="${pathOf(locale, name)}">${label}</a>`);
+    return `<!DOCTYPE html>
+<html lang="${locale}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<meta name="theme-color" content="#0a1028">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:image" content="${SITE}/banner.png">
+<meta property="og:url" content="${SITE}${pathOf(locale, page)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
+<link rel="alternate" hreflang="en" href="${SITE}${pathOf('en', page)}">
+<link rel="alternate" hreflang="tr" href="${SITE}${pathOf('tr', page)}">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="${page === 'index' ? 'home' : 'doc'}">
+<header>
+<a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="Mineron"></a>
+<nav class="wrap">${link('index', t.home)}${link('terms', t.terms)}${link('privacy', t.privacy)}<a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a></nav>
+</header>
+${body}
+<footer class="wrap">
+<p><a href="${SUPPORT}">${t.support}</a></p>
+<p>${t.mojang}</p>
+</footer>
+</body>
+</html>
+`;
+};
+
+const doc = (locale, page) => {
+    const t = UI[locale];
+    const { intro, short, sections } = PAGES[page][locale];
+    return layout(locale, page, {
+        title: `${t[page]} · Mineron`,
+        description: intro.replaceAll('"', '&quot;'),
+        body: `<main class="wrap">
+<h1>${t[page]}</h1>
+<p class="date">${t.updated}: ${UPDATED[locale]}</p>
+<p class="intro">${html(intro)}</p>
+<section class="short"><h2>${t.short}</h2>${list(short)}</section>
+<div class="columns">
+<nav class="contents" aria-label="${t.contents}"><ol>${sections.map(([name], i) => `<li><a href="#s${i + 1}">${html(name)}</a></li>`).join('')}</ol></nav>
+<article>
+${sections.map(([name, parts], i) => `<section id="s${i + 1}"><h2>${i + 1}. ${html(name)}</h2>${parts.map(block).join('')}</section>`).join('\n')}
+</article>
+</div>
+</main>`,
+    });
+};
+
+const home = (locale) => {
+    const t = UI[locale];
+    return layout(locale, 'index', {
+        title: 'Mineron',
+        description: t.homeText.replaceAll('`', ''),
+        body: `<main class="wrap">
+<h1>${html(t.lead)}</h1>
+<p class="intro">${html(t.homeText)}</p>
+<p class="actions"><a class="main" href="${INVITE}">${t.invite}</a><a href="${SUPPORT}">${t.support}</a></p>
+</main>`,
+    });
+};
+
+mkdirSync('tr', { recursive: true });
+for (const [locale, dir] of [['en', ''], ['tr', 'tr/']]) {
+    writeFileSync(`${dir}index.html`, home(locale));
+    for (const page of Object.keys(PAGES)) writeFileSync(`${dir}${page}.html`, doc(locale, page));
+}
+for (const page of Object.keys(PAGES)) {
+    const [en, tr] = ['en', 'tr'].map((locale) => PAGES[page][locale].sections);
+    console.log(page, en.length, tr.length, en.every(([, parts], i) => JSON.stringify(parts.map((p) => (Array.isArray(p) ? p.length : 0))) === JSON.stringify(tr[i][1].map((p) => (Array.isArray(p) ? p.length : 0)))) ? 'iki dil aynı yapıda' : 'YAPI FARKLI');
+}
