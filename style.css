@@ -64,7 +64,7 @@ dd { margin: 0; }
 .option { display: block; color: var(--soft); font-size: 15px; }
 .option b { color: var(--ink); font-weight: 600; }
 
-.lost { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 64px; align-items: center; padding-block: 72px 96px; }
+.lost { display: grid; grid-template-columns: 136px minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 72px 96px; }
 .lost h1 { margin-top: 0; }
 .lost .actions { margin-bottom: 0; }
 
@@ -136,8 +136,8 @@ footer p { margin-bottom: 8px; }
   .three .art { height: 84px; margin-bottom: 16px; }
   .links { display: grid; grid-template-columns: 1fr 1fr; }
   .columns { display: block; }
-  .lost { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 40px 64px; }
-  .lost .art { width: 160px; }
+  .lost { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-block: 40px 64px; }
+  .lost .art { width: 102px; }
   .contents { display: none; }
   .guide .contents { display: block; position: static; margin-bottom: 48px; padding: 14px 20px; border-radius: 6px; background: var(--stone); }
   .guide .contents ol { columns: 2; column-gap: 20px; }

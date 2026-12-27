@@ -1,4 +1,5 @@
 // Sayfaları üretir: node build.mjs. Metinler burada, .html dosyaları elle değiştirilmez.
+import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { art, edge } from './art.mjs';
 import { llms } from './llms.mjs';
@@ -10,6 +11,9 @@ const UPDATED = '2026-12-27'; // Koşullar ve Gizlilik: sayfada yazan tarih
 const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
 
 const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutlar bottan gelir: update-game.mjs
+
+// Tarayıcılar dosyaları 10 dakika saklar. İçerik değişince adres de değişir, yeni sayfa eski tasarımla açılmaz
+const fresh = (file) => `/${file}?v=${createHash('sha1').update(readFileSync(file, 'utf8').replaceAll('\r\n', '\n')).digest('hex').slice(0, 8)}`;
 
 const UI = {
     en: {
@@ -341,7 +345,7 @@ ${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 `}<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
-<link rel="stylesheet" href="/style.css">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
+<link rel="stylesheet" href="${fresh('style.css')}">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
 </head>
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
@@ -444,7 +448,7 @@ const commands = (locale) => {
         body: `<p class="search" hidden><input type="search" placeholder="${t.search}" aria-label="${t.search}" autocomplete="off" spellcheck="false"></p>
 <p class="none" role="status"></p>
 ${COMMANDS.map(({ id, name, rows }) => `<section id="list-${id}"><h2>${html(name[locale])}</h2><dl>${rows.map(row).join('')}</dl></section>`).join('\n')}`,
-        script: `\n<script src="/commands.js" data-none="${t.noMatch}"></script>`,
+        script: `\n<script src="${fresh('commands.js')}" data-none="${t.noMatch}"></script>`,
     });
 };
 
@@ -530,7 +534,7 @@ const home = (locale) => {
 <section class="layer deep" id="faq">${edge('faq')}<div class="wrap"><h2>${html(faqTitle)}</h2><div class="faq">${questions.map(([question, answer]) => `<div><h3>${html(question)}</h3><p>${html(answer)}</p></div>`).join('')}</div></div></section>
 <section class="layer core" id="again">${edge('again')}<div class="wrap pair">${art('crystal')}<div><h2>${html(t.again[0])}</h2><p>${html(t.again[1])}</p><p>${html(t.last)}</p>${actions}</div></div></section>
 </main>
-<script src="/card.js"></script>`,
+<script src="${fresh('card.js')}"></script>`,
     });
 };
 
