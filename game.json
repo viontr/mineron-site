@@ -5,7 +5,7 @@
    {
     "id": "start",
     "name": "Getting started",
-    "text": "Your miner digs on its own, even while you are away. The blocks pile up in your storage.\n\n1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.\n2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.\n3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.\n4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.\n5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.\n\n`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.\n\nJoin the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron."
+    "text": "Your miner digs on its own, even while you are away. The blocks pile up in your storage.\n\n1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.\n2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.\n3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.\n4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.\n5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.\n\n`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.\n\nJoin the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron. Use `/claimall` there every day for the server kit: a Golden Crate and 5 karma."
    },
    {
     "id": "upgrade",
@@ -15,7 +15,7 @@
    {
     "id": "crates",
     "name": "Crates and boosters",
-    "text": "Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.\n\n**Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.\n\nBoosters raise your mining speed, storage size or sell price for a short time. Start them with `/use`.\n**Tip:** start a sell price booster just before you sell a full storage.\n\nYou can also buy crates and boosters in `/shop`. Its stock is limited and comes back every day."
+    "text": "Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, the daily server kit in the Mineron server, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.\n\n**Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.\n\nBoosters raise your mining speed, storage size or sell price for a short time. Start them with `/use`.\n**Tip:** start a sell price booster just before you sell a full storage.\n\nYou can also buy crates and boosters in `/shop`. Its stock is limited and comes back every day."
    },
    {
     "id": "animals",
@@ -75,7 +75,7 @@
    {
     "id": "rebirth",
     "name": "Rebirth",
-    "text": "Your first `/rebirth` needs both your pickaxe and your storage at level 100. You see your next goal in `/play`.\n\nYour money, your level, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Open dimensions, crates, boosters, animals and your garden stay.\nEach rebirth asks for more than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes."
+    "text": "Your first `/rebirth` needs both your pickaxe and your storage at level 100, and **$1M** in your pocket. Upgrades spend your money, so stop upgrading once your levels are enough. You see what is left in `/play`, under **Your journey**.\n\nYour money, your level, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Open dimensions, crates, boosters, animals and your garden stay.\nEach rebirth asks for more levels and more money than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes."
    },
    {
     "id": "prestige",
@@ -87,7 +87,7 @@
    {
     "id": "start",
     "name": "Başlangıç",
-    "text": "Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.\n\n1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.\n2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.\n3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.\n4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.\n5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.\n\nNeyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.\n\n`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin."
+    "text": "Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.\n\n1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.\n2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.\n3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.\n4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.\n5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.\n\nNeyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.\n\n`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin. Her gün orada `/claimall` yazıp sunucu paketini de al: bir Altın Kasa ve 5 karma."
    },
    {
     "id": "upgrade",
@@ -97,7 +97,7 @@
    {
     "id": "crates",
     "name": "Kasalar ve güçlendirmeler",
-    "text": "Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler ve klanınla kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.\n\n**Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.\n\nGüçlendirmeler kazı hızını, depo boyutunu veya satış fiyatını kısa süreliğine artırır. `/use` ile başlatırsın.\n**İpucu:** satış fiyatı güçlendirmesini, dolu depoyu satmadan hemen önce başlat.\n\nKasaları ve güçlendirmeleri `/shop` içinden de satın alabilirsin. Stok sınırlıdır ve her gün yenilenir."
+    "text": "Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler, klanın ve Mineron sunucusunun günlük paketiyle kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.\n\n**Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.\n\nGüçlendirmeler kazı hızını, depo boyutunu veya satış fiyatını kısa süreliğine artırır. `/use` ile başlatırsın.\n**İpucu:** satış fiyatı güçlendirmesini, dolu depoyu satmadan hemen önce başlat.\n\nKasaları ve güçlendirmeleri `/shop` içinden de satın alabilirsin. Stok sınırlıdır ve her gün yenilenir."
    },
    {
     "id": "animals",
@@ -157,7 +157,7 @@
    {
     "id": "rebirth",
     "name": "Rebirth",
-    "text": "İlk `/rebirth` için kazman da depon da 100. seviye olmalı. Sıradaki şartını `/play` içinde, **Yolculuğun** bölümünde görürsün.\n\nParan, seviyen, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.\nHer rebirth bir öncekinden daha fazlasını ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir."
+    "text": "İlk `/rebirth` için kazman da depon da 100. seviye olmalı, cebinde de **$1M** bulunmalı. Yükseltmeler paranı harcar, seviyelerin yetince yükseltmeyi bırakıp para biriktir. Neyin kaldığını `/play` içinde, **Yolculuğun** bölümünde görürsün.\n\nParan, seviyen, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.\nHer rebirth bir öncekinden daha çok seviye ve daha çok para ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir."
    },
    {
     "id": "prestige",

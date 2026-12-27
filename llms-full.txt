@@ -124,7 +124,7 @@ Your miner digs on its own, even while you are away. The blocks pile up in your 
 
 `/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.
 
-Join the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron.
+Join the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron. Use `/claimall` there every day for the server kit: a Golden Crate and 5 karma.
 
 ## Pickaxe, storage and level
 
@@ -140,7 +140,7 @@ The blue upgrade button in your camp spends as much as you can afford. To pick t
 
 ## Crates and boosters
 
-Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.
+Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, the daily server kit in the Mineron server, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.
 
 **Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.
 
@@ -248,10 +248,10 @@ Server admins can turn these games off with `/gambling`.
 
 ## Rebirth
 
-Your first `/rebirth` needs both your pickaxe and your storage at level 100. You see your next goal in `/play`.
+Your first `/rebirth` needs both your pickaxe and your storage at level 100, and **$1M** in your pocket. Upgrades spend your money, so stop upgrading once your levels are enough. You see what is left in `/play`, under **Your journey**.
 
 Your money, your level, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Open dimensions, crates, boosters, animals and your garden stay.
-Each rebirth asks for more than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes.
+Each rebirth asks for more levels and more money than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes.
 
 ## Prestige and crystals
 
@@ -597,7 +597,7 @@ Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.
 
 Neyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.
 
-`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin.
+`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin. Her gün orada `/claimall` yazıp sunucu paketini de al: bir Altın Kasa ve 5 karma.
 
 ## Kazma, depo ve seviye
 
@@ -613,7 +613,7 @@ Kamptaki mavi yükseltme düğmesi paranın yettiği kadar yükseltir. Kaç sevi
 
 ## Kasalar ve güçlendirmeler
 
-Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler ve klanınla kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.
+Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler, klanın ve Mineron sunucusunun günlük paketiyle kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.
 
 **Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.
 
@@ -721,10 +721,10 @@ Sunucu yöneticileri bu oyunları `/gambling` ile kapatabilir.
 
 ## Rebirth
 
-İlk `/rebirth` için kazman da depon da 100. seviye olmalı. Sıradaki şartını `/play` içinde, **Yolculuğun** bölümünde görürsün.
+İlk `/rebirth` için kazman da depon da 100. seviye olmalı, cebinde de **$1M** bulunmalı. Yükseltmeler paranı harcar, seviyelerin yetince yükseltmeyi bırakıp para biriktir. Neyin kaldığını `/play` içinde, **Yolculuğun** bölümünde görürsün.
 
 Paran, seviyen, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.
-Her rebirth bir öncekinden daha fazlasını ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir.
+Her rebirth bir öncekinden daha çok seviye ve daha çok para ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir.
 
 ## Prestij ve kristaller
 
