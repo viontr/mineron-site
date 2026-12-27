@@ -413,9 +413,13 @@ for (const [locale, dir] of [['en', ''], ['tr', 'tr/']]) {
 }
 for (const [name, text] of Object.entries(llms({ site: SITE, support: SUPPORT, invite: INVITE, ui: UI, pages: PAGES, dateOf }))) writeFileSync(name, text);
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// Sade tutulur: dil bağlantıları sayfaların <head> kısmında, buraya konunca tarayıcı haritayı düz yazı gibi gösteriyor.
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${['index', ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `<url><loc>${SITE}${pathOf(locale, page)}</loc><lastmod>${page === 'index' ? HOME_UPDATED : UPDATED}</lastmod>${[['en', 'en'], ['tr', 'tr'], ['x-default', 'en']].map(([lang, to]) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${SITE}${pathOf(to, page)}"/>`).join('')}</url>`)).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${['index', ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `  <url>
+    <loc>${SITE}${pathOf(locale, page)}</loc>
+    <lastmod>${page === 'index' ? HOME_UPDATED : UPDATED}</lastmod>
+  </url>`)).join('\n')}
 </urlset>
 `);
 for (const page of Object.keys(PAGES)) {

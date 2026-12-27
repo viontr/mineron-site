@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://mineron.vion.tr/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/"/></url>
-<url><loc>https://mineron.vion.tr/tr/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/"/></url>
-<url><loc>https://mineron.vion.tr/privacy</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/privacy"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/privacy"/></url>
-<url><loc>https://mineron.vion.tr/tr/privacy</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/privacy"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/privacy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/privacy"/></url>
-<url><loc>https://mineron.vion.tr/terms</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/terms"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/terms"/></url>
-<url><loc>https://mineron.vion.tr/tr/terms</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://mineron.vion.tr/terms"/><xhtml:link rel="alternate" hreflang="tr" href="https://mineron.vion.tr/tr/terms"/><xhtml:link rel="alternate" hreflang="x-default" href="https://mineron.vion.tr/terms"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mineron.vion.tr/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mineron.vion.tr/tr/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mineron.vion.tr/privacy</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mineron.vion.tr/tr/privacy</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mineron.vion.tr/terms</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mineron.vion.tr/tr/terms</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
