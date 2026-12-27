@@ -124,6 +124,8 @@ Your miner digs on its own, even while you are away. The blocks pile up in your 
 
 `/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.
 
+Join the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron.
+
 ## Pickaxe, storage and level
 
 **Pickaxe:** you have one pickaxe. It gets faster with every level and turns into a better one at levels 25, 50, 100, 150, 200: `/pickaxe`.
@@ -371,7 +373,7 @@ Mineron has 64 commands, but you only need `/play` to start. Almost everything o
 - `/help`: See all commands.
 - `/invite`: Add the bot to your own server.
 - `/statistics`: See the bot's servers, players and ping.
-- `/support`: Join the support server.
+- `/support`: Join the Mineron server: get help and sell for 10% more.
 
 ---
 
@@ -594,6 +596,8 @@ Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.
 5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.
 
 Neyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.
+
+`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin.
 
 ## Kazma, depo ve seviye
 
@@ -842,7 +846,7 @@ Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey or
 - `/help`: Bütün komutları gör.
 - `/invite`: Botu kendi sunucuna ekle.
 - `/statistics`: Botun sunucu, oyuncu ve gecikme bilgilerini gör.
-- `/support`: Destek sunucusuna katıl.
+- `/support`: Mineron sunucusuna katıl: yardım al, %10 daha pahalıya sat.
 
 ---
 

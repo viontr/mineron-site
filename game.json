@@ -5,7 +5,7 @@
    {
     "id": "start",
     "name": "Getting started",
-    "text": "Your miner digs on its own, even while you are away. The blocks pile up in your storage.\n\n1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.\n2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.\n3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.\n4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.\n5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.\n\n`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come."
+    "text": "Your miner digs on its own, even while you are away. The blocks pile up in your storage.\n\n1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.\n2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.\n3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.\n4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.\n5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.\n\n`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.\n\nJoin the Mineron server with `/support`: while you are in it, you sell for 10% more in your main game, and you can also play in direct messages with Mineron."
    },
    {
     "id": "upgrade",
@@ -87,7 +87,7 @@
    {
     "id": "start",
     "name": "Başlangıç",
-    "text": "Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.\n\n1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.\n2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.\n3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.\n4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.\n5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.\n\nNeyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün."
+    "text": "Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.\n\n1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.\n2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.\n3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.\n4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.\n5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.\n\nNeyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.\n\n`/support` ile Mineron sunucusuna katıl: orada olduğun sürece ana oyununda satış fiyatın %10 artar, Mineron'la özel mesajdan da oynayabilirsin."
    },
    {
     "id": "upgrade",
@@ -1105,8 +1105,8 @@
     {
      "name": "support",
      "text": {
-      "en": "Join the support server.",
-      "tr": "Destek sunucusuna katıl."
+      "en": "Join the Mineron server: get help and sell for 10% more.",
+      "tr": "Mineron sunucusuna katıl: yardım al, %10 daha pahalıya sat."
      },
      "options": []
     }
