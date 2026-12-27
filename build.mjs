@@ -13,7 +13,7 @@ const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutla
 
 const UI = {
     en: {
-        other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', faqLink: 'FAQ', guide: 'Guide', commands: 'Commands', search: 'Search commands', noMatch: 'No command matches your search.', manager: 'You need the Manage Server permission.', support: 'Support server', invite: 'Add to Discord',
+        other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', lost: ['Page not found', 'Your miner found nothing at this address. The page may be gone, or the address may be mistyped.'], home: 'Home', faqLink: 'FAQ', guide: 'Guide', commands: 'Commands', search: 'Search commands', noMatch: 'No command matches your search.', manager: 'You need the Manage Server permission.', support: 'Support server', invite: 'Add to Discord',
         terms: 'Terms of Service', privacy: 'Privacy Policy',
         title: 'Mineron: Idle Mining Game Bot for Discord',
         description: 'Free idle mining game bot for Discord. Your miner digs while you are away. Sell blocks, hunt 49 animals, go fishing and beat bosses with your clan.',
@@ -43,7 +43,7 @@ const UI = {
         mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
     },
     tr: {
-        other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', faqLink: 'Sorular', guide: 'Rehber', commands: 'Komutlar', search: 'Komut ara', noMatch: 'Aramana uyan komut yok.', manager: 'Sunucuyu Yönet izni gerekir.', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
+        other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', lost: ['Sayfa bulunamadı', 'Madencin bu adreste hiçbir şey bulamadı. Sayfa kaldırılmış ya da adres yanlış yazılmış olabilir.'], home: 'Ana sayfa', faqLink: 'Sorular', guide: 'Rehber', commands: 'Komutlar', search: 'Komut ara', noMatch: 'Aramana uyan komut yok.', manager: 'Sunucuyu Yönet izni gerekir.', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
         terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
         title: 'Mineron: Türkçe Discord Madencilik Oyunu Botu',
         description: 'Discord için ücretsiz madencilik oyunu botu. Madencin sen yokken de kazar. Blokları sat, 49 hayvanı avla, balık tut, klanınla boss\'ları yen.',
@@ -313,6 +313,7 @@ const layout = (locale, page, { title, description, body, data }) => {
     const t = UI[locale];
     const other = locale === 'en' ? 'tr' : 'en';
     const link = (name, label, wide = '') => (name === page ? `<span${wide} aria-current="page">${label}</span>` : `<a${wide} href="${pathOf(locale, name)}">${label}</a>`);
+    const lost = page === '404'; // her yanlış adreste aynı dosya açılır: kendi adresi yok, aramada çıkmaz
     const wide = ' class="wide"'; // telefonda sığmaz, banner ana sayfaya zaten götürür
     return `<!DOCTYPE html>
 <html lang="${locale}">
@@ -331,13 +332,13 @@ const layout = (locale, page, { title, description, body, data }) => {
 <meta property="og:image:width" content="1360">
 <meta property="og:image:height" content="480">
 <meta property="og:image:alt" content="${attr(UI[locale].bannerAlt)}">
-<meta property="og:url" content="${SITE}${pathOf(locale, page)}">
+${lost ? '<meta name="robots" content="noindex">' : `<meta property="og:url" content="${SITE}${pathOf(locale, page)}">`}
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
+${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 <link rel="alternate" hreflang="en" href="${SITE}${pathOf('en', page)}">
 <link rel="alternate" hreflang="tr" href="${SITE}${pathOf('tr', page)}">
 <link rel="alternate" hreflang="x-default" href="${SITE}${pathOf('en', page)}">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
+`}<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
 <link rel="stylesheet" href="/style.css">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
@@ -345,7 +346,7 @@ const layout = (locale, page, { title, description, body, data }) => {
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
 <a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="${attr(page === 'index' ? t.bannerAlt : t.home)}" fetchpriority="high"></a>
-<nav class="wrap">${link('index', t.home, wide)}${link('guide', t.guide)}${link('commands', t.commands)}<a${wide} href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
+<nav class="wrap">${link('index', t.home, wide)}${link('guide', t.guide)}${link('commands', t.commands)}<a${wide} href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, lost ? 'index' : page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
 </header>
 ${body}
 <footer class="wrap">
@@ -447,6 +448,34 @@ ${COMMANDS.map(({ id, name, rows }) => `<section id="list-${id}"><h2>${html(name
     });
 };
 
+// GitHub Pages her yanlış adreste 404.html dosyasını açar. İki dil de içinde durur, betik uygun olanı gösterir.
+// Sonuna / konmuş ya da büyük harfle yazılmış doğru adresi de düzeltir.
+const lostPage = () => {
+    const [en, tr] = Object.keys(UI).map((locale) => {
+        const t = UI[locale];
+        const [heading, text] = t.lost;
+        return layout(locale, '404', {
+            title: `${heading} · Mineron`, description: text,
+            body: `<main class="wrap lost">${art('sign')}<div><h1>${heading}</h1><p class="intro">${text}</p><p class="actions"><a class="main" href="${pathOf(locale, 'index')}">${t.home}</a><a href="${pathOf(locale, 'guide')}">${t.guide}</a><a href="${pathOf(locale, 'commands')}">${t.commands}</a></p></div></main>`,
+        });
+    });
+    const inside = (page) => page.slice(page.indexOf('<header>'), page.indexOf('</body>'));
+    const known = Object.keys(UI).flatMap((locale) => ['index', ...Object.keys(GAME_PAGES), ...Object.keys(PAGES)].map((page) => pathOf(locale, page).replace(/\/$/, ''))).filter(Boolean);
+    return en.replace('</body>', () => `<template>${inside(tr)}</template>
+<script>
+{
+    const path = location.pathname.toLowerCase().replace(/\\/+$/, '');
+    if (${JSON.stringify(known)}.includes(path) && path !== location.pathname) location.replace(path + location.search + location.hash);
+    else if (/^\\/tr(\\/|$)/.test(path) || navigator.language.startsWith('tr')) {
+        document.documentElement.lang = 'tr';
+        document.title = ${JSON.stringify(tr.match(/<title>(.*?)</)[1])};
+        document.body.replaceChildren(document.querySelector('template').content);
+    }
+}
+</script>
+</body>`);
+};
+
 // /play kartının sayfada çalışan küçük bir örneği (card.js). Av, balık, bahçe ve klan düğmeleri sayfadaki bölümlere iner.
 const gameCard = ({ game: g, tryIt }) => {
     const act = (name, label, look = 'blue') => `<button type="button" class="${look}" data-do="${name}">${label}</button>`;
@@ -513,6 +542,7 @@ for (const [locale, dir] of [['en', ''], ['tr', 'tr/']]) {
     for (const page of Object.keys(PAGES)) writeFileSync(`${dir}${page}.html`, doc(locale, page));
 }
 for (const [name, text] of Object.entries(llms({ site: SITE, support: SUPPORT, invite: INVITE, ui: UI, pages: PAGES, dateOf, game: { ...GAME, commands: COMMANDS }, gamePages: GAME_PAGES }))) writeFileSync(name, text);
+writeFileSync('404.html', lostPage());
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 // Sade tutulur: dil bağlantıları sayfaların <head> kısmında, buraya konunca tarayıcı haritayı düz yazı gibi gösteriyor.
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

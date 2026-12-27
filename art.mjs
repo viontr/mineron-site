@@ -170,6 +170,21 @@ aaa.........
 .aaa....aaa.
 ..aaaaaaaa..
 ...aaaaaa...`,
+    sign: `
+HHHHHHHHHHHHHHHHH
+HhhhhhhhhhhhhhhhH
+HhhchchccchchchhH
+HhhchchchchchchhH
+HhhccchchchccchhH
+HhhhhchchchhhchhH
+HhhhhchccchhhchhH
+HhhhhhhhhhhhhhhhH
+HHHHHHHHHHHHHHHHH
+.......hhH.......
+.......hhH.......
+.......hhH.......
+....sSSssSSsS....
+...SssSSssSSssS..`,
     boss: `
 ..OOOOOOOOOOOO..
 .OssssssssssssO.
