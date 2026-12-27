@@ -46,7 +46,7 @@
 {
     const path = location.pathname.toLowerCase().replace(/\/+$/, '');
     if (["/guide","/commands","/privacy","/terms","/tr","/tr/guide","/tr/commands","/tr/privacy","/tr/terms"].includes(path) && path !== location.pathname) location.replace(path + location.search + location.hash);
-    else if (/^\/tr(\/|$)/.test(path) || navigator.language.startsWith('tr')) {
+    else if (/^\/tr(\/|$)/.test(path)) {
         document.documentElement.lang = 'tr';
         document.title = "Sayfa bulunamadı · Mineron";
         document.body.replaceChildren(document.querySelector('template').content);

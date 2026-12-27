@@ -452,7 +452,7 @@ ${COMMANDS.map(({ id, name, rows }) => `<section id="list-${id}"><h2>${html(name
     });
 };
 
-// GitHub Pages her yanlış adreste 404.html dosyasını açar. İki dil de içinde durur, betik uygun olanı gösterir.
+// GitHub Pages her yanlış adreste 404.html dosyasını açar. İki dil de içinde durur, betik adrese bakar: /tr/ altında Türkçe, ötekilerde İngilizce.
 // Sonuna / konmuş ya da büyük harfle yazılmış doğru adresi de düzeltir.
 const lostPage = () => {
     const [en, tr] = Object.keys(UI).map((locale) => {
@@ -470,7 +470,7 @@ const lostPage = () => {
 {
     const path = location.pathname.toLowerCase().replace(/\\/+$/, '');
     if (${JSON.stringify(known)}.includes(path) && path !== location.pathname) location.replace(path + location.search + location.hash);
-    else if (/^\\/tr(\\/|$)/.test(path) || navigator.language.startsWith('tr')) {
+    else if (/^\\/tr(\\/|$)/.test(path)) {
         document.documentElement.lang = 'tr';
         document.title = ${JSON.stringify(tr.match(/<title>(.*?)</)[1])};
         document.body.replaceChildren(document.querySelector('template').content);
