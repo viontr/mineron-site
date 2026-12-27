@@ -1,5 +1,6 @@
 // Sayfaları üretir: node build.mjs. Metinler burada, .html dosyaları elle değiştirilmez.
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { art, edge } from './art.mjs';
 
 const SITE = 'https://mineron.vion.tr';
 const SUPPORT = 'https://discord.gg/bF3w5rBbpp';
@@ -11,14 +12,36 @@ const UI = {
         other: 'Türkçe', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', support: 'Support server', invite: 'Add to Discord',
         terms: 'Terms of Service', privacy: 'Privacy Policy',
         lead: 'An idle mining game for Discord',
-        homeText: 'Your miner keeps digging while you are away. Add the bot to your server and type `/play` to start. Sell blocks, upgrade your gear, hunt, fish, grow a garden and beat bosses with your clan.',
+        homeText: 'Your miner keeps digging while you are away. Come back, sell the blocks and go deeper.',
+        tryIt: 'Try it: sell the blocks or dig some more.',
+        game: { player: 'Miner', place: 'Overworld', digs: 'Digs', perMinute: 'min', pickaxe: 'Stone Pickaxe', storage: 'Barrel', level: 'Lvl', sell: 'Sell', upgrade: 'Upgrade', mine: 'Mine', hunt: 'Hunt', fish: 'Fish', garden: 'Garden', clan: 'Clan' },
+        gear: ['Dig, sell, upgrade', 'A better pickaxe digs faster, and a bigger storage lets you stay away longer. Crates, daily quests and boosters help you along the way.'],
+        side: ['While your miner works', [
+            ['Go hunting', 'Catch animals with `/hunt`. Each one gives a small bonus that stays forever.'],
+            ['Go fishing', 'What you catch with `/fish` is sold right away. Sometimes you pull up a treasure too.'],
+            ['Grow a garden', 'Plant flowers with `/flower`. They never wither, so harvest whenever you like.'],
+        ]],
+        clan: ['Beat the boss with your clan', 'Start a clan or join one with `/clan view`. Every hunt and every fish hits the weekly boss, and everyone who hit it gets a reward when it falls. You also share a farm, where you grow crops together.'],
+        again: ['Start over, come back stronger', 'A rebirth resets your money and gear, but you sell for more forever. Later, prestige brings tokens for new upgrades.'],
+        last: 'Add Mineron to your server and type `/play` to start.',
         mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
     },
     tr: {
         other: 'English', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
         terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
         lead: 'Discord\'da oynanan bir madencilik oyunu',
-        homeText: 'Madencin sen yokken de kazmaya devam eder. Botu sunucuna ekle, başlamak için `/play` yaz. Blok sat, ekipmanını geliştir, avlan, balık tut, bahçe yetiştir, klanınla boss\'ları yen.',
+        homeText: 'Madencin sen yokken de kazmaya devam eder. Döndüğünde blokları satar, daha derine inersin.',
+        tryIt: 'Dene: blokları sat veya biraz daha kaz.',
+        game: { player: 'Madenci', place: 'Üst Dünya', digs: 'Kazı', perMinute: 'dk', pickaxe: 'Taş Kazma', storage: 'Varil', level: 'Sv.', sell: 'Sat', upgrade: 'Yükselt', mine: 'Kaz', hunt: 'Avlan', fish: 'Balık', garden: 'Bahçe', clan: 'Klan' },
+        gear: ['Kaz, sat, geliştir', 'Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre uzak kalabilirsin. Kasalar, günlük görevler ve güçlendirmeler de sana yardım eder.'],
+        side: ['Madencin çalışırken', [
+            ['Ava çık', '`/hunt` ile hayvan yakala. Her biri sana hiç gitmeyen küçük bir bonus verir.'],
+            ['Balık tut', '`/fish` ile tuttuğun balık hemen satılır. Bazen oltaya hazine de takılır.'],
+            ['Bahçe yetiştir', '`/flower` ile çiçek ek. Çiçekler solmaz, istediğin zaman toplarsın.'],
+        ]],
+        clan: ['Klanınla boss\'u yen', '`/clan view` ile klan kur veya birine katıl. Her av ve her balık haftalık boss\'a vurur, boss yenilince vuran herkes ödül alır. Ortak tarlanızda birlikte ürün de yetiştirirsiniz.'],
+        again: ['Baştan başla, daha güçlü dön', 'Rebirth paranı ve ekipmanını sıfırlar ama bundan sonra her şeyi daha pahalıya satarsın. İlerledikçe prestij açılır, jetonlarıyla yeni yükseltmeler alırsın.'],
+        last: 'Mineron\'u sunucuna ekle, başlamak için `/play` yaz.',
         mojang: 'Mineron resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur.',
     },
 };
@@ -287,16 +310,40 @@ ${sections.map(([name, parts], i) => `<section id="s${i + 1}"><h2>${i + 1}. ${ht
     });
 };
 
+// /play kartının sayfada çalışan küçük bir örneği (card.js). Av, balık, bahçe ve klan düğmeleri sayfadaki bölümlere iner.
+const gameCard = ({ game: g, tryIt }) => {
+    const act = (name, label, look = 'blue') => `<button type="button" class="${look}" data-do="${name}">${label}</button>`;
+    const go = (id, label) => `<a href="#${id}">${label}</a>`;
+    return `<div class="play">
+<div class="game">
+<p class="who"><img src="/icon.png" width="44" height="44" alt=""><strong>${g.player}</strong></p>
+<p>${g.place}<br><strong class="money" data-money>$1.28M</strong></p>
+<p class="bar" data-bar>${'<i class="on"></i>'.repeat(4)}${'<i></i>'.repeat(6)}</p>
+<p><strong data-blocks>5,200</strong>/<span data-room>16,500</span> · ${g.digs} <span data-rate>444</span>/${g.perMinute}</p>
+<p>${g.pickaxe} <strong>${g.level} <span data-pickaxe>42</span></strong> · ${g.storage} <strong>${g.level} <span data-storage>38</span></strong></p>
+<div class="keys">${act('sell', g.sell, 'green')}${act('mine', g.mine)}</div>
+<div class="keys">${act('pickaxe', `${g.upgrade}: ${g.pickaxe}`)}${act('storage', `${g.upgrade}: ${g.storage}`)}</div>
+<div class="keys links">${go('side', g.hunt)}${go('side', g.fish)}${go('side', g.garden)}${go('clan', g.clan)}</div>
+</div>
+<p class="try">${tryIt}</p>
+</div>`;
+};
+
 const home = (locale) => {
     const t = UI[locale];
+    const actions = `<p class="actions"><a class="main" href="${INVITE}">${t.invite}</a><a href="${SUPPORT}">${t.support}</a></p>`;
+    const [sideTitle, sides] = t.side;
     return layout(locale, 'index', {
         title: 'Mineron',
-        description: t.homeText.replaceAll('`', ''),
-        body: `<main class="wrap">
-<h1>${html(t.lead)}</h1>
-<p class="intro">${html(t.homeText)}</p>
-<p class="actions"><a class="main" href="${INVITE}">${t.invite}</a><a href="${SUPPORT}">${t.support}</a></p>
-</main>`,
+        description: t.homeText,
+        body: `<main>
+<section class="wrap start"><div><h1>${html(t.lead)}</h1><p class="intro">${html(t.homeText)}</p>${actions}</div>${gameCard(t)}</section>
+<section class="layer stone" id="gear">${edge('gear')}<div class="wrap pair">${art('pickaxe')}<div><h2>${html(t.gear[0])}</h2><p>${html(t.gear[1])}</p></div></div></section>
+<section class="layer moss" id="side">${edge('side')}<div class="wrap"><h2>${html(sideTitle)}</h2><div class="three">${['paw', 'fish', 'flower'].map((name, i) => `<div>${art(name)}<h3>${html(sides[i][0])}</h3><p>${html(sides[i][1])}</p></div>`).join('')}</div></div></section>
+<section class="layer magma" id="clan">${edge('clan')}<div class="wrap pair turn">${art('boss')}<div><h2>${html(t.clan[0])}</h2><p>${html(t.clan[1])}</p></div></div></section>
+<section class="layer core" id="again">${edge('again')}<div class="wrap pair">${art('crystal')}<div><h2>${html(t.again[0])}</h2><p>${html(t.again[1])}</p><p>${html(t.last)}</p>${actions}</div></div></section>
+</main>
+<script src="/card.js"></script>`,
     });
 };
 
