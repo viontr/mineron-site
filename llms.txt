@@ -43,6 +43,8 @@
 ## Pages
 
 - [Home](https://mineron.vion.tr/): what the game is, with answers to common questions
+- [Guide](https://mineron.vion.tr/guide): Learn Mineron step by step: selling blocks, upgrading your pickaxe, catching animals, clans and bosses, rebirth, prestige and crystals.
+- [Commands](https://mineron.vion.tr/commands): All 64 slash commands of the Mineron Discord bot and what they do: digging, hunting, fishing, clans, crates, the shop and server settings.
 - [Privacy Policy](https://mineron.vion.tr/privacy): We store your Discord ID, your display name and your progress in the game.
 - [Terms of Service](https://mineron.vion.tr/terms): Mineron is free. Everything in it is earned by playing and has no value in real money.
 - [Support server](https://discord.gg/bF3w5rBbpp): questions, bug reports and news on Discord
@@ -50,6 +52,8 @@
 ## Türkçe sayfalar
 
 - [Ana sayfa](https://mineron.vion.tr/tr/): oyunun tanıtımı ve sık sorulan sorular
+- [Rehber](https://mineron.vion.tr/tr/guide): Mineron'u adım adım öğren: blok satmak, kazmayı geliştirmek, hayvan yakalamak, klanlar ve boss'lar, rebirth, prestij ve kristaller.
+- [Komutlar](https://mineron.vion.tr/tr/commands): Mineron Discord botunun 64 komutu ve ne işe yaradıkları: kazı, av, balık, klan, kasa, mağaza ve sunucu ayarları.
 - [Gizlilik Politikası](https://mineron.vion.tr/tr/privacy): Discord ID'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.
 - [Hizmet Koşulları](https://mineron.vion.tr/tr/terms): Mineron ücretsizdir. Oyundaki her şey oynayarak kazanılır ve gerçek parada bir karşılığı yoktur.
 

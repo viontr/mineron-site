@@ -46,12 +46,12 @@ const ABOUT = ({ invite }) => `# Mineron
 const strip = (text, base) => text.replace(/\]\((?!https?:)(\w+)\)/g, `](${base}$1)`);
 const part = (value, base) => (Array.isArray(value) ? value.map((item) => `- ${strip(item, base)}`).join('\n') : strip(value, base));
 
-export const llms = ({ site, support, invite, ui, pages, dateOf }) => {
+export const llms = ({ site, support, invite, ui, pages, dateOf, game, gamePages }) => {
     const base = (locale) => `${site}/${locale === 'tr' ? 'tr/' : ''}`;
     const source = (locale) => (locale === 'tr' ? 'Kaynak' : 'Source');
     const links = (locale) => {
         const [home, about] = locale === 'tr' ? ['Ana sayfa', 'oyunun tanıtımı ve sık sorulan sorular'] : ['Home', 'what the game is, with answers to common questions'];
-        return [`- [${home}](${base(locale)}): ${about}`, ...Object.keys(pages).map((page) => `- [${ui[locale][page]}](${base(locale)}${page}): ${pages[page][locale].short[0]}`)].join('\n');
+        return [`- [${home}](${base(locale)}): ${about}`, ...Object.keys(gamePages).map((page) => `- [${ui[locale][page]}](${base(locale)}${page}): ${gamePages[page][locale].description}`), ...Object.keys(pages).map((page) => `- [${ui[locale][page]}](${base(locale)}${page}): ${pages[page][locale].short[0]}`)].join('\n');
     };
     const homeText = (locale) => {
         const t = ui[locale];
@@ -59,7 +59,7 @@ export const llms = ({ site, support, invite, ui, pages, dateOf }) => {
         const [faq, questions] = t.faq;
         return [`# ${t.lead}`, `${source(locale)}: ${base(locale)}`, t.homeText,
             `## ${t.gear[0]}`, t.gear[1], `## ${side}`, sides.map(([name, text]) => `- ${name}: ${text}`).join('\n'),
-            `## ${t.clan[0]}`, t.clan[1], `## ${t.again[0]}`, t.again[1], t.last,
+            `## ${t.clan[0]}`, t.clan[1], `## ${t.again[0]}`, t.again[1], strip(t.last, base(locale)),
             `## ${faq}`, ...questions.flatMap(([question, answer]) => [`### ${question}`, answer])].join('\n\n');
     };
     const pageText = (locale, page) => {
@@ -67,6 +67,10 @@ export const llms = ({ site, support, invite, ui, pages, dateOf }) => {
         return [`# ${ui[locale][page]}`, `${source(locale)}: ${base(locale)}${page}\n${ui[locale].updated}: ${dateOf(locale)}`, intro, `## ${ui[locale].short}`, part(short, base(locale)),
             ...sections.flatMap(([name, parts]) => [`## ${name}`, ...parts.map((value) => part(value, base(locale)))])].join('\n\n');
     };
+    const gameHead = (locale, page) => [`# ${gamePages[page][locale].heading}`, `${source(locale)}: ${base(locale)}${page}`, strip(gamePages[page][locale].intro, base(locale))];
+    const guideText = (locale) => [...gameHead(locale, 'guide'), ...game.guide[locale].flatMap(({ name, text }) => [`## ${name}`, text])].join('\n\n');
+    const commandText = (locale) => [...gameHead(locale, 'commands'), ...game.commands.flatMap(({ name, rows }) => [`## ${name[locale]}`,
+        rows.map(({ name: command, text, options, manager }) => `- \`/${command}\`: ${text[locale]}${manager ? ` ${ui[locale].manager}` : ''}${options.length ? ` (${options.map((option) => `${option.name}: ${option.text[locale]}`).join('; ')})` : ''}`).join('\n')])].join('\n\n');
     const about = ABOUT({ invite });
     return {
         'llms.txt': `${about}
@@ -83,6 +87,6 @@ ${links('tr')}
 
 - [Full text of this site](${site}/llms-full.txt): every page above in one file, in English and Turkish
 `,
-        'llms-full.txt': `${[`${about}\nSupport server: ${support}`, ...['en', 'tr'].flatMap((locale) => [homeText(locale), ...Object.keys(pages).map((page) => pageText(locale, page))])].join('\n\n---\n\n')}\n`,
+        'llms-full.txt': `${[`${about}\nSupport server: ${support}`, ...['en', 'tr'].flatMap((locale) => [homeText(locale), guideText(locale), commandText(locale), ...Object.keys(pages).map((page) => pageText(locale, page))])].join('\n\n---\n\n')}\n`,
     };
 };

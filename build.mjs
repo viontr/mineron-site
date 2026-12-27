@@ -1,5 +1,5 @@
 // Sayfaları üretir: node build.mjs. Metinler burada, .html dosyaları elle değiştirilmez.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { art, edge } from './art.mjs';
 import { llms } from './llms.mjs';
 
@@ -9,9 +9,11 @@ const INVITE = 'https://discord.com/oauth2/authorize?client_id=73834825036018483
 const UPDATED = '2026-12-27'; // Koşullar ve Gizlilik: sayfada yazan tarih
 const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
 
+const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutlar bottan gelir: update-game.mjs
+
 const UI = {
     en: {
-        other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', faqLink: 'FAQ', support: 'Support server', invite: 'Add to Discord',
+        other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', home: 'Home', faqLink: 'FAQ', guide: 'Guide', commands: 'Commands', search: 'Search commands', noMatch: 'No command matches your search.', manager: 'You need the Manage Server permission.', support: 'Support server', invite: 'Add to Discord',
         terms: 'Terms of Service', privacy: 'Privacy Policy',
         title: 'Mineron: Idle Mining Game Bot for Discord',
         description: 'Free idle mining game bot for Discord. Your miner digs while you are away. Sell blocks, hunt 49 animals, go fishing and beat bosses with your clan.',
@@ -37,11 +39,11 @@ const UI = {
             ['Which languages does it speak?', 'English and Turkish. If your Discord is in Turkish, Mineron speaks Turkish. In every other language you see English.'],
             ['Can I turn the betting games off?', 'Yes. An admin can turn off slot, coin flip and blackjack for the whole server with `/gambling`. They only use the money in the game.'],
         ]],
-        last: 'Add Mineron to your server and type `/play` to start.',
+        last: 'Add Mineron to your server and type `/play` to start. The [guide](guide) explains every part of the game.',
         mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
     },
     tr: {
-        other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', faqLink: 'Sorular', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
+        other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', home: 'Ana sayfa', faqLink: 'Sorular', guide: 'Rehber', commands: 'Komutlar', search: 'Komut ara', noMatch: 'Aramana uyan komut yok.', manager: 'Sunucuyu Yönet izni gerekir.', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
         terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
         title: 'Mineron: Türkçe Discord Madencilik Oyunu Botu',
         description: 'Discord için ücretsiz madencilik oyunu botu. Madencin sen yokken de kazar. Blokları sat, 49 hayvanı avla, balık tut, klanınla boss\'ları yen.',
@@ -67,7 +69,7 @@ const UI = {
             ['Mineron Türkçe mi?', 'Evet. Discord\'un Türkçeyse Mineron da Türkçe konuşur, başka bir dildeyse İngilizce. Komut adları her zaman İngilizcedir.'],
             ['Bahis oyunları kapatılabilir mi?', 'Evet. Bir yönetici `/gambling` ile slot, yazı tura ve blackjack\'i bütün sunucuda kapatabilir. Bu oyunlarda da yalnızca oyundaki para kullanılır.'],
         ]],
-        last: 'Mineron\'u sunucuna ekle, başlamak için `/play` yaz.',
+        last: 'Mineron\'u sunucuna ekle, başlamak için `/play` yaz. Oyunun her bölümünü [rehberde](guide) bulursun.',
         mojang: 'Mineron resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur.',
     },
 };
@@ -269,6 +271,33 @@ const PAGES = {
     },
 };
 
+const GAME_PAGES = {
+    guide: {
+        en: {
+            title: 'Mineron Guide: How to Play the Discord Mining Game', heading: 'How to play Mineron',
+            description: 'Learn Mineron step by step: selling blocks, upgrading your pickaxe, catching animals, clans and bosses, rebirth, prestige and crystals.',
+            intro: 'You can start with a single command and learn the rest as you go. The same guide opens in the game with `/guide`. To see what a command does, press it or open the [commands page](commands).',
+        },
+        tr: {
+            title: 'Mineron Rehberi: Discord Madencilik Oyunu Nasıl Oynanır?', heading: 'Mineron nasıl oynanır?',
+            description: 'Mineron\'u adım adım öğren: blok satmak, kazmayı geliştirmek, hayvan yakalamak, klanlar ve boss\'lar, rebirth, prestij ve kristaller.',
+            intro: 'Başlamak için tek komut yeter, gerisini oynadıkça öğrenirsin. Aynı rehber oyunda `/guide` ile de açılır. Bir komutun ne yaptığını görmek için üstüne bas ya da [komutlar sayfasını](commands) aç.',
+        },
+    },
+    commands: {
+        en: {
+            title: 'Mineron Commands: Every Slash Command of the Bot', heading: 'Mineron commands',
+            description: `All ${GAME.count} slash commands of the Mineron Discord bot and what they do: digging, hunting, fishing, clans, crates, the shop and server settings.`,
+            intro: `Mineron has ${GAME.count} commands, but you only need \`/play\` to start. Almost everything opens from the buttons there, the commands are shortcuts. The [guide](guide) explains how the game works.`,
+        },
+        tr: {
+            title: 'Mineron Komutları: Discord Botunun Bütün Komutları', heading: 'Mineron komutları',
+            description: `Mineron Discord botunun ${GAME.count} komutu ve ne işe yaradıkları: kazı, av, balık, klan, kasa, mağaza ve sunucu ayarları.`,
+            intro: `Mineron'da ${GAME.count} komut var ama başlamak için \`/play\` yeter. Neredeyse her şey oradaki düğmelerden açılır, komutlar kestirme yoldur. Oyunun nasıl işlediğini [rehber](guide) anlatır.`,
+        },
+    },
+};
+
 const html = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/`(.+?)`/g, '<code>$1</code>')
@@ -283,7 +312,8 @@ const pathOf = (locale, page) => `/${locale === 'tr' ? 'tr/' : ''}${page === 'in
 const layout = (locale, page, { title, description, body, data }) => {
     const t = UI[locale];
     const other = locale === 'en' ? 'tr' : 'en';
-    const link = (name, label) => (name === page ? `<span aria-current="page">${label}</span>` : `<a href="${pathOf(locale, name)}">${label}</a>`);
+    const link = (name, label, wide = '') => (name === page ? `<span${wide} aria-current="page">${label}</span>` : `<a${wide} href="${pathOf(locale, name)}">${label}</a>`);
+    const wide = ' class="wide"'; // telefonda sığmaz, banner ana sayfaya zaten götürür
     return `<!DOCTYPE html>
 <html lang="${locale}">
 <head>
@@ -315,7 +345,7 @@ const layout = (locale, page, { title, description, body, data }) => {
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
 <a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="${attr(page === 'index' ? t.bannerAlt : t.home)}" fetchpriority="high"></a>
-<nav class="wrap">${link('index', t.home)}<a href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
+<nav class="wrap">${link('index', t.home, wide)}${link('guide', t.guide)}${link('commands', t.commands)}<a${wide} href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
 </header>
 ${body}
 <footer class="wrap">
@@ -345,6 +375,75 @@ ${sections.map(([name, parts], i) => `<section id="s${i + 1}"><h2>${i + 1}. ${ht
 </article>
 </div>
 </main>`,
+    });
+};
+
+// Rehber metnindeki satırlar: "1. " ve "- " liste olur, komutlar komutlar sayfasına bağlanır
+const commandId = (name) => name.replace(' ', '-');
+const commandIds = new Set(GAME.commands.flatMap(({ rows }) => rows.map(({ name }) => commandId(name))));
+const guideLine = (line) => html(line).replace(/<code>\/([a-z ]+)<\/code>/g, (code, name) => {
+    if (!commandIds.has(commandId(name))) throw new Error(`rehberdeki /${name} komut listesinde yok`);
+    return `<a class="to" href="commands#${commandId(name)}">${code}</a>`;
+});
+const guideText = (text) => {
+    const parts = [];
+    for (const line of text.split('\n').filter(Boolean)) {
+        const [, mark, rest] = line.match(/^(\d+\.|-) (.+)/) ?? [];
+        const tag = mark && (mark === '-' ? 'ul' : 'ol');
+        if (!tag) parts.push(`<p>${guideLine(line)}</p>`);
+        else if (parts.at(-1)?.tag === tag) parts.at(-1).items.push(rest);
+        else parts.push({ tag, items: [rest] });
+    }
+    return parts.map((part) => (part.tag ? `<${part.tag}>${part.items.map((item) => `<li>${guideLine(item)}</li>`).join('')}</${part.tag}>` : part)).join('');
+};
+
+const TOPIC_ART = {
+    start: 'helmet', upgrade: 'pickaxe', crates: 'chest', animals: 'paw', fishing: 'fish', waits: 'hourglass', garden: 'flower', quests: 'target',
+    race: 'crown', events: 'calendar', branches: 'bolt', clans: 'shield', together: 'boss', games: 'dice', rebirth: 'again', prestige: 'crystal',
+};
+
+const gamePage = (locale, page, { contents, body, script = '' }) => {
+    const { title, description, heading, intro } = GAME_PAGES[page][locale];
+    return layout(locale, page, {
+        title, description,
+        body: `<main class="wrap ${page}">
+<h1>${html(heading)}</h1>
+<p class="intro">${html(intro)}</p>
+<div class="columns">
+<nav class="contents" aria-label="${UI[locale].contents}"><ol>${contents.map(([id, name]) => `<li><a href="#${id}">${html(name)}</a></li>`).join('')}</ol></nav>
+<article>
+${body}
+</article>
+</div>
+</main>${script}`,
+    });
+};
+
+const guide = (locale) => {
+    const topics = GAME.guide[locale];
+    return gamePage(locale, 'guide', {
+        contents: topics.map(({ id, name }) => [id, name]),
+        body: topics.map(({ id, name, text }) => `<section id="${id}"><h2>${art(TOPIC_ART[id])}${html(name)}</h2>${guideText(text)}</section>`).join('\n'),
+    });
+};
+
+// Klan ve parti komutları oyun listesini ikiye katlar, kendi başlıklarında dururlar
+const GROUPS = [{ id: 'clan', name: { en: 'Clan', tr: 'Klan' } }, { id: 'party', name: { en: 'Party', tr: 'Parti' } }];
+const groupOf = ({ name }) => GROUPS.find(({ id }) => name.startsWith(`${id} `));
+const COMMANDS = GAME.commands.flatMap((category) => [
+    { ...category, rows: category.rows.filter((row) => !groupOf(row)) },
+    ...GROUPS.map((group) => ({ ...group, rows: category.rows.filter((row) => groupOf(row) === group) })),
+]).filter(({ rows }) => rows.length);
+
+const commands = (locale) => {
+    const t = UI[locale];
+    const row = ({ name, text, options, manager }) => `<div id="${commandId(name)}"><dt><code>/${name}</code></dt><dd>${html(text[locale])}${manager ? ` ${t.manager}` : ''}${options.map((option) => `<span class="option"><b>${option.name}</b> ${html(option.text[locale])}</span>`).join('')}</dd></div>`;
+    return gamePage(locale, 'commands', {
+        contents: COMMANDS.map(({ id, name }) => [`list-${id}`, name[locale]]),
+        body: `<p class="search" hidden><input type="search" placeholder="${t.search}" aria-label="${t.search}" autocomplete="off" spellcheck="false"></p>
+<p class="none" role="status"></p>
+${COMMANDS.map(({ id, name, rows }) => `<section id="list-${id}"><h2>${html(name[locale])}</h2><dl>${rows.map(row).join('')}</dl></section>`).join('\n')}`,
+        script: `\n<script src="/commands.js" data-none="${t.noMatch}"></script>`,
     });
 };
 
@@ -409,16 +508,18 @@ const home = (locale) => {
 mkdirSync('tr', { recursive: true });
 for (const [locale, dir] of [['en', ''], ['tr', 'tr/']]) {
     writeFileSync(`${dir}index.html`, home(locale));
+    writeFileSync(`${dir}guide.html`, guide(locale));
+    writeFileSync(`${dir}commands.html`, commands(locale));
     for (const page of Object.keys(PAGES)) writeFileSync(`${dir}${page}.html`, doc(locale, page));
 }
-for (const [name, text] of Object.entries(llms({ site: SITE, support: SUPPORT, invite: INVITE, ui: UI, pages: PAGES, dateOf }))) writeFileSync(name, text);
+for (const [name, text] of Object.entries(llms({ site: SITE, support: SUPPORT, invite: INVITE, ui: UI, pages: PAGES, dateOf, game: { ...GAME, commands: COMMANDS }, gamePages: GAME_PAGES }))) writeFileSync(name, text);
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 // Sade tutulur: dil bağlantıları sayfaların <head> kısmında, buraya konunca tarayıcı haritayı düz yazı gibi gösteriyor.
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${['index', ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `  <url>
+${['index', ...Object.keys(GAME_PAGES), ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `  <url>
     <loc>${SITE}${pathOf(locale, page)}</loc>
-    <lastmod>${page === 'index' ? HOME_UPDATED : UPDATED}</lastmod>
+    <lastmod>${page === 'index' ? HOME_UPDATED : page in GAME_PAGES ? GAME.updated : UPDATED}</lastmod>
   </url>`)).join('\n')}
 </urlset>
 `);

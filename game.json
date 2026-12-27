@@ -1,0 +1,1116 @@
+{
+ "updated": "2026-12-27",
+ "guide": {
+  "en": [
+   {
+    "id": "start",
+    "name": "Getting started",
+    "text": "Your miner digs on its own, even while you are away. The blocks pile up in your storage.\n\n1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.\n2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.\n3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.\n4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.\n5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.\n\n`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come."
+   },
+   {
+    "id": "upgrade",
+    "name": "Pickaxe, storage and level",
+    "text": "**Pickaxe:** you have one pickaxe. It gets faster with every level and turns into a better one at levels 25, 50, 100, 150, 200: `/pickaxe`.\n\n**Storage:** it grows the same way, from a chest to a shulker box: `/storage`. A bigger one lets you stay away longer.\n\nThe blue upgrade button in your camp spends as much as you can afford. To pick the number of levels yourself, use `/upgrade`. Levels have no limit.\n\n**Your level** goes up as you sell blocks and improves your mine: new ores appear and the valuable ones show up more often. See the chances with `/ores`. Some levels also give a crate the first time you reach them.\n\n**Dimensions:** the ores of a new dimension are worth more. Each one asks for a pickaxe level and a level of yours. Once it is open you choose where to dig: `/dimensions`."
+   },
+   {
+    "id": "crates",
+    "name": "Crates and boosters",
+    "text": "Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.\n\n**Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.\n\nBoosters raise your mining speed, storage size or sell price for a short time. Start them with `/use`.\n**Tip:** start a sell price booster just before you sell a full storage.\n\nYou can also buy crates and boosters in `/shop`. Its stock is limited and comes back every day."
+   },
+   {
+    "id": "animals",
+    "name": "Animals",
+    "text": "Go hunting with `/hunt`, every 5 minutes at first. The animal often gets away.\n\nEvery animal gives a small **permanent** bonus. Rarer ones give more. Catch the same animal again to level it up, with no level limit. Epic animals also make weaker ones stronger, mythical ones make upgrades cheaper.\n1% of the animals you catch turn golden and work x2 forever. See your collection with `/zoo`.\n\nWhen an animal gets away you find 1-2 shards. Use them in `/zoo` to upgrade an animal, spend them all with one button, or to get a missing mythical one for 150 shards. Mythical animals have special powers: `/abilities`. Every animal and its bonus: `/petinfo`."
+   },
+   {
+    "id": "fishing",
+    "name": "Fishing",
+    "text": "Go fishing with `/fish`, every 5 minutes at first. The fish is sold right away.\n\nSometimes you also pull up a treasure: shards, a booster or a crate. Every fish gives fishing XP, and each fishing level raises the treasure chance. Levels have no limit."
+   },
+   {
+    "id": "waits",
+    "name": "Waits",
+    "text": "Some buttons take a while to open again. The further you get, the shorter the wait.\n\n**Mine, Hunt and Fish:** 5 minutes at first, down to 2 minutes.\n**The same button or command again:** 5 seconds at first, down to 1 second. **Sell** skips this when a perfect sale is due.\n**Another button or command:** 1 second.\n\n**What makes Mine, Hunt and Fish faster?**\n- Every level you gain: 1 second, up to 30. Your best level counts.\n- Every rebirth: 1 second, up to 25.\n- Every prestige: 25 seconds.\n\nPressing again gets faster at the same pace, and a rebirth or prestige never makes a wait longer. Crystals, talismans, prestige upgrades, your party and the crown shop can shorten some of them even more.\n\nIf you press too early, the note appears inside your card. See your own waits in `/multipliers`."
+   },
+   {
+    "id": "garden",
+    "name": "Garden",
+    "text": "Open your garden with `/flower` and choose what to plant. It goes into all of your free plots; you start with 3.\n\nThe quickest flower is ready in 15 minutes. Flowers never wither, so you can harvest whenever you like.\nHarvesting gives XP. Higher garden levels bring new flowers, more plots and a better hoe, which makes flowers grow faster.\n\nBonemeal moves all your flowers 30 minutes ahead. You get a new one every 60 minutes."
+   },
+   {
+    "id": "quests",
+    "name": "Quests",
+    "text": "You get three new quests every day. See them with `/quest`.\n\nOne is easy, one medium and one hard. They pay 15, 30 and 60 minutes' worth of digging and 1, 2 and 3 Quest Crates. Finishing all three gives one more crate. The rewards arrive on their own, there is nothing to collect."
+   },
+   {
+    "id": "race",
+    "name": "Weekly race and crowns",
+    "text": "Everything you do gives points in the weekly race: `/race`. Your level does not matter, so beginners can win too. The race starts over every Monday.\n\nYou win **crowns** at certain points, up to 4000, and the 10 best players get more at the end of the week if they have at least 100 points. The rewards arrive on their own. If your waits are shorter, each dig, hunt and catch gives fewer points, so the race stays fair.\nSpend crowns in the `/crownshop` on perks for animals, prestige, fishing and the garden. They are never reset. Some things there can be bought again and again, such as a rebirth that resets nothing."
+   },
+   {
+    "id": "events",
+    "name": "Event weeks",
+    "text": "Once every four weeks there is an event that lasts one week: `/event`. Everyone who joins starts from zero with a separate profile and special rules, for example a higher sell price. Your main game stays exactly as it is, and you can switch between the two whenever you like.\n\nWhile you are in the event, `/sell`, `/upgrade` and the other commands work there. Your clan, party, VIP and crown shop always belong to your main game.\nYour first rebirth in the event gives a badge that stays on your profile. When the event ends you get **crowns** for the rebirths you did in it, and the best players get more, up to 25. The rewards arrive on their own. The top 3 also get a gold badge.\nIn the **Duo Adventure** you and your partner (`/partner`) play for one score.\n\n**Special days:** on holidays, at New Year, on Halloween and on many other days everyone gets a boost on its own. See the next ones in `/event`."
+   },
+   {
+    "id": "branches",
+    "name": "Branches, talismans and karma",
+    "text": "**Branches:** pick one of 8 branches that fits how you play, such as Fishing or Selling: `/branch`. It levels up as you do its work, with no limit, and some of its rewards stay even after you switch.\n**Talismans:** they come with prestiges. Wear the ones that help you in `/talisman` and merge three into a better one.\n**Karma:** `/pray` gives 10 once a day. Choose what it is used for in `/karma`.\n**Perfect sale:** selling again a few seconds after a sale pays more. The rhythm and the bonus of the day: `/perfect`.\n\nEverything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. If you want a direct message when your flowers, storage or rewards are ready, turn it on in `/notifications`."
+   },
+   {
+    "id": "clans",
+    "name": "Clans",
+    "text": "Everything is on the buttons of `/clan view`: start your own clan, or choose one from the list and join or apply. A clan starts with room for 10 members, and every clan level adds one more, up to 25.\n\nThe clan earns XP when you dig by hand (1), hunt (1), fish (1), harvest a flower (1) or finish a quest (10). If your waits are shorter, digging, hunting and fishing do not bring XP every time.\nEvery clan level raises the sell price of all members by 1%. Hunting and fishing also hit the weekly clan boss (`/clan boss`), and everyone who hit it gets a reward when it falls. The clan also gets a booster: start it with `/clan booster` and all members sell for x1.5 for 30 minutes. In `/clan farm` you grow crops together, and when you hunt or fish, a clan mate sometimes joins you for free. See the best clans with `/top`.\n\nThe leader chooses in `/clan settings` whether players join freely, by request or only with an invite, and the level, rebirths or prestiges they need. The leader and the officers answer the requests in `/clan applications`. Every boss you beat opens an emblem for the clan."
+   },
+   {
+    "id": "together",
+    "name": "World boss, party and VIP",
+    "text": "**World boss:** every rebirth and prestige in Mineron hits the same boss: `/worldboss`. When it falls, everyone sells for x2 for 24 hours.\n**Party:** team up with up to 5 players for a while with `/party invite`. You wait less for fish and help each other's Fishing branch.\n**Partner:** pick one player with `/partner`. You both sell for 5% more until one of you leaves.\n**VIP:** 10 crowns give 3 days of faster digging and daily extras: `/vip`. The first 3 days are free."
+   },
+   {
+    "id": "games",
+    "name": "Betting games",
+    "text": "Bet your game money in `/slot`, `/coinflip` and `/blackjack`. Your highest bet is 60 minutes' worth of digging.\n\nIn the long run all of them take a little more than they give. Play for fun, not to get rich.\n\nServer admins can turn these games off with `/gambling`."
+   },
+   {
+    "id": "rebirth",
+    "name": "Rebirth",
+    "text": "Your first `/rebirth` needs both your pickaxe and your storage at level 100. You see your next goal in `/play`.\n\nYour money, your level, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Open dimensions, crates, boosters, animals and your garden stay.\nEach rebirth asks for more than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes."
+   },
+   {
+    "id": "prestige",
+    "name": "Prestige and crystals",
+    "text": "At rebirth 25, with your pickaxe and storage at level 200, you can trade all your rebirths for tokens: `/prestige`. Tokens buy upgrades that never reset, `/prestigeinfo` explains each one. Each prestige also makes your `/prestigekit` bigger, and new card colors open along the way: `/settings`.\n\nEvery 5 prestiges raise your Prestige Master level, and each level gives something new: `/prestigemaster`.\n\n**Crystals** open at prestige 2. Get a mystery crystal every week with `/crystalkit`, then open it in `/crystals` and pick 1 of 3. A crystal works until your next prestige, so the best time to use it is right after one. Some crystals are only good, others also make something worse or change the rules of the game."
+   }
+  ],
+  "tr": [
+   {
+    "id": "start",
+    "name": "Başlangıç",
+    "text": "Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.\n\n1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.\n2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.\n3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.\n4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.\n5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.\n\nNeyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün."
+   },
+   {
+    "id": "upgrade",
+    "name": "Kazma, depo ve seviye",
+    "text": "**Kazma:** tek bir kazman var. Her seviyede hızlanır, 25, 50, 100, 150, 200. seviyelerde daha iyi bir kazmaya dönüşür: `/pickaxe`.\n\n**Depo:** aynı şekilde sandıktan shulker kutusuna kadar büyür: `/storage`. Büyük depoyla daha uzun süre ara verebilirsin.\n\nKamptaki mavi yükseltme düğmesi paranın yettiği kadar yükseltir. Kaç seviye olacağını kendin seçmek için `/upgrade` kullan. Seviye sınırı yok.\n\n**Senin seviyen** blok sattıkça artar ve madenini geliştirir: yeni madenler çıkar, değerli olanlar sıklaşır. Oranları `/ores` gösterir. Bazı seviyelere ilk kez çıkınca kasa da kazanırsın.\n\n**Boyutlar:** yeni boyutun madenleri daha değerlidir. Her biri belli bir kazma seviyesi ve belli bir seviye ister. Açılınca nerede kazacağını sen seçersin: `/dimensions`."
+   },
+   {
+    "id": "crates",
+    "name": "Kasalar ve güçlendirmeler",
+    "text": "Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler ve klanınla kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.\n\n**Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.\n\nGüçlendirmeler kazı hızını, depo boyutunu veya satış fiyatını kısa süreliğine artırır. `/use` ile başlatırsın.\n**İpucu:** satış fiyatı güçlendirmesini, dolu depoyu satmadan hemen önce başlat.\n\nKasaları ve güçlendirmeleri `/shop` içinden de satın alabilirsin. Stok sınırlıdır ve her gün yenilenir."
+   },
+   {
+    "id": "animals",
+    "name": "Hayvanlar",
+    "text": "`/hunt` ile ava çık, başta 5 dakikada bir çıkabilirsin. Hayvan sık sık kaçar.\n\nHer hayvan küçük ama **kalıcı** bir bonus verir, nadir olanlar daha çok verir. Aynı hayvanı tekrar yakalarsan seviyesi artar, seviye sınırı yok. Epik hayvanlar zayıf olanları güçlendirir, mitikler yükseltmeleri ucuzlatır.\nYakaladığın hayvanların %1 kadarı altın olur ve hep 2 kat etki eder. Koleksiyonunu `/zoo` ile görürsün.\n\nHayvan kaçınca 1-2 parça bulursun. Bunlarla `/zoo` içinde hayvanını yükseltir, tek düğmeyle hepsini en kazançlılara dağıtır ya da eksik bir mitik hayvanı 150 parçaya alırsın. Mitik hayvanların özel güçleri var: `/abilities`. Bütün hayvanlar ve bonusları: `/petinfo`."
+   },
+   {
+    "id": "fishing",
+    "name": "Balıkçılık",
+    "text": "`/fish` ile balık tut, başta 5 dakikada bir tutabilirsin. Balık hemen satılır.\n\nBazen oltana hazine de takılır: parça, güçlendirme veya kasa. Her balık balıkçılık XP'si verir. Balıkçılık seviyen arttıkça hazine şansın büyür, seviye sınırı yok."
+   },
+   {
+    "id": "waits",
+    "name": "Bekleme süreleri",
+    "text": "Bazı düğmeler bastıktan sonra bir süre bekletir. Oyunda ilerledikçe bu süre kısalır.\n\n**Kaz, Avlan ve Balık:** başta 5 dakika, ilerledikçe 2 dakikaya kadar iner.\n**Aynı düğme veya komut:** başta 5 saniye, ilerledikçe 1 saniyeye kadar iner. Kusursuz satış zamanı gelince **Sat** bunu beklemez.\n**Başka düğme veya komut:** 1 saniye.\n\n**Kaz, Avlan ve Balık'ı ne kısaltır?**\n- Atladığın her seviye 1 saniye, en çok 30. En yüksek seviyen sayılır.\n- Her rebirth 1 saniye, en çok 25.\n- Her prestij 25 saniye.\n\nAynı düğmenin beklemesi de aynı hızla kısalır, rebirth veya prestij atınca hiçbiri uzamaz. Kristaller, tılsımlar, prestij yükseltmeleri, parti ve taç mağazası bazılarını daha da kısaltabilir.\n\nErken basarsan uyarı kartının içinde çıkar. Kendi sürelerini `/multipliers` ile görürsün."
+   },
+   {
+    "id": "garden",
+    "name": "Bahçe",
+    "text": "`/flower` ile bahçeni aç ve ekeceğin çiçeği seç. Bütün boş yerlere o ekilir, başta 3 yerin var.\n\nEn hızlı çiçek 15 dakikada büyür. Çiçekler solmaz, istediğin zaman toplarsın.\nTopladıkça XP kazanırsın. Bahçenin seviyesi arttıkça yeni çiçekler, yeni yerler ve çiçekleri daha çabuk büyüten çapalar açılır.\n\nKemik tozu bütün çiçeklerini 30 dakika ilerletir. 60 dakikada bir yenisi gelir."
+   },
+   {
+    "id": "quests",
+    "name": "Görevler",
+    "text": "Her gün üç yeni görev gelir. `/quest` ile görürsün.\n\nBiri kolay, biri orta, biri zordur. Sırayla 15, 30 ve 60 dakikalık kazı kadar para ve 1, 2 ve 3 Görev Kasası verirler. Üçünü de bitirince bir kasa daha kazanırsın. Ödüller kendiliğinden gelir, toplaman gerekmez."
+   },
+   {
+    "id": "race",
+    "name": "Haftalık yarış ve taçlar",
+    "text": "Yaptığın her iş haftalık yarışta puan verir: `/race`. Seviyen önemli değil, yeni başlayan da kazanabilir. Yarış her pazartesi baştan başlar.\n\nBelli puanları geçince (en çok 4000) **taç** kazanırsın. En az 100 puanı olan ilk 10 oyuncu hafta sonunda ayrıca taç alır. Ödüller kendiliğinden gelir. Beklemesi kısalan oyuncunun her kazısı, avı ve balığı daha az puan verir, böylece yarış herkes için adil kalır.\nTaçları `/crownshop` içinde hayvan, prestij, balıkçılık ve bahçe avantajlarına harcarsın. Bunlar hiç sıfırlanmaz. Bazı şeyleri tekrar tekrar alabilirsin, örneğin hiçbir şeyi sıfırlamayan bir rebirth."
+   },
+   {
+    "id": "events",
+    "name": "Etkinlik haftaları",
+    "text": "Dört haftada bir, bir hafta süren bir etkinlik olur: `/event`. Katılan herkes ayrı bir profille sıfırdan ve özel kurallarla başlar, örneğin satış fiyatı daha yüksektir. Ana oyunun olduğu gibi durur, ikisi arasında istediğin an geçebilirsin.\n\nEtkinlikteyken `/sell`, `/upgrade` ve diğer komutlar orada çalışır. Klan, parti, VIP ve taç mağazası her zaman ana oyununa aittir.\nEtkinlikteki ilk rebirth'ün, profilinde hep kalan bir rozet kazandırır. Etkinlik bitince orada attığın rebirth'lere göre **taç** alırsın, en iyi oyuncular ayrıca 25 taca kadar kazanır. Ödüller kendiliğinden gelir. İlk 3 ayrıca altın rozet alır.\n**İkili Macera** etkinliğinde ortağınla (`/partner`) tek skor için oynarsınız.\n\n**Özel günler:** bayramlarda, yılbaşında, Cadılar Bayramı'nda ve başka birçok günde herkese kendiliğinden güçlendirme gelir. Sıradakileri `/event` sayfasında görürsün."
+   },
+   {
+    "id": "branches",
+    "name": "Dallar, tılsımlar ve karma",
+    "text": "**Dallar:** Balıkçılık veya Satış gibi 8 daldan oynayışına uyanı seç: `/branch`. O dalın işini yaptıkça sınırsız gelişir, bazı ödülleri dalını değiştirsen de sende kalır.\n**Tılsımlar:** prestijle gelir. İşine yarayanı `/talisman` içinde takar, üç tanesini birleştirip daha iyisini yaparsın.\n**Karma:** `/pray` günde bir kez 10 karma verir. Neye harcanacağını `/karma` içinde seçersin.\n**Kusursuz satış:** satıştan birkaç saniye sonra yeniden satarsan daha çok kazanırsın. Temposu ve günün bonusu: `/perfect`.\n\nSende olan her şey `/inventory` içinde, bonuslarının nereden geldiği `/multipliers` içinde. Oyunu `/settings` ile kendine göre ayarlarsın. Çiçeklerin, depon veya ödüllerin hazır olunca özel mesaj almak istersen `/notifications` ile açarsın."
+   },
+   {
+    "id": "clans",
+    "name": "Klanlar",
+    "text": "Her şey `/clan view` düğmelerinde: kendi klanını kur ya da listeden bir klan seçip katıl veya başvur. Klan 10 kişilik başlar, her seviyede bir kişilik daha yer açılır, en fazla 25 kişi olur.\n\nElle kazı 1, av 1, balık 1, toplanan çiçek 1, biten görev 10 klan XP'si kazandırır. Beklemesi kısalan oyuncunun kazısı, avı ve balığı her seferinde XP getirmez.\nKlanın her seviyesi bütün üyelerin satış fiyatını %1 artırır. Av ve balık haftalık klan boss'una da vurur (`/clan boss`), yenilince ona vuran herkes ödül alır. Klana da bir güçlendirme gelir: `/clan booster` ile başlatırsınız, 30 dakika boyunca bütün üyeler x1.5 fiyata satar. `/clan farm` ile birlikte ürün yetiştirirsiniz, avlanırken veya balık tutarken bazen bir klan arkadaşın da bedavaya katılır. En iyi klanları `/top` ile görürsün.\n\nLider `/clan settings` ile klana herkesin mi, başvuranların mı, yoksa yalnızca davetlilerin mi gireceğini ve gereken seviyeyi, rebirth'ü veya prestiji seçer. Başvurulara lider ve yardımcıları `/clan applications` ile bakar. Yenilen her boss klana bir amblem açar."
+   },
+   {
+    "id": "together",
+    "name": "Dünya boss'u, parti ve VIP",
+    "text": "**Dünya boss'u:** Mineron'daki her rebirth ve prestij aynı boss'a vurur: `/worldboss`. Yenilince herkes 24 saat boyunca x2 fiyata satar.\n**Parti:** `/party invite` ile bir süreliğine en fazla 5 kişilik takım kurarsın. Balık için daha az bekler, birbirinizin Balıkçılık dalını geliştirirsiniz.\n**Ortak:** `/partner` ile bir oyuncu seçersin. Biriniz ayrılana kadar ikiniz de %5 pahalıya satarsınız.\n**VIP:** 10 taca 3 gün daha hızlı kazı ve günlük ekler: `/vip`. İlk 3 gün bedava."
+   },
+   {
+    "id": "games",
+    "name": "Bahis oyunları",
+    "text": "Oyun paranla `/slot`, `/coinflip` ve `/blackjack` oynayabilirsin. En yüksek bahsin 60 dakikalık kazı kadardır.\n\nUzun vadede hepsi verdiğinden biraz fazlasını alır. Zengin olmak için değil, eğlenmek için oyna.\n\nSunucu yöneticileri bu oyunları `/gambling` ile kapatabilir."
+   },
+   {
+    "id": "rebirth",
+    "name": "Rebirth",
+    "text": "İlk `/rebirth` için kazman da depon da 100. seviye olmalı. Sıradaki şartını `/play` içinde, **Yolculuğun** bölümünde görürsün.\n\nParan, seviyen, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.\nHer rebirth bir öncekinden daha fazlasını ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir."
+   },
+   {
+    "id": "prestige",
+    "name": "Prestij ve kristaller",
+    "text": "Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince bütün rebirth'lerini jetonla değiştirebilirsin: `/prestige`. Jetonla hiç sıfırlanmayan yükseltmeler alırsın, her birinin ne yaptığını `/prestigeinfo` anlatır. Her prestij `/prestigekit` paketini de büyütür, arada yeni kart renkleri açılır: `/settings`.\n\nHer 5 prestijde Prestige Master seviyen artar, her seviye yeni bir şey verir: `/prestigemaster`.\n\n**Kristaller** 2. prestijde açılır. `/crystalkit` ile her hafta bir gizemli kristal al, `/crystals` içinde aç ve 3 kristalden birini seç. Kristal sonraki prestijine kadar etki eder, bu yüzden en iyisi prestijden hemen sonra kullanmaktır. Bazı kristaller yalnızca iyidir, bazıları bir şeyi kötüleştirir veya oyunun kurallarını değiştirir."
+   }
+  ]
+ },
+ "count": 64,
+ "commands": [
+  {
+   "id": "game",
+   "name": {
+    "en": "Game",
+    "tr": "Oyun"
+   },
+   "rows": [
+    {
+     "name": "abilities",
+     "text": {
+      "en": "Use the special powers of your mythical animals.",
+      "tr": "Mitik hayvanlarının özel güçlerini kullan."
+     },
+     "options": []
+    },
+    {
+     "name": "branch",
+     "text": {
+      "en": "Choose a branch and level it up.",
+      "tr": "Bir dal seç ve geliştir."
+     },
+     "options": []
+    },
+    {
+     "name": "checklist",
+     "text": {
+      "en": "See what is ready and what you are waiting for.",
+      "tr": "Nelerin hazır olduğunu, neleri beklediğini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "clan view",
+     "text": {
+      "en": "See a clan and its members.",
+      "tr": "Bir klanı ve üyelerini gör."
+     },
+     "options": [
+      {
+       "name": "name",
+       "text": {
+        "en": "Name of the clan (default: your own)",
+        "tr": "Klanın adı (boş bırakırsan kendi klanın)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan boss",
+     "text": {
+      "en": "Fight this week's boss with your clan.",
+      "tr": "Klanınla haftanın boss'una karşı savaş."
+     },
+     "options": []
+    },
+    {
+     "name": "clan farm",
+     "text": {
+      "en": "Grow crops together with your clan.",
+      "tr": "Klanınla birlikte ürün yetiştir."
+     },
+     "options": []
+    },
+    {
+     "name": "clan booster",
+     "text": {
+      "en": "Leader, officers: start the clan booster.",
+      "tr": "Lider, yardımcılar: güçlendirmeyi başlat."
+     },
+     "options": []
+    },
+    {
+     "name": "clan create",
+     "text": {
+      "en": "Start your own clan.",
+      "tr": "Kendi klanını kur."
+     },
+     "options": [
+      {
+       "name": "name",
+       "text": {
+        "en": "Name of the clan",
+        "tr": "Klanın adı"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan join",
+     "text": {
+      "en": "Join a clan.",
+      "tr": "Bir klana katıl."
+     },
+     "options": [
+      {
+       "name": "name",
+       "text": {
+        "en": "Name of the clan (default: show clans you can join)",
+        "tr": "Klanın adı (boş bırakırsan katılabileceklerin gösterilir)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan leave",
+     "text": {
+      "en": "Leave your clan.",
+      "tr": "Klanından ayrıl."
+     },
+     "options": []
+    },
+    {
+     "name": "clan applications",
+     "text": {
+      "en": "Leader, officers: answer join requests.",
+      "tr": "Lider, yardımcılar: başvurulara bak."
+     },
+     "options": []
+    },
+    {
+     "name": "clan members",
+     "text": {
+      "en": "Leader, officers: manage the members.",
+      "tr": "Lider, yardımcılar: üyeleri yönet."
+     },
+     "options": []
+    },
+    {
+     "name": "clan settings",
+     "text": {
+      "en": "Leader: choose who can join, and more.",
+      "tr": "Lider: kimler katılsın, amblem ve ad."
+     },
+     "options": []
+    },
+    {
+     "name": "clan invite",
+     "text": {
+      "en": "Leader, officers: invite a player.",
+      "tr": "Lider, yardımcılar: bir oyuncuyu davet et."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan kick",
+     "text": {
+      "en": "Leader, officers: remove a member.",
+      "tr": "Lider, yardımcılar: bir üyeyi çıkar."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan promote",
+     "text": {
+      "en": "Leader: make a member an officer.",
+      "tr": "Lider: bir üyeyi yardımcın yap."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan demote",
+     "text": {
+      "en": "Leader: remove an officer's rank.",
+      "tr": "Lider: bir üyenin yardımcılığını al."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan rename",
+     "text": {
+      "en": "Leader: rename the clan.",
+      "tr": "Lider: klanın adını değiştir."
+     },
+     "options": [
+      {
+       "name": "name",
+       "text": {
+        "en": "Name of the clan",
+        "tr": "Klanın adı"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan requirements",
+     "text": {
+      "en": "Leader: set or clear join requirements.",
+      "tr": "Lider: katılma şartı koy ya da kaldır."
+     },
+     "options": [
+      {
+       "name": "level",
+       "text": {
+        "en": "Highest level needed (empty: none)",
+        "tr": "Gereken en yüksek seviye (boşsa şart yok)"
+       }
+      },
+      {
+       "name": "rebirth",
+       "text": {
+        "en": "Rebirths needed (empty: none)",
+        "tr": "Gereken rebirth (boşsa şart yok)"
+       }
+      },
+      {
+       "name": "prestige",
+       "text": {
+        "en": "Prestiges needed (empty: none)",
+        "tr": "Gereken prestij (boşsa şart yok)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "clan transfer",
+     "text": {
+      "en": "Leader: hand the clan over.",
+      "tr": "Lider: klanı başka bir üyeye devret."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "crystals",
+     "text": {
+      "en": "Open, choose and use your crystals.",
+      "tr": "Kristallerini aç, seç ve kullan."
+     },
+     "options": []
+    },
+    {
+     "name": "dimensions",
+     "text": {
+      "en": "See the dimensions and choose where you dig.",
+      "tr": "Boyutları gör ve nerede kazacağını seç."
+     },
+     "options": []
+    },
+    {
+     "name": "event",
+     "text": {
+      "en": "Join the event week, start from zero and win crowns.",
+      "tr": "Etkinlik haftasına katıl, sıfırdan başla, taç kazan."
+     },
+     "options": []
+    },
+    {
+     "name": "fish",
+     "text": {
+      "en": "Catch fish to sell and look for treasure.",
+      "tr": "Balık tutup sat, hazine ara."
+     },
+     "options": []
+    },
+    {
+     "name": "flower",
+     "text": {
+      "en": "Grow flowers in your garden and harvest rewards.",
+      "tr": "Bahçende çiçek yetiştir, ödülleri topla."
+     },
+     "options": []
+    },
+    {
+     "name": "hunt",
+     "text": {
+      "en": "Catch animals that give permanent bonuses.",
+      "tr": "Kalıcı bonus veren hayvanlar yakala."
+     },
+     "options": []
+    },
+    {
+     "name": "karma",
+     "text": {
+      "en": "Choose what your karma is used for.",
+      "tr": "Karmanın neye harcanacağını seç."
+     },
+     "options": []
+    },
+    {
+     "name": "mine",
+     "text": {
+      "en": "Dig by hand for bonus blocks.",
+      "tr": "Elinle kaz, depona bonus blok ekle."
+     },
+     "options": []
+    },
+    {
+     "name": "ores",
+     "text": {
+      "en": "See your level and how often each ore shows up.",
+      "tr": "Seviyeni ve hangi madenin ne sıklıkla çıktığını gör."
+     },
+     "options": []
+    },
+    {
+     "name": "partner",
+     "text": {
+      "en": "Get a permanent sell bonus together.",
+      "tr": "Birlikte kalıcı satış bonusu kazanın."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Who to ask",
+        "tr": "Kimi davet edeceksin"
+       }
+      }
+     ]
+    },
+    {
+     "name": "party view",
+     "text": {
+      "en": "See your party.",
+      "tr": "Partini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "party create",
+     "text": {
+      "en": "Create a party.",
+      "tr": "Parti kur."
+     },
+     "options": []
+    },
+    {
+     "name": "party invite",
+     "text": {
+      "en": "Invite a player.",
+      "tr": "Bir oyuncuyu davet et."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "party join",
+     "text": {
+      "en": "Join your newest invite.",
+      "tr": "Son parti davetine katıl."
+     },
+     "options": []
+    },
+    {
+     "name": "party leave",
+     "text": {
+      "en": "Leave your party.",
+      "tr": "Partiden ayrıl."
+     },
+     "options": []
+    },
+    {
+     "name": "party kick",
+     "text": {
+      "en": "Owner: remove a member.",
+      "tr": "Sahip: üyeyi partiden çıkar."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Which player",
+        "tr": "Hangi oyuncu"
+       }
+      }
+     ]
+    },
+    {
+     "name": "perfect",
+     "text": {
+      "en": "Learn the perfect sale and see the bonus of the day.",
+      "tr": "Kusursuz satışı öğren, günün bonusunu gör."
+     },
+     "options": []
+    },
+    {
+     "name": "pickaxe",
+     "text": {
+      "en": "See your pickaxe and level it up.",
+      "tr": "Kazmanı gör ve seviyesini yükselt."
+     },
+     "options": []
+    },
+    {
+     "name": "play",
+     "text": {
+      "en": "Open your camp: sell, dig, upgrade and reach every page.",
+      "tr": "Kampını aç: sat, kaz, yükselt, bütün sayfalara buradan geç."
+     },
+     "options": []
+    },
+    {
+     "name": "prestige",
+     "text": {
+      "en": "Trade your rebirths for permanent upgrades.",
+      "tr": "Rebirth sayını kalıcı yükseltmelerle değiştir."
+     },
+     "options": []
+    },
+    {
+     "name": "prestigeinfo",
+     "text": {
+      "en": "See what each prestige upgrade does and its last level.",
+      "tr": "Prestij yükseltmelerinin ne yaptığını ve son seviyesini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "prestigemaster",
+     "text": {
+      "en": "See your Prestige Master level and its rewards.",
+      "tr": "Prestige Master seviyeni ve ödüllerini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "quest",
+     "text": {
+      "en": "See your daily quests and their rewards.",
+      "tr": "Günlük görevlerini ve ödüllerini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "race",
+     "text": {
+      "en": "Win crowns in the weekly race.",
+      "tr": "Haftalık yarışta taç kazan."
+     },
+     "options": []
+    },
+    {
+     "name": "rebirth",
+     "text": {
+      "en": "Start over with a permanent sell bonus.",
+      "tr": "Kalıcı satış bonusuyla baştan başla."
+     },
+     "options": []
+    },
+    {
+     "name": "sell",
+     "text": {
+      "en": "Sell everything in your storage.",
+      "tr": "Depondaki her şeyi sat."
+     },
+     "options": []
+    },
+    {
+     "name": "storage",
+     "text": {
+      "en": "See your storage and level it up.",
+      "tr": "Deponu gör ve seviyesini yükselt."
+     },
+     "options": []
+    },
+    {
+     "name": "talisman",
+     "text": {
+      "en": "See, wear and merge your talismans.",
+      "tr": "Tılsımlarını gör, tak ve birleştir."
+     },
+     "options": []
+    },
+    {
+     "name": "upgrade",
+     "text": {
+      "en": "Level up your pickaxe or your storage.",
+      "tr": "Kazmanın veya deponun seviyesini yükselt."
+     },
+     "options": [
+      {
+       "name": "item",
+       "text": {
+        "en": "What to upgrade",
+        "tr": "Ne yükseltilsin"
+       }
+      },
+      {
+       "name": "amount",
+       "text": {
+        "en": "How many levels (default: as many as you can afford)",
+        "tr": "Kaç seviye (boş bırakırsan paranın yettiği kadar)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "worldboss",
+     "text": {
+      "en": "The boss every player fights together.",
+      "tr": "Bütün oyuncuların birlikte savaştığı boss."
+     },
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "name": {
+    "en": "Crates and shop",
+    "tr": "Kasalar ve mağaza"
+   },
+   "rows": [
+    {
+     "name": "buy",
+     "text": {
+      "en": "Buy an item from the shop.",
+      "tr": "Mağazadan bir ürün al."
+     },
+     "options": [
+      {
+       "name": "item",
+       "text": {
+        "en": "What to buy",
+        "tr": "Ne alınsın"
+       }
+      },
+      {
+       "name": "amount",
+       "text": {
+        "en": "How many (default: 1)",
+        "tr": "Kaç adet (boş bırakırsan 1)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "claimall",
+     "text": {
+      "en": "Claim every reward that is ready.",
+      "tr": "Hazır olan bütün ödüllerini al."
+     },
+     "options": []
+    },
+    {
+     "name": "crownshop",
+     "text": {
+      "en": "Buy permanent perks with your crowns.",
+      "tr": "Taçlarınla kalıcı avantajlar al."
+     },
+     "options": []
+    },
+    {
+     "name": "crystalkit",
+     "text": {
+      "en": "Claim your weekly mystery crystal.",
+      "tr": "Haftalık gizemli kristalini al."
+     },
+     "options": []
+    },
+    {
+     "name": "daily",
+     "text": {
+      "en": "Claim an Iron Crate every day.",
+      "tr": "Her gün bir Demir Kasa al."
+     },
+     "options": []
+    },
+    {
+     "name": "hourly",
+     "text": {
+      "en": "Claim a Wooden Crate every hour.",
+      "tr": "Her saat bir Tahta Kasa al."
+     },
+     "options": []
+    },
+    {
+     "name": "luck",
+     "text": {
+      "en": "Raise your luck to find more crates.",
+      "tr": "Şansını yükselt, daha çok kasa bul."
+     },
+     "options": []
+    },
+    {
+     "name": "monthly",
+     "text": {
+      "en": "Claim a Mineronite Crate every 30 days.",
+      "tr": "30 günde bir Mineronit Kasa al."
+     },
+     "options": []
+    },
+    {
+     "name": "open",
+     "text": {
+      "en": "Open all of your crates.",
+      "tr": "Bütün kasalarını aç."
+     },
+     "options": []
+    },
+    {
+     "name": "prestigekit",
+     "text": {
+      "en": "Claim Golden Crates every 3 days, more with each prestige.",
+      "tr": "3 günde bir Altın Kasa al, prestij arttıkça sayısı artar."
+     },
+     "options": []
+    },
+    {
+     "name": "shop",
+     "text": {
+      "en": "Buy crates and boosters.",
+      "tr": "Kasa ve güçlendirme satın al."
+     },
+     "options": []
+    },
+    {
+     "name": "use",
+     "text": {
+      "en": "Start your boosters.",
+      "tr": "Güçlendirmelerini başlat."
+     },
+     "options": [
+      {
+       "name": "type",
+       "text": {
+        "en": "Which booster (default: the best of each type)",
+        "tr": "Hangi güçlendirme (boş bırakırsan her türün en iyisi)"
+       }
+      },
+      {
+       "name": "power",
+       "text": {
+        "en": "How strong (default: the strongest you have)",
+        "tr": "Ne kadar güçlü (boş bırakırsan elindeki en güçlüsü)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "vip",
+     "text": {
+      "en": "Try VIP or get it with crowns.",
+      "tr": "VIP'i dene ya da taçla al."
+     },
+     "options": []
+    },
+    {
+     "name": "weekly",
+     "text": {
+      "en": "Claim a Golden Crate every week.",
+      "tr": "Her hafta bir Altın Kasa al."
+     },
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "entertainment",
+   "name": {
+    "en": "Fun",
+    "tr": "Eğlence"
+   },
+   "rows": [
+    {
+     "name": "blackjack",
+     "text": {
+      "en": "Play blackjack against the dealer.",
+      "tr": "Krupiyeye karşı oyun paranla blackjack oyna."
+     },
+     "options": [
+      {
+       "name": "bet",
+       "text": {
+        "en": "How much to bet (default: choose with buttons)",
+        "tr": "Bahis miktarı (boş bırakırsan butonla seçersin)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "coinflip",
+     "text": {
+      "en": "Bet your money on a coin flip.",
+      "tr": "Yazı turada oyun paranla bahis yap."
+     },
+     "options": [
+      {
+       "name": "side",
+       "text": {
+        "en": "Your guess (default: choose with buttons)",
+        "tr": "Tahminin (boş bırakırsan butonla seçersin)"
+       }
+      },
+      {
+       "name": "bet",
+       "text": {
+        "en": "How much to bet (default: choose with buttons)",
+        "tr": "Bahis miktarı (boş bırakırsan butonla seçersin)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "curse",
+     "text": {
+      "en": "Cast a curse and add to your curse count.",
+      "tr": "Lanet oku, lanet sayını artır."
+     },
+     "options": []
+    },
+    {
+     "name": "pray",
+     "text": {
+      "en": "Pray and get karma once a day.",
+      "tr": "Dua et, günde bir kez karma kazan."
+     },
+     "options": []
+    },
+    {
+     "name": "slot",
+     "text": {
+      "en": "Bet your money on the slot machine.",
+      "tr": "Slot makinesinde oyun paranla bahis yap."
+     },
+     "options": [
+      {
+       "name": "bet",
+       "text": {
+        "en": "How much to bet (default: show the payouts)",
+        "tr": "Bahis miktarı (boş bırakırsan kazanç tablosu)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profile",
+   "name": {
+    "en": "Profile",
+    "tr": "Profil"
+   },
+   "rows": [
+    {
+     "name": "bal",
+     "text": {
+      "en": "See your balance and storage.",
+      "tr": "Bakiyeni ve deponu gör."
+     },
+     "options": []
+    },
+    {
+     "name": "deleteprofile",
+     "text": {
+      "en": "Delete all your progress.",
+      "tr": "Bütün ilerlemeni sil."
+     },
+     "options": []
+    },
+    {
+     "name": "inventory",
+     "text": {
+      "en": "Everything you own, and your running boosters.",
+      "tr": "Sende olan her şey ve çalışan güçlendirmelerin."
+     },
+     "options": []
+    },
+    {
+     "name": "multipliers",
+     "text": {
+      "en": "See where your multipliers and chances come from.",
+      "tr": "Çarpanlarının ve şanslarının nereden geldiğini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "notifications",
+     "text": {
+      "en": "Pick what I should message you about when it is ready.",
+      "tr": "Hazır olunca sana özel mesajla haber vereceklerimi seç."
+     },
+     "options": []
+    },
+    {
+     "name": "petinfo",
+     "text": {
+      "en": "See every animal, its bonus and how rare it is.",
+      "tr": "Bütün hayvanları, bonuslarını ve ne kadar nadir olduklarını gör."
+     },
+     "options": []
+    },
+    {
+     "name": "profile",
+     "text": {
+      "en": "See your profile or another player's.",
+      "tr": "Kendi profilini veya başka bir oyuncununkini gör."
+     },
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Whose profile (default: yours)",
+        "tr": "Kimin profili (boş bırakırsan seninki)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "settings",
+     "text": {
+      "en": "Change how the game works for you.",
+      "tr": "Oyunun sana göre nasıl çalışacağını değiştir."
+     },
+     "options": []
+    },
+    {
+     "name": "top",
+     "text": {
+      "en": "See the best players and clans.",
+      "tr": "En iyi oyuncuları ve klanları gör."
+     },
+     "options": [
+      {
+       "name": "category",
+       "text": {
+        "en": "Which leaderboard (default: money)",
+        "tr": "Hangi sıralama (boş bırakırsan para)"
+       }
+      }
+     ]
+    },
+    {
+     "name": "zoo",
+     "text": {
+      "en": "See the animals you caught and their bonuses.",
+      "tr": "Yakaladığın hayvanları ve bonuslarını gör."
+     },
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "bot",
+   "name": {
+    "en": "Bot",
+    "tr": "Bot"
+   },
+   "rows": [
+    {
+     "name": "gambling",
+     "text": {
+      "en": "Turn betting games on or off on this server.",
+      "tr": "Bu sunucuda bahis oyunlarını aç veya kapat."
+     },
+     "options": [
+      {
+       "name": "state",
+       "text": {
+        "en": "On or off",
+        "tr": "Açık mı, kapalı mı"
+       }
+      }
+     ],
+     "manager": true
+    },
+    {
+     "name": "guide",
+     "text": {
+      "en": "Learn how to play.",
+      "tr": "Oyunun nasıl oynandığını öğren."
+     },
+     "options": []
+    },
+    {
+     "name": "help",
+     "text": {
+      "en": "See all commands.",
+      "tr": "Bütün komutları gör."
+     },
+     "options": []
+    },
+    {
+     "name": "invite",
+     "text": {
+      "en": "Add the bot to your own server.",
+      "tr": "Botu kendi sunucuna ekle."
+     },
+     "options": []
+    },
+    {
+     "name": "statistics",
+     "text": {
+      "en": "See the bot's servers, players and ping.",
+      "tr": "Botun sunucu, oyuncu ve gecikme bilgilerini gör."
+     },
+     "options": []
+    },
+    {
+     "name": "support",
+     "text": {
+      "en": "Join the support server.",
+      "tr": "Destek sunucusuna katıl."
+     },
+     "options": []
+    }
+   ]
+  }
+ ]
+}

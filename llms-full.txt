@@ -68,7 +68,7 @@ Start a clan or join one with `/clan view`. Every hunt and every fish hits the w
 
 A rebirth resets your money and gear, but you sell for more forever. Later, prestige brings tokens for new upgrades.
 
-Add Mineron to your server and type `/play` to start.
+Add Mineron to your server and type `/play` to start. The [guide](https://mineron.vion.tr/guide) explains every part of the game.
 
 ## Frequently asked questions
 
@@ -103,6 +103,275 @@ English and Turkish. If your Discord is in Turkish, Mineron speaks Turkish. In e
 ### Can I turn the betting games off?
 
 Yes. An admin can turn off slot, coin flip and blackjack for the whole server with `/gambling`. They only use the money in the game.
+
+---
+
+# How to play Mineron
+
+Source: https://mineron.vion.tr/guide
+
+You can start with a single command and learn the rest as you go. The same guide opens in the game with `/guide`. To see what a command does, press it or open the [commands page](https://mineron.vion.tr/commands).
+
+## Getting started
+
+Your miner digs on its own, even while you are away. The blocks pile up in your storage.
+
+1. Use `/play` to open your camp. You can do almost everything from there: the lines below the buttons open when you press them, and the **...** button has more pages.
+2. Press **Sell** to turn the blocks into money. Your first storage fills up in 42 minutes, then digging stops until you sell.
+3. Press **Mine** (`/mine`) when it turns blue for 8 minutes' worth of extra blocks.
+4. The two **Upgrade** buttons turn blue when you can afford an upgrade. One press levels up as far as your money goes, and your gear turns into better ones on its own.
+5. Collect your free crates with `/hourly` and `/daily`. `/claimall` takes everything that is ready.
+
+`/checklist` shows what is ready and how long the rest takes. `/profile` shows how far you have come.
+
+## Pickaxe, storage and level
+
+**Pickaxe:** you have one pickaxe. It gets faster with every level and turns into a better one at levels 25, 50, 100, 150, 200: `/pickaxe`.
+
+**Storage:** it grows the same way, from a chest to a shulker box: `/storage`. A bigger one lets you stay away longer.
+
+The blue upgrade button in your camp spends as much as you can afford. To pick the number of levels yourself, use `/upgrade`. Levels have no limit.
+
+**Your level** goes up as you sell blocks and improves your mine: new ores appear and the valuable ones show up more often. See the chances with `/ores`. Some levels also give a crate the first time you reach them.
+
+**Dimensions:** the ores of a new dimension are worth more. Each one asks for a pickaxe level and a level of yours. Once it is open you choose where to dig: `/dimensions`.
+
+## Crates and boosters
+
+Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.
+
+**Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.
+
+Boosters raise your mining speed, storage size or sell price for a short time. Start them with `/use`.
+**Tip:** start a sell price booster just before you sell a full storage.
+
+You can also buy crates and boosters in `/shop`. Its stock is limited and comes back every day.
+
+## Animals
+
+Go hunting with `/hunt`, every 5 minutes at first. The animal often gets away.
+
+Every animal gives a small **permanent** bonus. Rarer ones give more. Catch the same animal again to level it up, with no level limit. Epic animals also make weaker ones stronger, mythical ones make upgrades cheaper.
+1% of the animals you catch turn golden and work x2 forever. See your collection with `/zoo`.
+
+When an animal gets away you find 1-2 shards. Use them in `/zoo` to upgrade an animal, spend them all with one button, or to get a missing mythical one for 150 shards. Mythical animals have special powers: `/abilities`. Every animal and its bonus: `/petinfo`.
+
+## Fishing
+
+Go fishing with `/fish`, every 5 minutes at first. The fish is sold right away.
+
+Sometimes you also pull up a treasure: shards, a booster or a crate. Every fish gives fishing XP, and each fishing level raises the treasure chance. Levels have no limit.
+
+## Waits
+
+Some buttons take a while to open again. The further you get, the shorter the wait.
+
+**Mine, Hunt and Fish:** 5 minutes at first, down to 2 minutes.
+**The same button or command again:** 5 seconds at first, down to 1 second. **Sell** skips this when a perfect sale is due.
+**Another button or command:** 1 second.
+
+**What makes Mine, Hunt and Fish faster?**
+- Every level you gain: 1 second, up to 30. Your best level counts.
+- Every rebirth: 1 second, up to 25.
+- Every prestige: 25 seconds.
+
+Pressing again gets faster at the same pace, and a rebirth or prestige never makes a wait longer. Crystals, talismans, prestige upgrades, your party and the crown shop can shorten some of them even more.
+
+If you press too early, the note appears inside your card. See your own waits in `/multipliers`.
+
+## Garden
+
+Open your garden with `/flower` and choose what to plant. It goes into all of your free plots; you start with 3.
+
+The quickest flower is ready in 15 minutes. Flowers never wither, so you can harvest whenever you like.
+Harvesting gives XP. Higher garden levels bring new flowers, more plots and a better hoe, which makes flowers grow faster.
+
+Bonemeal moves all your flowers 30 minutes ahead. You get a new one every 60 minutes.
+
+## Quests
+
+You get three new quests every day. See them with `/quest`.
+
+One is easy, one medium and one hard. They pay 15, 30 and 60 minutes' worth of digging and 1, 2 and 3 Quest Crates. Finishing all three gives one more crate. The rewards arrive on their own, there is nothing to collect.
+
+## Weekly race and crowns
+
+Everything you do gives points in the weekly race: `/race`. Your level does not matter, so beginners can win too. The race starts over every Monday.
+
+You win **crowns** at certain points, up to 4000, and the 10 best players get more at the end of the week if they have at least 100 points. The rewards arrive on their own. If your waits are shorter, each dig, hunt and catch gives fewer points, so the race stays fair.
+Spend crowns in the `/crownshop` on perks for animals, prestige, fishing and the garden. They are never reset. Some things there can be bought again and again, such as a rebirth that resets nothing.
+
+## Event weeks
+
+Once every four weeks there is an event that lasts one week: `/event`. Everyone who joins starts from zero with a separate profile and special rules, for example a higher sell price. Your main game stays exactly as it is, and you can switch between the two whenever you like.
+
+While you are in the event, `/sell`, `/upgrade` and the other commands work there. Your clan, party, VIP and crown shop always belong to your main game.
+Your first rebirth in the event gives a badge that stays on your profile. When the event ends you get **crowns** for the rebirths you did in it, and the best players get more, up to 25. The rewards arrive on their own. The top 3 also get a gold badge.
+In the **Duo Adventure** you and your partner (`/partner`) play for one score.
+
+**Special days:** on holidays, at New Year, on Halloween and on many other days everyone gets a boost on its own. See the next ones in `/event`.
+
+## Branches, talismans and karma
+
+**Branches:** pick one of 8 branches that fits how you play, such as Fishing or Selling: `/branch`. It levels up as you do its work, with no limit, and some of its rewards stay even after you switch.
+**Talismans:** they come with prestiges. Wear the ones that help you in `/talisman` and merge three into a better one.
+**Karma:** `/pray` gives 10 once a day. Choose what it is used for in `/karma`.
+**Perfect sale:** selling again a few seconds after a sale pays more. The rhythm and the bonus of the day: `/perfect`.
+
+Everything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. If you want a direct message when your flowers, storage or rewards are ready, turn it on in `/notifications`.
+
+## Clans
+
+Everything is on the buttons of `/clan view`: start your own clan, or choose one from the list and join or apply. A clan starts with room for 10 members, and every clan level adds one more, up to 25.
+
+The clan earns XP when you dig by hand (1), hunt (1), fish (1), harvest a flower (1) or finish a quest (10). If your waits are shorter, digging, hunting and fishing do not bring XP every time.
+Every clan level raises the sell price of all members by 1%. Hunting and fishing also hit the weekly clan boss (`/clan boss`), and everyone who hit it gets a reward when it falls. The clan also gets a booster: start it with `/clan booster` and all members sell for x1.5 for 30 minutes. In `/clan farm` you grow crops together, and when you hunt or fish, a clan mate sometimes joins you for free. See the best clans with `/top`.
+
+The leader chooses in `/clan settings` whether players join freely, by request or only with an invite, and the level, rebirths or prestiges they need. The leader and the officers answer the requests in `/clan applications`. Every boss you beat opens an emblem for the clan.
+
+## World boss, party and VIP
+
+**World boss:** every rebirth and prestige in Mineron hits the same boss: `/worldboss`. When it falls, everyone sells for x2 for 24 hours.
+**Party:** team up with up to 5 players for a while with `/party invite`. You wait less for fish and help each other's Fishing branch.
+**Partner:** pick one player with `/partner`. You both sell for 5% more until one of you leaves.
+**VIP:** 10 crowns give 3 days of faster digging and daily extras: `/vip`. The first 3 days are free.
+
+## Betting games
+
+Bet your game money in `/slot`, `/coinflip` and `/blackjack`. Your highest bet is 60 minutes' worth of digging.
+
+In the long run all of them take a little more than they give. Play for fun, not to get rich.
+
+Server admins can turn these games off with `/gambling`.
+
+## Rebirth
+
+Your first `/rebirth` needs both your pickaxe and your storage at level 100. You see your next goal in `/play`.
+
+Your money, your level, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Open dimensions, crates, boosters, animals and your garden stay.
+Each rebirth asks for more than the last. At rebirth 25, with your pickaxe and storage at level 200, you can use `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes.
+
+## Prestige and crystals
+
+At rebirth 25, with your pickaxe and storage at level 200, you can trade all your rebirths for tokens: `/prestige`. Tokens buy upgrades that never reset, `/prestigeinfo` explains each one. Each prestige also makes your `/prestigekit` bigger, and new card colors open along the way: `/settings`.
+
+Every 5 prestiges raise your Prestige Master level, and each level gives something new: `/prestigemaster`.
+
+**Crystals** open at prestige 2. Get a mystery crystal every week with `/crystalkit`, then open it in `/crystals` and pick 1 of 3. A crystal works until your next prestige, so the best time to use it is right after one. Some crystals are only good, others also make something worse or change the rules of the game.
+
+---
+
+# Mineron commands
+
+Source: https://mineron.vion.tr/commands
+
+Mineron has 64 commands, but you only need `/play` to start. Almost everything opens from the buttons there, the commands are shortcuts. The [guide](https://mineron.vion.tr/guide) explains how the game works.
+
+## Game
+
+- `/abilities`: Use the special powers of your mythical animals.
+- `/branch`: Choose a branch and level it up.
+- `/checklist`: See what is ready and what you are waiting for.
+- `/crystals`: Open, choose and use your crystals.
+- `/dimensions`: See the dimensions and choose where you dig.
+- `/event`: Join the event week, start from zero and win crowns.
+- `/fish`: Catch fish to sell and look for treasure.
+- `/flower`: Grow flowers in your garden and harvest rewards.
+- `/hunt`: Catch animals that give permanent bonuses.
+- `/karma`: Choose what your karma is used for.
+- `/mine`: Dig by hand for bonus blocks.
+- `/ores`: See your level and how often each ore shows up.
+- `/partner`: Get a permanent sell bonus together. (user: Who to ask)
+- `/perfect`: Learn the perfect sale and see the bonus of the day.
+- `/pickaxe`: See your pickaxe and level it up.
+- `/play`: Open your camp: sell, dig, upgrade and reach every page.
+- `/prestige`: Trade your rebirths for permanent upgrades.
+- `/prestigeinfo`: See what each prestige upgrade does and its last level.
+- `/prestigemaster`: See your Prestige Master level and its rewards.
+- `/quest`: See your daily quests and their rewards.
+- `/race`: Win crowns in the weekly race.
+- `/rebirth`: Start over with a permanent sell bonus.
+- `/sell`: Sell everything in your storage.
+- `/storage`: See your storage and level it up.
+- `/talisman`: See, wear and merge your talismans.
+- `/upgrade`: Level up your pickaxe or your storage. (item: What to upgrade; amount: How many levels (default: as many as you can afford))
+- `/worldboss`: The boss every player fights together.
+
+## Clan
+
+- `/clan view`: See a clan and its members. (name: Name of the clan (default: your own))
+- `/clan boss`: Fight this week's boss with your clan.
+- `/clan farm`: Grow crops together with your clan.
+- `/clan booster`: Leader, officers: start the clan booster.
+- `/clan create`: Start your own clan. (name: Name of the clan)
+- `/clan join`: Join a clan. (name: Name of the clan (default: show clans you can join))
+- `/clan leave`: Leave your clan.
+- `/clan applications`: Leader, officers: answer join requests.
+- `/clan members`: Leader, officers: manage the members.
+- `/clan settings`: Leader: choose who can join, and more.
+- `/clan invite`: Leader, officers: invite a player. (user: Which player)
+- `/clan kick`: Leader, officers: remove a member. (user: Which player)
+- `/clan promote`: Leader: make a member an officer. (user: Which player)
+- `/clan demote`: Leader: remove an officer's rank. (user: Which player)
+- `/clan rename`: Leader: rename the clan. (name: Name of the clan)
+- `/clan requirements`: Leader: set or clear join requirements. (level: Highest level needed (empty: none); rebirth: Rebirths needed (empty: none); prestige: Prestiges needed (empty: none))
+- `/clan transfer`: Leader: hand the clan over. (user: Which player)
+
+## Party
+
+- `/party view`: See your party.
+- `/party create`: Create a party.
+- `/party invite`: Invite a player. (user: Which player)
+- `/party join`: Join your newest invite.
+- `/party leave`: Leave your party.
+- `/party kick`: Owner: remove a member. (user: Which player)
+
+## Crates and shop
+
+- `/buy`: Buy an item from the shop. (item: What to buy; amount: How many (default: 1))
+- `/claimall`: Claim every reward that is ready.
+- `/crownshop`: Buy permanent perks with your crowns.
+- `/crystalkit`: Claim your weekly mystery crystal.
+- `/daily`: Claim an Iron Crate every day.
+- `/hourly`: Claim a Wooden Crate every hour.
+- `/luck`: Raise your luck to find more crates.
+- `/monthly`: Claim a Mineronite Crate every 30 days.
+- `/open`: Open all of your crates.
+- `/prestigekit`: Claim Golden Crates every 3 days, more with each prestige.
+- `/shop`: Buy crates and boosters.
+- `/use`: Start your boosters. (type: Which booster (default: the best of each type); power: How strong (default: the strongest you have))
+- `/vip`: Try VIP or get it with crowns.
+- `/weekly`: Claim a Golden Crate every week.
+
+## Fun
+
+- `/blackjack`: Play blackjack against the dealer. (bet: How much to bet (default: choose with buttons))
+- `/coinflip`: Bet your money on a coin flip. (side: Your guess (default: choose with buttons); bet: How much to bet (default: choose with buttons))
+- `/curse`: Cast a curse and add to your curse count.
+- `/pray`: Pray and get karma once a day.
+- `/slot`: Bet your money on the slot machine. (bet: How much to bet (default: show the payouts))
+
+## Profile
+
+- `/bal`: See your balance and storage.
+- `/deleteprofile`: Delete all your progress.
+- `/inventory`: Everything you own, and your running boosters.
+- `/multipliers`: See where your multipliers and chances come from.
+- `/notifications`: Pick what I should message you about when it is ready.
+- `/petinfo`: See every animal, its bonus and how rare it is.
+- `/profile`: See your profile or another player's. (user: Whose profile (default: yours))
+- `/settings`: Change how the game works for you.
+- `/top`: See the best players and clans. (category: Which leaderboard (default: money))
+- `/zoo`: See the animals you caught and their bonuses.
+
+## Bot
+
+- `/gambling`: Turn betting games on or off on this server. You need the Manage Server permission. (state: On or off)
+- `/guide`: Learn how to play.
+- `/help`: See all commands.
+- `/invite`: Add the bot to your own server.
+- `/statistics`: See the bot's servers, players and ping.
+- `/support`: Join the support server.
 
 ---
 
@@ -270,7 +539,7 @@ Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre 
 
 Rebirth paranı ve ekipmanını sıfırlar ama bundan sonra her şeyi daha pahalıya satarsın. İlerledikçe prestij açılır, jetonlarıyla yeni yükseltmeler alırsın.
 
-Mineron'u sunucuna ekle, başlamak için `/play` yaz.
+Mineron'u sunucuna ekle, başlamak için `/play` yaz. Oyunun her bölümünü [rehberde](https://mineron.vion.tr/tr/guide) bulursun.
 
 ## Sık sorulan sorular
 
@@ -305,6 +574,275 @@ Evet. Discord'un Türkçeyse Mineron da Türkçe konuşur, başka bir dildeyse �
 ### Bahis oyunları kapatılabilir mi?
 
 Evet. Bir yönetici `/gambling` ile slot, yazı tura ve blackjack'i bütün sunucuda kapatabilir. Bu oyunlarda da yalnızca oyundaki para kullanılır.
+
+---
+
+# Mineron nasıl oynanır?
+
+Kaynak: https://mineron.vion.tr/tr/guide
+
+Başlamak için tek komut yeter, gerisini oynadıkça öğrenirsin. Aynı rehber oyunda `/guide` ile de açılır. Bir komutun ne yaptığını görmek için üstüne bas ya da [komutlar sayfasını](https://mineron.vion.tr/tr/commands) aç.
+
+## Başlangıç
+
+Madencin sen yokken de kendi kendine kazar. Kazdığı bloklar deponda birikir.
+
+1. `/play` yazıp kampını aç. Neredeyse her şeyi oradan yaparsın: düğmelerin altındaki satırlar basınca açılır, **...** düğmesinde de başka sayfalar var.
+2. **Sat** düğmesiyle blokları paraya çevir. İlk depon 42 dakikada dolar, dolunca sen satana kadar kazı durur.
+3. **Kaz** (`/mine`) düğmesi mavi olunca bas, 8 dakikalık ek blok kazan.
+4. İki **Yükselt** düğmesi paran yetince mavi olur, basınca kazmanı ve deponu paranın yettiği kadar yükseltir. Seviyeleri arttıkça kendileri daha iyisine dönüşür.
+5. `/hourly` ve `/daily` ile bedava kasalarını al. `/claimall` hazır olanların hepsini birden toplar.
+
+Neyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir. Nerelere geldiğini `/profile` ile görürsün.
+
+## Kazma, depo ve seviye
+
+**Kazma:** tek bir kazman var. Her seviyede hızlanır, 25, 50, 100, 150, 200. seviyelerde daha iyi bir kazmaya dönüşür: `/pickaxe`.
+
+**Depo:** aynı şekilde sandıktan shulker kutusuna kadar büyür: `/storage`. Büyük depoyla daha uzun süre ara verebilirsin.
+
+Kamptaki mavi yükseltme düğmesi paranın yettiği kadar yükseltir. Kaç seviye olacağını kendin seçmek için `/upgrade` kullan. Seviye sınırı yok.
+
+**Senin seviyen** blok sattıkça artar ve madenini geliştirir: yeni madenler çıkar, değerli olanlar sıklaşır. Oranları `/ores` gösterir. Bazı seviyelere ilk kez çıkınca kasa da kazanırsın.
+
+**Boyutlar:** yeni boyutun madenleri daha değerlidir. Her biri belli bir kazma seviyesi ve belli bir seviye ister. Açılınca nerede kazacağını sen seçersin: `/dimensions`.
+
+## Kasalar ve güçlendirmeler
+
+Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler ve klanınla kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.
+
+**Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.
+
+Güçlendirmeler kazı hızını, depo boyutunu veya satış fiyatını kısa süreliğine artırır. `/use` ile başlatırsın.
+**İpucu:** satış fiyatı güçlendirmesini, dolu depoyu satmadan hemen önce başlat.
+
+Kasaları ve güçlendirmeleri `/shop` içinden de satın alabilirsin. Stok sınırlıdır ve her gün yenilenir.
+
+## Hayvanlar
+
+`/hunt` ile ava çık, başta 5 dakikada bir çıkabilirsin. Hayvan sık sık kaçar.
+
+Her hayvan küçük ama **kalıcı** bir bonus verir, nadir olanlar daha çok verir. Aynı hayvanı tekrar yakalarsan seviyesi artar, seviye sınırı yok. Epik hayvanlar zayıf olanları güçlendirir, mitikler yükseltmeleri ucuzlatır.
+Yakaladığın hayvanların %1 kadarı altın olur ve hep 2 kat etki eder. Koleksiyonunu `/zoo` ile görürsün.
+
+Hayvan kaçınca 1-2 parça bulursun. Bunlarla `/zoo` içinde hayvanını yükseltir, tek düğmeyle hepsini en kazançlılara dağıtır ya da eksik bir mitik hayvanı 150 parçaya alırsın. Mitik hayvanların özel güçleri var: `/abilities`. Bütün hayvanlar ve bonusları: `/petinfo`.
+
+## Balıkçılık
+
+`/fish` ile balık tut, başta 5 dakikada bir tutabilirsin. Balık hemen satılır.
+
+Bazen oltana hazine de takılır: parça, güçlendirme veya kasa. Her balık balıkçılık XP'si verir. Balıkçılık seviyen arttıkça hazine şansın büyür, seviye sınırı yok.
+
+## Bekleme süreleri
+
+Bazı düğmeler bastıktan sonra bir süre bekletir. Oyunda ilerledikçe bu süre kısalır.
+
+**Kaz, Avlan ve Balık:** başta 5 dakika, ilerledikçe 2 dakikaya kadar iner.
+**Aynı düğme veya komut:** başta 5 saniye, ilerledikçe 1 saniyeye kadar iner. Kusursuz satış zamanı gelince **Sat** bunu beklemez.
+**Başka düğme veya komut:** 1 saniye.
+
+**Kaz, Avlan ve Balık'ı ne kısaltır?**
+- Atladığın her seviye 1 saniye, en çok 30. En yüksek seviyen sayılır.
+- Her rebirth 1 saniye, en çok 25.
+- Her prestij 25 saniye.
+
+Aynı düğmenin beklemesi de aynı hızla kısalır, rebirth veya prestij atınca hiçbiri uzamaz. Kristaller, tılsımlar, prestij yükseltmeleri, parti ve taç mağazası bazılarını daha da kısaltabilir.
+
+Erken basarsan uyarı kartının içinde çıkar. Kendi sürelerini `/multipliers` ile görürsün.
+
+## Bahçe
+
+`/flower` ile bahçeni aç ve ekeceğin çiçeği seç. Bütün boş yerlere o ekilir, başta 3 yerin var.
+
+En hızlı çiçek 15 dakikada büyür. Çiçekler solmaz, istediğin zaman toplarsın.
+Topladıkça XP kazanırsın. Bahçenin seviyesi arttıkça yeni çiçekler, yeni yerler ve çiçekleri daha çabuk büyüten çapalar açılır.
+
+Kemik tozu bütün çiçeklerini 30 dakika ilerletir. 60 dakikada bir yenisi gelir.
+
+## Görevler
+
+Her gün üç yeni görev gelir. `/quest` ile görürsün.
+
+Biri kolay, biri orta, biri zordur. Sırayla 15, 30 ve 60 dakikalık kazı kadar para ve 1, 2 ve 3 Görev Kasası verirler. Üçünü de bitirince bir kasa daha kazanırsın. Ödüller kendiliğinden gelir, toplaman gerekmez.
+
+## Haftalık yarış ve taçlar
+
+Yaptığın her iş haftalık yarışta puan verir: `/race`. Seviyen önemli değil, yeni başlayan da kazanabilir. Yarış her pazartesi baştan başlar.
+
+Belli puanları geçince (en çok 4000) **taç** kazanırsın. En az 100 puanı olan ilk 10 oyuncu hafta sonunda ayrıca taç alır. Ödüller kendiliğinden gelir. Beklemesi kısalan oyuncunun her kazısı, avı ve balığı daha az puan verir, böylece yarış herkes için adil kalır.
+Taçları `/crownshop` içinde hayvan, prestij, balıkçılık ve bahçe avantajlarına harcarsın. Bunlar hiç sıfırlanmaz. Bazı şeyleri tekrar tekrar alabilirsin, örneğin hiçbir şeyi sıfırlamayan bir rebirth.
+
+## Etkinlik haftaları
+
+Dört haftada bir, bir hafta süren bir etkinlik olur: `/event`. Katılan herkes ayrı bir profille sıfırdan ve özel kurallarla başlar, örneğin satış fiyatı daha yüksektir. Ana oyunun olduğu gibi durur, ikisi arasında istediğin an geçebilirsin.
+
+Etkinlikteyken `/sell`, `/upgrade` ve diğer komutlar orada çalışır. Klan, parti, VIP ve taç mağazası her zaman ana oyununa aittir.
+Etkinlikteki ilk rebirth'ün, profilinde hep kalan bir rozet kazandırır. Etkinlik bitince orada attığın rebirth'lere göre **taç** alırsın, en iyi oyuncular ayrıca 25 taca kadar kazanır. Ödüller kendiliğinden gelir. İlk 3 ayrıca altın rozet alır.
+**İkili Macera** etkinliğinde ortağınla (`/partner`) tek skor için oynarsınız.
+
+**Özel günler:** bayramlarda, yılbaşında, Cadılar Bayramı'nda ve başka birçok günde herkese kendiliğinden güçlendirme gelir. Sıradakileri `/event` sayfasında görürsün.
+
+## Dallar, tılsımlar ve karma
+
+**Dallar:** Balıkçılık veya Satış gibi 8 daldan oynayışına uyanı seç: `/branch`. O dalın işini yaptıkça sınırsız gelişir, bazı ödülleri dalını değiştirsen de sende kalır.
+**Tılsımlar:** prestijle gelir. İşine yarayanı `/talisman` içinde takar, üç tanesini birleştirip daha iyisini yaparsın.
+**Karma:** `/pray` günde bir kez 10 karma verir. Neye harcanacağını `/karma` içinde seçersin.
+**Kusursuz satış:** satıştan birkaç saniye sonra yeniden satarsan daha çok kazanırsın. Temposu ve günün bonusu: `/perfect`.
+
+Sende olan her şey `/inventory` içinde, bonuslarının nereden geldiği `/multipliers` içinde. Oyunu `/settings` ile kendine göre ayarlarsın. Çiçeklerin, depon veya ödüllerin hazır olunca özel mesaj almak istersen `/notifications` ile açarsın.
+
+## Klanlar
+
+Her şey `/clan view` düğmelerinde: kendi klanını kur ya da listeden bir klan seçip katıl veya başvur. Klan 10 kişilik başlar, her seviyede bir kişilik daha yer açılır, en fazla 25 kişi olur.
+
+Elle kazı 1, av 1, balık 1, toplanan çiçek 1, biten görev 10 klan XP'si kazandırır. Beklemesi kısalan oyuncunun kazısı, avı ve balığı her seferinde XP getirmez.
+Klanın her seviyesi bütün üyelerin satış fiyatını %1 artırır. Av ve balık haftalık klan boss'una da vurur (`/clan boss`), yenilince ona vuran herkes ödül alır. Klana da bir güçlendirme gelir: `/clan booster` ile başlatırsınız, 30 dakika boyunca bütün üyeler x1.5 fiyata satar. `/clan farm` ile birlikte ürün yetiştirirsiniz, avlanırken veya balık tutarken bazen bir klan arkadaşın da bedavaya katılır. En iyi klanları `/top` ile görürsün.
+
+Lider `/clan settings` ile klana herkesin mi, başvuranların mı, yoksa yalnızca davetlilerin mi gireceğini ve gereken seviyeyi, rebirth'ü veya prestiji seçer. Başvurulara lider ve yardımcıları `/clan applications` ile bakar. Yenilen her boss klana bir amblem açar.
+
+## Dünya boss'u, parti ve VIP
+
+**Dünya boss'u:** Mineron'daki her rebirth ve prestij aynı boss'a vurur: `/worldboss`. Yenilince herkes 24 saat boyunca x2 fiyata satar.
+**Parti:** `/party invite` ile bir süreliğine en fazla 5 kişilik takım kurarsın. Balık için daha az bekler, birbirinizin Balıkçılık dalını geliştirirsiniz.
+**Ortak:** `/partner` ile bir oyuncu seçersin. Biriniz ayrılana kadar ikiniz de %5 pahalıya satarsınız.
+**VIP:** 10 taca 3 gün daha hızlı kazı ve günlük ekler: `/vip`. İlk 3 gün bedava.
+
+## Bahis oyunları
+
+Oyun paranla `/slot`, `/coinflip` ve `/blackjack` oynayabilirsin. En yüksek bahsin 60 dakikalık kazı kadardır.
+
+Uzun vadede hepsi verdiğinden biraz fazlasını alır. Zengin olmak için değil, eğlenmek için oyna.
+
+Sunucu yöneticileri bu oyunları `/gambling` ile kapatabilir.
+
+## Rebirth
+
+İlk `/rebirth` için kazman da depon da 100. seviye olmalı. Sıradaki şartını `/play` içinde, **Yolculuğun** bölümünde görürsün.
+
+Paran, seviyen, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.
+Her rebirth bir öncekinden daha fazlasını ister. Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince `/prestige` kullanabilirsin. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir.
+
+## Prestij ve kristaller
+
+Rebirth 25 olunca, kazman ve depon da 200. seviyeye gelince bütün rebirth'lerini jetonla değiştirebilirsin: `/prestige`. Jetonla hiç sıfırlanmayan yükseltmeler alırsın, her birinin ne yaptığını `/prestigeinfo` anlatır. Her prestij `/prestigekit` paketini de büyütür, arada yeni kart renkleri açılır: `/settings`.
+
+Her 5 prestijde Prestige Master seviyen artar, her seviye yeni bir şey verir: `/prestigemaster`.
+
+**Kristaller** 2. prestijde açılır. `/crystalkit` ile her hafta bir gizemli kristal al, `/crystals` içinde aç ve 3 kristalden birini seç. Kristal sonraki prestijine kadar etki eder, bu yüzden en iyisi prestijden hemen sonra kullanmaktır. Bazı kristaller yalnızca iyidir, bazıları bir şeyi kötüleştirir veya oyunun kurallarını değiştirir.
+
+---
+
+# Mineron komutları
+
+Kaynak: https://mineron.vion.tr/tr/commands
+
+Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey oradaki düğmelerden açılır, komutlar kestirme yoldur. Oyunun nasıl işlediğini [rehber](https://mineron.vion.tr/tr/guide) anlatır.
+
+## Oyun
+
+- `/abilities`: Mitik hayvanlarının özel güçlerini kullan.
+- `/branch`: Bir dal seç ve geliştir.
+- `/checklist`: Nelerin hazır olduğunu, neleri beklediğini gör.
+- `/crystals`: Kristallerini aç, seç ve kullan.
+- `/dimensions`: Boyutları gör ve nerede kazacağını seç.
+- `/event`: Etkinlik haftasına katıl, sıfırdan başla, taç kazan.
+- `/fish`: Balık tutup sat, hazine ara.
+- `/flower`: Bahçende çiçek yetiştir, ödülleri topla.
+- `/hunt`: Kalıcı bonus veren hayvanlar yakala.
+- `/karma`: Karmanın neye harcanacağını seç.
+- `/mine`: Elinle kaz, depona bonus blok ekle.
+- `/ores`: Seviyeni ve hangi madenin ne sıklıkla çıktığını gör.
+- `/partner`: Birlikte kalıcı satış bonusu kazanın. (user: Kimi davet edeceksin)
+- `/perfect`: Kusursuz satışı öğren, günün bonusunu gör.
+- `/pickaxe`: Kazmanı gör ve seviyesini yükselt.
+- `/play`: Kampını aç: sat, kaz, yükselt, bütün sayfalara buradan geç.
+- `/prestige`: Rebirth sayını kalıcı yükseltmelerle değiştir.
+- `/prestigeinfo`: Prestij yükseltmelerinin ne yaptığını ve son seviyesini gör.
+- `/prestigemaster`: Prestige Master seviyeni ve ödüllerini gör.
+- `/quest`: Günlük görevlerini ve ödüllerini gör.
+- `/race`: Haftalık yarışta taç kazan.
+- `/rebirth`: Kalıcı satış bonusuyla baştan başla.
+- `/sell`: Depondaki her şeyi sat.
+- `/storage`: Deponu gör ve seviyesini yükselt.
+- `/talisman`: Tılsımlarını gör, tak ve birleştir.
+- `/upgrade`: Kazmanın veya deponun seviyesini yükselt. (item: Ne yükseltilsin; amount: Kaç seviye (boş bırakırsan paranın yettiği kadar))
+- `/worldboss`: Bütün oyuncuların birlikte savaştığı boss.
+
+## Klan
+
+- `/clan view`: Bir klanı ve üyelerini gör. (name: Klanın adı (boş bırakırsan kendi klanın))
+- `/clan boss`: Klanınla haftanın boss'una karşı savaş.
+- `/clan farm`: Klanınla birlikte ürün yetiştir.
+- `/clan booster`: Lider, yardımcılar: güçlendirmeyi başlat.
+- `/clan create`: Kendi klanını kur. (name: Klanın adı)
+- `/clan join`: Bir klana katıl. (name: Klanın adı (boş bırakırsan katılabileceklerin gösterilir))
+- `/clan leave`: Klanından ayrıl.
+- `/clan applications`: Lider, yardımcılar: başvurulara bak.
+- `/clan members`: Lider, yardımcılar: üyeleri yönet.
+- `/clan settings`: Lider: kimler katılsın, amblem ve ad.
+- `/clan invite`: Lider, yardımcılar: bir oyuncuyu davet et. (user: Hangi oyuncu)
+- `/clan kick`: Lider, yardımcılar: bir üyeyi çıkar. (user: Hangi oyuncu)
+- `/clan promote`: Lider: bir üyeyi yardımcın yap. (user: Hangi oyuncu)
+- `/clan demote`: Lider: bir üyenin yardımcılığını al. (user: Hangi oyuncu)
+- `/clan rename`: Lider: klanın adını değiştir. (name: Klanın adı)
+- `/clan requirements`: Lider: katılma şartı koy ya da kaldır. (level: Gereken en yüksek seviye (boşsa şart yok); rebirth: Gereken rebirth (boşsa şart yok); prestige: Gereken prestij (boşsa şart yok))
+- `/clan transfer`: Lider: klanı başka bir üyeye devret. (user: Hangi oyuncu)
+
+## Parti
+
+- `/party view`: Partini gör.
+- `/party create`: Parti kur.
+- `/party invite`: Bir oyuncuyu davet et. (user: Hangi oyuncu)
+- `/party join`: Son parti davetine katıl.
+- `/party leave`: Partiden ayrıl.
+- `/party kick`: Sahip: üyeyi partiden çıkar. (user: Hangi oyuncu)
+
+## Kasalar ve mağaza
+
+- `/buy`: Mağazadan bir ürün al. (item: Ne alınsın; amount: Kaç adet (boş bırakırsan 1))
+- `/claimall`: Hazır olan bütün ödüllerini al.
+- `/crownshop`: Taçlarınla kalıcı avantajlar al.
+- `/crystalkit`: Haftalık gizemli kristalini al.
+- `/daily`: Her gün bir Demir Kasa al.
+- `/hourly`: Her saat bir Tahta Kasa al.
+- `/luck`: Şansını yükselt, daha çok kasa bul.
+- `/monthly`: 30 günde bir Mineronit Kasa al.
+- `/open`: Bütün kasalarını aç.
+- `/prestigekit`: 3 günde bir Altın Kasa al, prestij arttıkça sayısı artar.
+- `/shop`: Kasa ve güçlendirme satın al.
+- `/use`: Güçlendirmelerini başlat. (type: Hangi güçlendirme (boş bırakırsan her türün en iyisi); power: Ne kadar güçlü (boş bırakırsan elindeki en güçlüsü))
+- `/vip`: VIP'i dene ya da taçla al.
+- `/weekly`: Her hafta bir Altın Kasa al.
+
+## Eğlence
+
+- `/blackjack`: Krupiyeye karşı oyun paranla blackjack oyna. (bet: Bahis miktarı (boş bırakırsan butonla seçersin))
+- `/coinflip`: Yazı turada oyun paranla bahis yap. (side: Tahminin (boş bırakırsan butonla seçersin); bet: Bahis miktarı (boş bırakırsan butonla seçersin))
+- `/curse`: Lanet oku, lanet sayını artır.
+- `/pray`: Dua et, günde bir kez karma kazan.
+- `/slot`: Slot makinesinde oyun paranla bahis yap. (bet: Bahis miktarı (boş bırakırsan kazanç tablosu))
+
+## Profil
+
+- `/bal`: Bakiyeni ve deponu gör.
+- `/deleteprofile`: Bütün ilerlemeni sil.
+- `/inventory`: Sende olan her şey ve çalışan güçlendirmelerin.
+- `/multipliers`: Çarpanlarının ve şanslarının nereden geldiğini gör.
+- `/notifications`: Hazır olunca sana özel mesajla haber vereceklerimi seç.
+- `/petinfo`: Bütün hayvanları, bonuslarını ve ne kadar nadir olduklarını gör.
+- `/profile`: Kendi profilini veya başka bir oyuncununkini gör. (user: Kimin profili (boş bırakırsan seninki))
+- `/settings`: Oyunun sana göre nasıl çalışacağını değiştir.
+- `/top`: En iyi oyuncuları ve klanları gör. (category: Hangi sıralama (boş bırakırsan para))
+- `/zoo`: Yakaladığın hayvanları ve bonuslarını gör.
+
+## Bot
+
+- `/gambling`: Bu sunucuda bahis oyunlarını aç veya kapat. Sunucuyu Yönet izni gerekir. (state: Açık mı, kapalı mı)
+- `/guide`: Oyunun nasıl oynandığını öğren.
+- `/help`: Bütün komutları gör.
+- `/invite`: Botu kendi sunucuna ekle.
+- `/statistics`: Botun sunucu, oyuncu ve gecikme bilgilerini gör.
+- `/support`: Destek sunucusuna katıl.
 
 ---
 

@@ -1,5 +1,7 @@
 # mineron.vion.tr
 
-Mineron'un ana sayfası, Hizmet Koşulları ve Gizlilik Politikası, İngilizce ve Türkçe.
+Mineron'un ana sayfası, rehberi, komut listesi, Hizmet Koşulları ve Gizlilik Politikası, İngilizce ve Türkçe.
 
-Metinler `build.mjs` içinde. Değiştirince üstteki tarihi de güncelle (Koşullar ve Gizlilik için `UPDATED`, ana sayfa için `HOME_UPDATED`), sonra `node build.mjs` çalıştır. Komut `robots.txt`, `sitemap.xml` ve `llms` dosyalarını da üretir. `.html` dosyaları elle değiştirilmez. Ana sayfanın çizimleri `art.mjs`, deneme kartı `card.js`, yapay zeka araçlarının okuduğu `llms.txt` ve `llms-full.txt` dosyalarının kalıbı `llms.mjs` içinde.
+Rehber ve komutlar bottan gelir: yandaki `mineron` klasöründe değişince `node update-game.mjs` çalıştır, `game.json` yenilenir. Elle değiştirilmez.
+
+Öteki metinler `build.mjs` içinde. Değiştirince üstteki tarihi de güncelle (Koşullar ve Gizlilik için `UPDATED`, ana sayfa için `HOME_UPDATED`), sonra `node build.mjs` çalıştır. Komut `robots.txt`, `sitemap.xml` ve `llms` dosyalarını da üretir. `.html` dosyaları elle değiştirilmez. Çizimler `art.mjs`, ana sayfadaki deneme kartı `card.js`, komut araması `commands.js`, yapay zeka araçlarının okuduğu `llms.txt` ve `llms-full.txt` dosyalarının kalıbı `llms.mjs` içinde.

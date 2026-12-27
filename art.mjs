@@ -57,6 +57,119 @@ O....OOkkOOO....`,
 .ggg.g.gg..
 ...ggggg...
 .....g.....`,
+    helmet: `
+....aaaaaa....
+...aaaaaaaa...
+..aaaaccaaaa..
+..aaacyycaaa..
+..aaaaccaaaa..
+.aaaaaaaaaaaa.
+bbbbbbbbbbbbbb`,
+    chest: `
+OOOOOOOOOOOOOO
+OHHHHHHHHHHHHO
+OHhhhhhhhhhhHO
+OhhhhhhhhhhhhO
+OOOOOOyyOOOOOO
+OHHHHOyyOHHHHO
+OHhhhHOOHhhhHO
+OhhhhhhhhhhhhO
+OhhhhhhhhhhhhO
+OOOOOOOOOOOOOO`,
+    hourglass: `
+HHHHHHHHHH
+.hccccccH.
+.hccccccH.
+.hyyyyyyH.
+..hyyyyH..
+...hyyH...
+...hyyH...
+..hcyycH..
+.hccyyccH.
+.hcyyyycH.
+.hyyyyyyH.
+HHHHHHHHHH`,
+    target: `
+...rrrrr...
+..rwwwwwr..
+.rwrrrrrwr.
+rwrwwwwwrwr
+rwrwrrrwrwr
+rwrwrrrwrwr
+rwrwrrrwrwr
+rwrwwwwwrwr
+.rwrrrrrwr.
+..rwwwwwr..
+...rrrrr...`,
+    crown: `
+y.....y.....y
+yy...yyy...yy
+yyy.yyyyy.yyy
+yyyyyyyyyyyyy
+yyyryyayyryyy
+yyyyyyyyyyyyy
+ooooooooooooo`,
+    calendar: `
+..k......k..
+rrkrrrrrrkrr
+rrkrrrrrrkrr
+cccccccccccc
+cccccooccccc
+cooooooooooc
+ccoooooooocc
+cccooooooccc
+cccooooooccc
+ccooccccoocc
+cccccccccccc`,
+    bolt: `
+....yyyy.
+...yyyy..
+..yyyy...
+.yyyyyyy.
+...oyyy..
+...yyy...
+..yyy....
+..yy.....
+.yy......
+.y.......`,
+    shield: `
+ssssssssssss
+saaaaabbbbbs
+saaaaabbbbbs
+saaaaabbbbbs
+sbbbbbaaaaas
+sbbbbbaaaaas
+sbbbbbaaaaas
+.sbbbbaaaas.
+.sbbbbaaaas.
+..sbbbaaas..
+...sbbaas...
+....ssss....`,
+    dice: `
+.ccccccccc.
+ccccccccccc
+ccOOcccOOcc
+ccOOcccOOcc
+ccccccccccc
+ccccOOOcccc
+ccccOOOcccc
+ccccccccccc
+ccOOcccOOcc
+ccOOcccOOcc
+ccccccccccc
+.ccccccccc.`,
+    again: `
+...aaaaaa...
+..aaaaaaaa..
+.aaa....aaa.
+aaa......aa.
+aa.....aaaaa
+aa......aaa.
+aa.......a..
+aaa.........
+.aaa....aaa.
+..aaaaaaaa..
+...aaaaaa...`,
     boss: `
 ..OOOOOOOOOOOO..
 .OssssssssssssO.
