@@ -332,9 +332,8 @@ const pathOf = (locale, page) => `/${locale === 'tr' ? 'tr/' : ''}${page === 'in
 const layout = (locale, page, { title, description, body, data }) => {
     const t = UI[locale];
     const other = locale === 'en' ? 'tr' : 'en';
-    const link = (name, label, wide = '') => (name === page ? `<span${wide} aria-current="page">${label}</span>` : `<a${wide} href="${pathOf(locale, name)}">${label}</a>`);
+    const link = (name, label) => (name === page ? `<span aria-current="page">${label}</span>` : `<a href="${pathOf(locale, name)}">${label}</a>`);
     const lost = page === '404'; // her yanlış adreste aynı dosya açılır: kendi adresi yok, aramada çıkmaz
-    const wide = ' class="wide"'; // telefonda sığmaz, banner ana sayfaya zaten götürür
     return `<!DOCTYPE html>
 <html lang="${locale}">
 <head>
@@ -367,7 +366,7 @@ ${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
 <a href="${pathOf(locale, 'index')}"><img src="/banner.png" width="1360" height="480" alt="${attr(page === 'index' ? t.bannerAlt : t.home)}" fetchpriority="high"></a>
-<nav class="wrap">${link('index', t.home, wide)}${link('guide', t.guide)}${link('commands', t.commands)}<a${wide} href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, lost ? 'index' : page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
+<nav class="wrap">${link('index', t.home)}${link('guide', t.guide)}${link('commands', t.commands)}<a href="${page === 'index' ? '' : pathOf(locale, 'index')}#faq">${t.faqLink}</a><a class="lang" lang="${other}" hreflang="${other}" href="${pathOf(other, lost ? 'index' : page)}">${t.other}</a><a class="add" href="${attr(INVITE)}">${t.invite}</a></nav>
 </header>
 ${body}
 <footer class="wrap">
