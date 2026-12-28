@@ -391,7 +391,7 @@ Mineron is a game bot on Discord. This page explains what we store when you play
 - We store your Discord ID, your display name and your progress in the game.
 - Mineron can't read the messages in your server. It only receives the commands, buttons and forms you use.
 - We don't sell your data or use it for ads.
-- This website counts visits with Google Analytics. The game doesn't use it.
+- If you allow it, this website counts your visits with Google Analytics. The game doesn't use it.
 - You can delete your profile at any time with `/deleteprofile`.
 
 ## What we store
@@ -443,9 +443,9 @@ You must be old enough to use Discord in your country, which means at least 13. 
 
 ## Visits to this website
 
-On mineron.vion.tr we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don't link any of this to your game profile.
+If you accept cookies on mineron.vion.tr, we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don't link any of this to your game profile.
 
-Google Analytics can use cookies to recognise a repeat visit. We turned off its advertising features, and it sets no cookies in the European Economic Area, the United Kingdom and Switzerland. If you don't want to be counted, use [Google's browser add-on](https://tools.google.com/dlpage/gaoptout).
+Google Analytics uses cookies to recognise a repeat visit. We turned off its advertising features. If you reject cookies or don't choose, Google Analytics doesn't load and nothing is sent to it. We keep your choice in your browser for a year. You can change it at any time with **Cookie settings** at the bottom of every page, and rejecting also deletes the cookies.
 
 What Google does with this data is explained in [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -875,7 +875,7 @@ Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri saklad
 - Discord ID'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.
 - Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.
 - Verilerini satmıyoruz, reklam için de kullanmıyoruz.
-- Bu site ziyaretleri Google Analytics ile sayar. Oyunda Analytics yok.
+- İzin verirsen bu site ziyaretlerini Google Analytics ile sayar. Oyunda Analytics yok.
 - Profilini istediğin zaman `/deleteprofile` ile silebilirsin.
 
 ## Neleri saklıyoruz
@@ -927,9 +927,9 @@ Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında ol
 
 ## Bu sitedeki ziyaretler
 
-mineron.vion.tr'de kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.
+mineron.vion.tr'de çerezleri kabul edersen, siteyi kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.
 
-Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanabilir. Reklam özelliklerini kapattık. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de çerez bırakmaz. Sayılmak istemezsen [Google'ın tarayıcı eklentisini](https://tools.google.com/dlpage/gaoptout) kullanabilirsin.
+Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanır. Reklam özelliklerini kapattık. Çerezleri reddedersen veya seçim yapmazsan Google Analytics hiç yüklenmez, ona bir şey gitmez. Seçimini tarayıcında bir yıl saklarız. Her sayfanın altındaki **Çerez ayarları** ile istediğin zaman değiştirebilirsin, reddedince çerezler de silinir.
 
 Google'ın bu verilerle ne yaptığı [Google Gizlilik Politikası](https://policies.google.com/privacy)'nda yazıyor.
 

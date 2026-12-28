@@ -10,16 +10,6 @@ const INVITE = 'https://discord.com/oauth2/authorize?client_id=73834825036018483
 const UPDATED = { privacy: '2026-12-28', terms: '2026-12-27' }; // Gizlilik ve Koşullar: sayfada yazan tarih
 const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
 
-// Google Analytics. Reklam özellikleri kapalı, AB, Birleşik Krallık ve İsviçre'de çerez yok: Gizlilik sayfasında da böyle yazıyor, ikisi birlikte değişir
-const ANALYTICS = 'G-6PRN62XKW8';
-const NO_COOKIES = 'AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV MT NL NO PL PT RO SE SI SK'.split(' ');
-const NO_ADS = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
-const analytics = `<script async src="https://www.googletagmanager.com/gtag/js?id=${ANALYTICS}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
-gtag('consent','default',${JSON.stringify({ ...NO_ADS, analytics_storage: 'granted' })});
-gtag('consent','default',${JSON.stringify({ ...NO_ADS, analytics_storage: 'denied', region: NO_COOKIES })});
-gtag('js',new Date());gtag('config','${ANALYTICS}',{allow_google_signals:false,allow_ad_personalization_signals:false})</script>`;
-
 const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutlar bottan gelir: update-game.mjs
 
 // Tarayıcılar dosyaları 10 dakika saklar. İçerik değişince adres de değişir, yeni sayfa eski tasarımla açılmaz
@@ -29,6 +19,7 @@ const UI = {
     en: {
         other: 'Türkçe', bannerAlt: 'Mineron: a miner with a headlamp in a cave of glowing crystals', updated: 'Last updated', short: 'In short', contents: 'On this page', lost: ['Page not found', 'Your miner found nothing at this address. The page may be gone, or the address may be mistyped.'], home: 'Home', faqLink: 'FAQ', guide: 'Guide', commands: 'Commands', search: 'Search commands', noMatch: 'No command matches your search.', manager: 'You need the Manage Server permission.', support: 'Support server', invite: 'Add to Discord',
         terms: 'Terms of Service', privacy: 'Privacy Policy',
+        cookies: { name: 'Cookie choice', text: 'May we use cookies to count visits with Google Analytics? It shows us which pages people read. We don\'t use it for ads.', more: 'Learn more', yes: 'Accept', no: 'Reject', settings: 'Cookie settings' },
         title: 'Mineron: Idle Mining Game Bot for Discord',
         description: 'Free idle mining game bot for Discord. Your miner digs while you are away. Sell blocks, hunt 49 animals, go fishing and beat bosses with your clan.',
         lead: 'An idle mining game for Discord',
@@ -60,6 +51,7 @@ const UI = {
     tr: {
         other: 'English', bannerAlt: 'Mineron: parlayan kristallerle dolu mağarada, alnında lambası olan bir madenci', updated: 'Son güncelleme', short: 'Kısaca', contents: 'Bu sayfada', lost: ['Sayfa bulunamadı', 'Madencin bu adreste hiçbir şey bulamadı. Sayfa kaldırılmış ya da adres yanlış yazılmış olabilir.'], home: 'Ana sayfa', faqLink: 'Sorular', guide: 'Rehber', commands: 'Komutlar', search: 'Komut ara', noMatch: 'Aramana uyan komut yok.', manager: 'Sunucuyu Yönet izni gerekir.', support: 'Destek sunucusu', invite: 'Discord\'a ekle',
         terms: 'Hizmet Koşulları', privacy: 'Gizlilik Politikası',
+        cookies: { name: 'Çerez tercihi', text: 'Ziyaretleri Google Analytics ile saymak için çerez kullanabilir miyiz? Hangi sayfaların okunduğunu böyle görüyoruz. Reklam için kullanmıyoruz.', more: 'Ayrıntılar', yes: 'Kabul et', no: 'Reddet', settings: 'Çerez ayarları' },
         title: 'Mineron: Türkçe Discord Madencilik Oyunu Botu',
         description: 'Discord için ücretsiz madencilik oyunu botu. Madencin sen yokken de kazar. Blokları sat, 49 hayvanı avla, balık tut, klanınla boss\'ları yen.',
         lead: 'Discord\'da oynanan bir madencilik oyunu',
@@ -98,7 +90,7 @@ const PAGES = {
                 'We store your Discord ID, your display name and your progress in the game.',
                 'Mineron can\'t read the messages in your server. It only receives the commands, buttons and forms you use.',
                 'We don\'t sell your data or use it for ads.',
-                'This website counts visits with Google Analytics. The game doesn\'t use it.',
+                'If you allow it, this website counts your visits with Google Analytics. The game doesn\'t use it.',
                 'You can delete your profile at any time with `/deleteprofile`.',
             ],
             sections: [
@@ -136,8 +128,8 @@ const PAGES = {
                     'You must be old enough to use Discord in your country, which means at least 13. If we learn that a player is younger, we delete their profile.',
                 ]],
                 ['Visits to this website', [
-                    'On mineron.vion.tr we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don\'t link any of this to your game profile.',
-                    'Google Analytics can use cookies to recognise a repeat visit. We turned off its advertising features, and it sets no cookies in the European Economic Area, the United Kingdom and Switzerland. If you don\'t want to be counted, use [Google\'s browser add-on](https://tools.google.com/dlpage/gaoptout).',
+                    'If you accept cookies on mineron.vion.tr, we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don\'t link any of this to your game profile.',
+                    'Google Analytics uses cookies to recognise a repeat visit. We turned off its advertising features. If you reject cookies or don\'t choose, Google Analytics doesn\'t load and nothing is sent to it. We keep your choice in your browser for a year. You can change it at any time with **Cookie settings** at the bottom of every page, and rejecting also deletes the cookies.',
                     'What Google does with this data is explained in [Google\'s Privacy Policy](https://policies.google.com/privacy).',
                 ]],
                 ['Changes to this page', [
@@ -152,7 +144,7 @@ const PAGES = {
                 'Discord ID\'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.',
                 'Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.',
                 'Verilerini satmıyoruz, reklam için de kullanmıyoruz.',
-                'Bu site ziyaretleri Google Analytics ile sayar. Oyunda Analytics yok.',
+                'İzin verirsen bu site ziyaretlerini Google Analytics ile sayar. Oyunda Analytics yok.',
                 'Profilini istediğin zaman `/deleteprofile` ile silebilirsin.',
             ],
             sections: [
@@ -190,8 +182,8 @@ const PAGES = {
                     'Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Daha küçük olduğunu öğrendiğimiz oyuncuların profilini sileriz.',
                 ]],
                 ['Bu sitedeki ziyaretler', [
-                    'mineron.vion.tr\'de kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google\'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.',
-                    'Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanabilir. Reklam özelliklerini kapattık. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre\'de çerez bırakmaz. Sayılmak istemezsen [Google\'ın tarayıcı eklentisini](https://tools.google.com/dlpage/gaoptout) kullanabilirsin.',
+                    'mineron.vion.tr\'de çerezleri kabul edersen, siteyi kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google\'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.',
+                    'Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanır. Reklam özelliklerini kapattık. Çerezleri reddedersen veya seçim yapmazsan Google Analytics hiç yüklenmez, ona bir şey gitmez. Seçimini tarayıcında bir yıl saklarız. Her sayfanın altındaki **Çerez ayarları** ile istediğin zaman değiştirebilirsin, reddedince çerezler de silinir.',
                     'Google\'ın bu verilerle ne yaptığı [Google Gizlilik Politikası](https://policies.google.com/privacy)\'nda yazıyor.',
                 ]],
                 ['Bu sayfadaki değişiklikler', [
@@ -370,7 +362,7 @@ ${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
 <link rel="stylesheet" href="${fresh('style.css')}">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
-${analytics}
+<script defer src="${fresh('consent.js')}"></script>
 </head>
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
@@ -379,9 +371,13 @@ ${analytics}
 </header>
 ${body}
 <footer class="wrap">
-<nav>${link('terms', t.terms)}${link('privacy', t.privacy)}<a href="${SUPPORT}">${t.support}</a><a href="${attr(`${t.magoa}?utm_source=mineron&utm_medium=referral&utm_campaign=footer`)}">Mágoa (Magoa)</a><a href="/llms.txt">llms.txt</a></nav>
+<nav>${link('terms', t.terms)}${link('privacy', t.privacy)}<a href="${SUPPORT}">${t.support}</a><a href="${attr(`${t.magoa}?utm_source=mineron&utm_medium=referral&utm_campaign=footer`)}">Mágoa (Magoa)</a><a href="/llms.txt">llms.txt</a><button type="button" class="cookie-settings" hidden>${t.cookies.settings}</button></nav>
 <p>${t.mojang}</p>
 </footer>
+<section class="cookies" aria-label="${t.cookies.name}" hidden>
+<p>${t.cookies.text} <a href="${pathOf(locale, 'privacy')}#s8">${t.cookies.more}</a></p>
+<div><button type="button" data-choice="no">${t.cookies.no}</button><button type="button" data-choice="yes">${t.cookies.yes}</button></div>
+</section>
 </body>
 </html>
 `;

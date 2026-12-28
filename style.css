@@ -125,6 +125,15 @@ footer nav { display: flex; flex-wrap: wrap; column-gap: 28px; margin-bottom: 14
 footer nav > * { padding: 8px 0; }
 footer nav [aria-current] { color: var(--ink); }
 footer p { margin-bottom: 8px; }
+.cookie-settings { border: 0; background: none; color: var(--crystal); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.cookie-settings:hover { color: #fff; }
+
+/* Çerez onayı: iki düğme bilerek aynı görünür */
+.cookies { position: fixed; z-index: 1; left: 16px; bottom: 16px; width: min(440px, 100% - 32px); padding: 20px 22px; border: 1px solid var(--line); border-radius: 8px; background: #070a18; box-shadow: 0 8px 32px rgb(0 0 0 / .5); font-size: 16px; line-height: 1.55; }
+.cookies div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cookies button { min-height: 44px; border: 0; border-radius: 6px; background: var(--crystal); color: #06201d; font: inherit; font-weight: 600; cursor: pointer; }
+.cookies button:hover { background: #8af3da; }
+.cookies[hidden], .cookie-settings[hidden] { display: none; }
 
 @media (max-width: 820px) {
   .start { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 36px 72px; }
