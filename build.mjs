@@ -7,8 +7,18 @@ import { llms } from './llms.mjs';
 const SITE = 'https://mineron.vion.tr';
 const SUPPORT = 'https://discord.gg/bF3w5rBbpp';
 const INVITE = 'https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands';
-const UPDATED = '2026-12-27'; // Koşullar ve Gizlilik: sayfada yazan tarih
+const UPDATED = { privacy: '2026-12-28', terms: '2026-12-27' }; // Gizlilik ve Koşullar: sayfada yazan tarih
 const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
+
+// Google Analytics. Reklam özellikleri kapalı, AB, Birleşik Krallık ve İsviçre'de çerez yok: Gizlilik sayfasında da böyle yazıyor, ikisi birlikte değişir
+const ANALYTICS = 'G-6PRN62XKW8';
+const NO_COOKIES = 'AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV MT NL NO PL PT RO SE SI SK'.split(' ');
+const NO_ADS = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+const analytics = `<script async src="https://www.googletagmanager.com/gtag/js?id=${ANALYTICS}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',${JSON.stringify({ ...NO_ADS, analytics_storage: 'granted' })});
+gtag('consent','default',${JSON.stringify({ ...NO_ADS, analytics_storage: 'denied', region: NO_COOKIES })});
+gtag('js',new Date());gtag('config','${ANALYTICS}',{allow_google_signals:false,allow_ad_personalization_signals:false})</script>`;
 
 const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutlar bottan gelir: update-game.mjs
 
@@ -88,6 +98,7 @@ const PAGES = {
                 'We store your Discord ID, your display name and your progress in the game.',
                 'Mineron can\'t read the messages in your server. It only receives the commands, buttons and forms you use.',
                 'We don\'t sell your data or use it for ads.',
+                'This website counts visits with Google Analytics. The game doesn\'t use it.',
                 'You can delete your profile at any time with `/deleteprofile`.',
             ],
             sections: [
@@ -110,7 +121,7 @@ const PAGES = {
                     '**Other players.** Your display name, picture and progress appear on leaderboards, in clans and parties, and on your profile, which anyone can open with `/profile`. They are the same on every server that has Mineron.',
                     '**The Mineron team.** Only we can reach the database. It runs on a server we rent from a hosting company.',
                     '**Discord.** What you do on Discord also falls under [Discord\'s Privacy Policy](https://discord.com/privacy).',
-                ], 'We don\'t give your data to anyone else unless the law requires it.']],
+                ], 'We don\'t give your game data to anyone else unless the law requires it.']],
                 ['How long we keep it', [
                     'We keep your profile until you delete it, so your progress is still there when you come back after a long break. A clan is deleted when its last member leaves, and parties end on their own.',
                     'After you delete your profile, a copy can stay in an older backup until we delete that backup. We only use backups to recover from a failure.',
@@ -124,6 +135,11 @@ const PAGES = {
                 ['Age', [
                     'You must be old enough to use Discord in your country, which means at least 13. If we learn that a player is younger, we delete their profile.',
                 ]],
+                ['Visits to this website', [
+                    'On mineron.vion.tr we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don\'t link any of this to your game profile.',
+                    'Google Analytics can use cookies to recognise a repeat visit. We turned off its advertising features, and it sets no cookies in the European Economic Area, the United Kingdom and Switzerland. If you don\'t want to be counted, use [Google\'s browser add-on](https://tools.google.com/dlpage/gaoptout).',
+                    'What Google does with this data is explained in [Google\'s Privacy Policy](https://policies.google.com/privacy).',
+                ]],
                 ['Changes to this page', [
                     'When we change what we store, we update this page and the date at the top. We announce important changes on our support server.',
                 ]],
@@ -136,6 +152,7 @@ const PAGES = {
                 'Discord ID\'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.',
                 'Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.',
                 'Verilerini satmıyoruz, reklam için de kullanmıyoruz.',
+                'Bu site ziyaretleri Google Analytics ile sayar. Oyunda Analytics yok.',
                 'Profilini istediğin zaman `/deleteprofile` ile silebilirsin.',
             ],
             sections: [
@@ -158,7 +175,7 @@ const PAGES = {
                     '**Öbür oyuncular.** Görünen adın, resmin ve ilerlemen sıralamalarda, klanlarda, partilerde ve profilinde görünür. Profilini herkes `/profile` ile açabilir. Bunlar Mineron\'un olduğu her sunucuda aynıdır.',
                     '**Mineron ekibi.** Veri tabanına yalnızca biz ulaşabiliriz. Bir barındırma şirketinden kiraladığımız sunucuda durur.',
                     '**Discord.** Discord\'da yaptıkların [Discord\'un Gizlilik Politikası](https://discord.com/privacy) kapsamına da girer.',
-                ], 'Yasa zorunlu tutmadıkça verilerini başka kimseye vermeyiz.']],
+                ], 'Yasa zorunlu tutmadıkça oyundaki verilerini başka kimseye vermeyiz.']],
                 ['Ne kadar süre saklıyoruz', [
                     'Profilini sen silene kadar saklarız. Böylece uzun bir aradan sonra döndüğünde ilerlemeni yerinde bulursun. Son üyesi ayrılan klan silinir, partiler de kendiliğinden biter.',
                     'Profilini sildikten sonra eski bir yedekte kopyası kalabilir, o yedeği sildiğimizde o da gider. Yedekleri yalnızca bir arızadan sonra oyunu geri getirmek için kullanırız.',
@@ -171,6 +188,11 @@ const PAGES = {
                 ]],
                 ['Yaş sınırı', [
                     'Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Daha küçük olduğunu öğrendiğimiz oyuncuların profilini sileriz.',
+                ]],
+                ['Bu sitedeki ziyaretler', [
+                    'mineron.vion.tr\'de kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google\'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.',
+                    'Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanabilir. Reklam özelliklerini kapattık. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre\'de çerez bırakmaz. Sayılmak istemezsen [Google\'ın tarayıcı eklentisini](https://tools.google.com/dlpage/gaoptout) kullanabilirsin.',
+                    'Google\'ın bu verilerle ne yaptığı [Google Gizlilik Politikası](https://policies.google.com/privacy)\'nda yazıyor.',
                 ]],
                 ['Bu sayfadaki değişiklikler', [
                     'Sakladıklarımız değişince bu sayfayı ve üstteki tarihi güncelleriz. Önemli değişiklikleri destek sunucumuzda duyururuz.',
@@ -312,7 +334,7 @@ const list = (items) => `<ul>${items.map((item) => `<li>${html(item)}</li>`).joi
 const block = (part) => (Array.isArray(part) ? list(part) : `<p>${html(part)}</p>`);
 const attr = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
 const plain = (text) => text.replace(/\*\*(.+?)\*\*/g, '$1').replace(/`(.+?)`/g, '$1');
-const dateOf = (locale) => new Date(UPDATED).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const dateOf = (locale, page) => new Date(UPDATED[page]).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const pathOf = (locale, page) => `/${locale === 'tr' ? 'tr/' : ''}${page === 'index' ? '' : page}`;
 
 const layout = (locale, page, { title, description, body, data }) => {
@@ -348,6 +370,7 @@ ${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
 <link rel="stylesheet" href="${fresh('style.css')}">${data ? `\n<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
+${analytics}
 </head>
 <body class="${page === 'index' ? 'home' : 'doc'}">
 <header>
@@ -372,7 +395,7 @@ const doc = (locale, page) => {
         description: intro,
         body: `<main class="wrap">
 <h1>${t[page]}</h1>
-<p class="date">${t.updated}: ${dateOf(locale)}</p>
+<p class="date">${t.updated}: ${dateOf(locale, page)}</p>
 <p class="intro">${html(intro)}</p>
 <section class="short"><h2>${t.short}</h2>${list(short)}</section>
 <div class="columns">
@@ -555,7 +578,7 @@ writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${['index', ...Object.keys(GAME_PAGES), ...Object.keys(PAGES)].flatMap((page) => ['en', 'tr'].map((locale) => `  <url>
     <loc>${SITE}${pathOf(locale, page)}</loc>
-    <lastmod>${page === 'index' ? HOME_UPDATED : page in GAME_PAGES ? GAME.updated : UPDATED}</lastmod>
+    <lastmod>${page === 'index' ? HOME_UPDATED : page in GAME_PAGES ? GAME.updated : UPDATED[page]}</lastmod>
   </url>`)).join('\n')}
 </urlset>
 `);

@@ -64,7 +64,7 @@ export const llms = ({ site, support, invite, ui, pages, dateOf, game, gamePages
     };
     const pageText = (locale, page) => {
         const { intro, short, sections } = pages[page][locale];
-        return [`# ${ui[locale][page]}`, `${source(locale)}: ${base(locale)}${page}\n${ui[locale].updated}: ${dateOf(locale)}`, intro, `## ${ui[locale].short}`, part(short, base(locale)),
+        return [`# ${ui[locale][page]}`, `${source(locale)}: ${base(locale)}${page}\n${ui[locale].updated}: ${dateOf(locale, page)}`, intro, `## ${ui[locale].short}`, part(short, base(locale)),
             ...sections.flatMap(([name, parts]) => [`## ${name}`, ...parts.map((value) => part(value, base(locale)))])].join('\n\n');
     };
     const gameHead = (locale, page) => [`# ${gamePages[page][locale].heading}`, `${source(locale)}: ${base(locale)}${page}`, strip(gamePages[page][locale].intro, base(locale))];

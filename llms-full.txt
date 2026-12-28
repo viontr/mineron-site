@@ -382,7 +382,7 @@ Mineron has 64 commands, but you only need `/play` to start. Almost everything o
 # Privacy Policy
 
 Source: https://mineron.vion.tr/privacy
-Last updated: 27 December 2026
+Last updated: 28 December 2026
 
 Mineron is a game bot on Discord. This page explains what we store when you play, why we need it and how you can delete it.
 
@@ -391,6 +391,7 @@ Mineron is a game bot on Discord. This page explains what we store when you play
 - We store your Discord ID, your display name and your progress in the game.
 - Mineron can't read the messages in your server. It only receives the commands, buttons and forms you use.
 - We don't sell your data or use it for ads.
+- This website counts visits with Google Analytics. The game doesn't use it.
 - You can delete your profile at any time with `/deleteprofile`.
 
 ## What we store
@@ -418,7 +419,7 @@ We use this data to run the game: to keep your progress, show the leaderboards, 
 - **The Mineron team.** Only we can reach the database. It runs on a server we rent from a hosting company.
 - **Discord.** What you do on Discord also falls under [Discord's Privacy Policy](https://discord.com/privacy).
 
-We don't give your data to anyone else unless the law requires it.
+We don't give your game data to anyone else unless the law requires it.
 
 ## How long we keep it
 
@@ -439,6 +440,14 @@ Removing Mineron from a server doesn't delete the profiles of the people who pla
 ## Age
 
 You must be old enough to use Discord in your country, which means at least 13. If we learn that a player is younger, we delete their profile.
+
+## Visits to this website
+
+On mineron.vion.tr we use Google Analytics to see how many people visit, which pages they open and which site they came from. Google also receives details such as your browser, your device and your approximate location. We don't link any of this to your game profile.
+
+Google Analytics can use cookies to recognise a repeat visit. We turned off its advertising features, and it sets no cookies in the European Economic Area, the United Kingdom and Switzerland. If you don't want to be counted, use [Google's browser add-on](https://tools.google.com/dlpage/gaoptout).
+
+What Google does with this data is explained in [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ## Changes to this page
 
@@ -857,7 +866,7 @@ Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey or
 # Gizlilik Politikası
 
 Kaynak: https://mineron.vion.tr/tr/privacy
-Son güncelleme: 27 Aralık 2026
+Son güncelleme: 28 Aralık 2026
 
 Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri sakladığımızı, bunlara neden ihtiyacımız olduğunu ve nasıl silebileceğini anlatıyoruz.
 
@@ -866,6 +875,7 @@ Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri saklad
 - Discord ID'ni, görünen adını ve oyundaki ilerlemeni saklıyoruz.
 - Mineron sunucundaki mesajları okuyamaz. Ona yalnızca kullandığın komutlar, düğmeler ve formlar ulaşır.
 - Verilerini satmıyoruz, reklam için de kullanmıyoruz.
+- Bu site ziyaretleri Google Analytics ile sayar. Oyunda Analytics yok.
 - Profilini istediğin zaman `/deleteprofile` ile silebilirsin.
 
 ## Neleri saklıyoruz
@@ -893,7 +903,7 @@ Bu verileri oyunu çalıştırmak için kullanıyoruz: ilerlemeni korumak, sıra
 - **Mineron ekibi.** Veri tabanına yalnızca biz ulaşabiliriz. Bir barındırma şirketinden kiraladığımız sunucuda durur.
 - **Discord.** Discord'da yaptıkların [Discord'un Gizlilik Politikası](https://discord.com/privacy) kapsamına da girer.
 
-Yasa zorunlu tutmadıkça verilerini başka kimseye vermeyiz.
+Yasa zorunlu tutmadıkça oyundaki verilerini başka kimseye vermeyiz.
 
 ## Ne kadar süre saklıyoruz
 
@@ -914,6 +924,14 @@ Mineron'u bir sunucudan çıkarmak, orada oynayanların profillerini silmez. Sun
 ## Yaş sınırı
 
 Oynamak için ülkende Discord kullanabilecek yaşta, yani en az 13 yaşında olmalısın. Daha küçük olduğunu öğrendiğimiz oyuncuların profilini sileriz.
+
+## Bu sitedeki ziyaretler
+
+mineron.vion.tr'de kaç kişinin gezdiğini, hangi sayfaları açtığını ve hangi siteden geldiğini Google Analytics ile görüyoruz. Tarayıcın, cihazın ve yaklaşık konumun gibi bilgiler de Google'a gider. Bunları oyundaki profilinle eşleştirmiyoruz.
+
+Google Analytics tekrar gelen ziyaretçiyi tanımak için çerez kullanabilir. Reklam özelliklerini kapattık. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de çerez bırakmaz. Sayılmak istemezsen [Google'ın tarayıcı eklentisini](https://tools.google.com/dlpage/gaoptout) kullanabilirsin.
+
+Google'ın bu verilerle ne yaptığı [Google Gizlilik Politikası](https://policies.google.com/privacy)'nda yazıyor.
 
 ## Bu sayfadaki değişiklikler
 
