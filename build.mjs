@@ -44,6 +44,7 @@ const UI = {
             ['Can I turn the betting games off?', 'Yes. An admin can turn off slot, coin flip and blackjack for the whole server with `/gambling`. They only use the money in the game.'],
         ]],
         last: 'Add Mineron to your server and type `/play` to start. The [guide](guide) explains every part of the game.',
+        magoa: 'https://magoa.com.tr/en',
         mojang: 'Mineron is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.',
     },
     tr: {
@@ -74,6 +75,7 @@ const UI = {
             ['Bahis oyunları kapatılabilir mi?', 'Evet. Bir yönetici `/gambling` ile slot, yazı tura ve blackjack\'i bütün sunucuda kapatabilir. Bu oyunlarda da yalnızca oyundaki para kullanılır.'],
         ]],
         last: 'Mineron\'u sunucuna ekle, başlamak için `/play` yaz. Oyunun her bölümünü [rehberde](guide) bulursun.',
+        magoa: 'https://magoa.com.tr/',
         mojang: 'Mineron resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantısı yoktur.',
     },
 };
@@ -354,7 +356,7 @@ ${lost ? '' : `<link rel="canonical" href="${SITE}${pathOf(locale, page)}">
 </header>
 ${body}
 <footer class="wrap">
-<nav>${link('terms', t.terms)}${link('privacy', t.privacy)}<a href="${SUPPORT}">${t.support}</a><a href="/llms.txt">llms.txt</a></nav>
+<nav>${link('terms', t.terms)}${link('privacy', t.privacy)}<a href="${SUPPORT}">${t.support}</a><a href="${attr(`${t.magoa}?utm_source=mineron&utm_medium=referral&utm_campaign=footer`)}">Mágoa (Magoa)</a><a href="/llms.txt">llms.txt</a></nav>
 <p>${t.mojang}</p>
 </footer>
 </body>
