@@ -211,7 +211,7 @@ While you are in the event, `/sell`, `/upgrade` and the other commands work ther
 Your first rebirth in the event gives a badge that stays on your profile. When the event ends you get **crowns** for the rebirths you did in it, and the best players get more, up to 25. The rewards arrive on their own. The top 3 also get a gold badge.
 In the **Duo Adventure** you and your partner (`/partner`) play for one score.
 
-**Special days:** on holidays, at New Year, on Halloween and on many other days everyone gets a boost on its own. See the next ones in `/event`.
+**Special days:** on many days from all over the world, such as New Year, Lunar New Year, Eid, Holi and Halloween, everyone gets a boost on its own. See the next ones in `/event`.
 
 ## Branches, talismans and karma
 
@@ -695,7 +695,7 @@ Etkinlikteyken `/sell`, `/upgrade` ve diğer komutlar orada çalışır. Klan, p
 Etkinlikteki ilk rebirth'ün, profilinde hep kalan bir rozet kazandırır. Etkinlik bitince orada attığın rebirth'lere göre **taç** alırsın, en iyi oyuncular ayrıca 25 taca kadar kazanır. Ödüller kendiliğinden gelir. İlk 3 ayrıca altın rozet alır.
 **İkili Macera** etkinliğinde ortağınla (`/partner`) tek skor için oynarsınız.
 
-**Özel günler:** bayramlarda, yılbaşında, Cadılar Bayramı'nda ve başka birçok günde herkese kendiliğinden güçlendirme gelir. Sıradakileri `/event` sayfasında görürsün.
+**Özel günler:** yılbaşı, Ay Yeni Yılı, bayramlar, Holi ve Cadılar Bayramı gibi dünyanın her yerinden birçok günde herkese kendiliğinden güçlendirme gelir. Sıradakileri `/event` sayfasında görürsün.
 
 ## Dallar, tılsımlar ve karma
 
