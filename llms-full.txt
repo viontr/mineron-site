@@ -140,14 +140,15 @@ The blue upgrade button in your camp spends as much as you can afford. To pick t
 
 ## Crates and boosters
 
-Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, the daily server kit in the Mineron server, and sometimes from `/mine` and `/hunt`. Open them all with `/open`.
+Crates hold money, boosters, animal shards or free levels. You get them from `/daily`, `/weekly`, `/monthly`, quests, your clan, the daily server kit in the Mineron server, and sometimes from `/mine` and `/hunt`. Open them all with `/open`. A Wooden Crate gives at most 5% of the money your next rebirth or prestige asks for, a Mineronite Crate 50%.
 
 **Luck:** raise it with animal shards to find more crates when you mine and hunt: `/luck`. It is never reset, and after level 10 you sometimes find an Iron Crate.
 
 Boosters raise your mining speed, storage size or sell price for a short time. Start them with `/use`.
+Temporary sale bonuses together count up to x10.
 **Tip:** start a sell price booster just before you sell a full storage.
 
-You can also buy crates and boosters in `/shop`. Its stock is limited and comes back every day.
+`/shop` also sells crates and boosters. Its stock is limited and comes back every day.
 
 ## Animals
 
@@ -630,11 +631,12 @@ Kamptaki mavi yükseltme düğmesi paranın yettiği kadar yükseltir. Kaç sevi
 
 ## Kasalar ve güçlendirmeler
 
-Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler, klanın ve Mineron sunucusunun günlük paketiyle kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın.
+Kasalardan para, güçlendirme, hayvan parçası veya bedava seviye çıkar. Kasaları `/daily`, `/weekly`, `/monthly`, görevler, klanın ve Mineron sunucusunun günlük paketiyle kazanırsın, bazen `/mine` ve `/hunt` ile de bulursun. Hepsini `/open` ile açarsın. Tahta Kasa, sıradaki rebirth veya prestijin istediği paranın en çok %5 kadarını verir, Mineronit Kasa %50 kadarını.
 
 **Şans:** hayvan parçasıyla yükseltirsen kazarken ve avlanırken daha çok kasa bulursun: `/luck`. Hiç sıfırlanmaz, 10. seviyeden sonra bazen Demir Kasa da çıkar.
 
 Güçlendirmeler kazı hızını, depo boyutunu veya satış fiyatını kısa süreliğine artırır. `/use` ile başlatırsın.
+Geçici satış bonusları birlikte en çok x10 sayılır.
 **İpucu:** satış fiyatı güçlendirmesini, dolu depoyu satmadan hemen önce başlat.
 
 Kasaları ve güçlendirmeleri `/shop` içinden de satın alabilirsin. Stok sınırlıdır ve her gün yenilenir.
