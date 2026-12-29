@@ -30,7 +30,7 @@
    {
     "id": "waits",
     "name": "Waits",
-    "text": "Some buttons take a while to open again. The further you get, the shorter the wait.\n\n**Mine, Hunt and Fish:** 5 minutes at first, down to 2 minutes.\n**The same button or command again:** 5 seconds at first, down to 1 second. **Sell** skips this when a perfect sale is due.\n**Another button or command:** 1 second.\n\n**What makes Mine, Hunt and Fish faster?**\n- Every level you gain: 1 second, up to 30.\n- Every rebirth: 1 second, up to 75.\n- Every prestige: 5 seconds, up to 75.\n\nPressing again gets faster at the same pace, and a rebirth or prestige never makes a wait longer. Crystals, talismans, prestige upgrades, your party and the crown shop can shorten some of them even more.\n\nIf you press too early, the note appears inside your card. See your own waits in `/multipliers`."
+    "text": "Some buttons take a while to open again. The further you get, the shorter the wait.\n\n**Mine, Hunt and Fish:** 5 minutes at first, down to 2 minutes.\n**The same button or command again:** 5 seconds at first, down to 1 second. **Sell** skips this when a perfect sale is due.\n**Another button or command:** 1 second.\n\n**What makes Mine, Hunt and Fish faster?**\n- Every level you gain: 1 second, up to 30.\n- Every rebirth: 1 second, up to 75.\n- Every prestige: 5 seconds, up to 75.\n\nPressing again gets faster at the same pace, and a rebirth or prestige never makes a wait longer. Crystals, talismans, prestige upgrades, your party and the crown shop can shorten some of them even more.\n\nIf you press too early, the note appears inside your card. See your own waits in `/multipliers`.\n\n**No macros:** macros and auto clickers aren't allowed. Now and then the game asks you to name an animal. Answer it and you play on."
    },
    {
     "id": "garden",
@@ -112,7 +112,7 @@
    {
     "id": "waits",
     "name": "Bekleme süreleri",
-    "text": "Bazı düğmeler bastıktan sonra bir süre bekletir. Oyunda ilerledikçe bu süre kısalır.\n\n**Kaz, Avlan ve Balık:** başta 5 dakika, ilerledikçe 2 dakikaya kadar iner.\n**Aynı düğme veya komut:** başta 5 saniye, ilerledikçe 1 saniyeye kadar iner. Kusursuz satış zamanı gelince **Sat** bunu beklemez.\n**Başka düğme veya komut:** 1 saniye.\n\n**Kaz, Avlan ve Balık'ı ne kısaltır?**\n- Atladığın her seviye 1 saniye, en çok 30.\n- Her rebirth 1 saniye, en çok 75.\n- Her prestij 5 saniye, en çok 75.\n\nAynı düğmenin beklemesi de aynı hızla kısalır, rebirth veya prestij atınca hiçbiri uzamaz. Kristaller, tılsımlar, prestij yükseltmeleri, parti ve taç mağazası bazılarını daha da kısaltabilir.\n\nErken basarsan uyarı kartının içinde çıkar. Kendi sürelerini `/multipliers` ile görürsün."
+    "text": "Bazı düğmeler bastıktan sonra bir süre bekletir. Oyunda ilerledikçe bu süre kısalır.\n\n**Kaz, Avlan ve Balık:** başta 5 dakika, ilerledikçe 2 dakikaya kadar iner.\n**Aynı düğme veya komut:** başta 5 saniye, ilerledikçe 1 saniyeye kadar iner. Kusursuz satış zamanı gelince **Sat** bunu beklemez.\n**Başka düğme veya komut:** 1 saniye.\n\n**Kaz, Avlan ve Balık'ı ne kısaltır?**\n- Atladığın her seviye 1 saniye, en çok 30.\n- Her rebirth 1 saniye, en çok 75.\n- Her prestij 5 saniye, en çok 75.\n\nAynı düğmenin beklemesi de aynı hızla kısalır, rebirth veya prestij atınca hiçbiri uzamaz. Kristaller, tılsımlar, prestij yükseltmeleri, parti ve taç mağazası bazılarını daha da kısaltabilir.\n\nErken basarsan uyarı kartının içinde çıkar. Kendi sürelerini `/multipliers` ile görürsün.\n\n**Makro yok:** Makro ve oto-tıklayıcı yasak. Oyun arada bir sana bir hayvanın adını sorar, cevaplayınca kaldığın yerden devam edersin."
    },
    {
     "id": "garden",
@@ -166,7 +166,7 @@
    }
   ]
  },
- "count": 64,
+ "count": 65,
  "commands": [
   {
    "id": "game",
@@ -1117,6 +1117,22 @@
       "tr": "Botun sunucu, oyuncu ve gecikme bilgilerini gör."
      },
      "options": []
+    },
+    {
+     "name": "suggest",
+     "text": {
+      "en": "Send us your idea for the bot.",
+      "tr": "Bot için önerini bize gönder."
+     },
+     "options": [
+      {
+       "name": "suggestion",
+       "text": {
+        "en": "Your idea",
+        "tr": "Önerin"
+       }
+      }
+     ]
     },
     {
      "name": "support",

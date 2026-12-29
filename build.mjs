@@ -7,7 +7,7 @@ import { llms } from './llms.mjs';
 const SITE = 'https://mineron.vion.tr';
 const SUPPORT = 'https://discord.gg/bF3w5rBbpp';
 const INVITE = 'https://discord.com/oauth2/authorize?client_id=738348250360184832&permissions=281600&scope=bot%20applications.commands';
-const UPDATED = { privacy: '2026-12-28', terms: '2026-12-27' }; // Gizlilik ve Koşullar: sayfada yazan tarih
+const UPDATED = { privacy: '2026-12-29', terms: '2026-12-27' }; // Gizlilik ve Koşullar: sayfada yazan tarih
 const HOME_UPDATED = '2026-12-27'; // yalnızca ana sayfanın metni değişince
 
 const GAME = JSON.parse(readFileSync('game.json', 'utf8')); // rehber ve komutlar bottan gelir: update-game.mjs
@@ -101,6 +101,9 @@ const PAGES = {
                     '**Notifications, if you turn them on.** What you want to hear about and the language we write to you in.',
                     '**Server settings.** When an admin uses `/gambling`, we store the server\'s ID and whether the betting games are on.',
                     '**Error records.** When something breaks, our server writes down what went wrong. The record can include a command name or a Discord ID. Newer records push out the old ones.',
+                    '**Game records.** When you start playing, delete your profile, rebirth or prestige, found a clan, pray or curse, we write your name and Discord ID to a Discord server that only our team can enter. Error records go there too. All of them are deleted after 30 days.',
+                    '**Macro checks.** If your presses look like a macro, we ask you a question. We keep the reason, your answer and our team\'s decision for 30 days. If we stopped you from playing, this record stays until the block ends, even if you delete your profile.',
+                    '**Suggestions and servers.** We keep what you send with `/suggest` together with your name and ID. When Mineron is added to or removed from a server, we also write down the server\'s name, its member count and its owner\'s ID.',
                 ]]],
                 ['What we don\'t store', [
                     'Mineron doesn\'t ask Discord for access to your messages. Discord doesn\'t share your email address, password or IP address with Mineron. Nothing in Mineron costs real money, so we have no payment details either.',
@@ -155,6 +158,9 @@ const PAGES = {
                     '**Açtıysan bildirimlerin.** Nelerden haber almak istediğin ve sana hangi dilde yazacağımız.',
                     '**Sunucu ayarları.** Bir yönetici `/gambling` kullanınca sunucunun ID\'sini ve bahis oyunlarının açık olup olmadığını saklarız.',
                     '**Hata kayıtları.** Bir şey bozulduğunda sunucumuz neyin ters gittiğini yazar. Kayıtta komutun adı veya bir Discord ID\'si bulunabilir. Yeni kayıtlar geldikçe eskiler silinir.',
+                    '**Oyun kayıtları.** Oyuna başladığında, profilini sildiğinde, rebirth veya prestij attığında, klan kurduğunda, dua veya lanet ettiğinde adını ve Discord ID\'ni yalnızca ekibimizin girebildiği bir Discord sunucusuna yazarız. Hata kayıtları da oraya düşer. Hepsi 30 gün sonra silinir.',
+                    '**Makro kontrolü.** Basışların makroya benzerse sana bir soru sorarız. Sorunun nedenini, cevabını ve ekibin kararını 30 gün saklarız. Oynaman durdurulduysa bu kayıt, profilini silsen de engel bitene kadar kalır.',
+                    '**Öneriler ve sunucular.** `/suggest` ile yazdığın öneriyi adın ve ID\'nle saklarız. Mineron bir sunucuya eklenince veya çıkarılınca sunucunun adını, üye sayısını ve sahibinin ID\'sini de yazarız.',
                 ]]],
                 ['Neleri saklamıyoruz', [
                     'Mineron, Discord\'dan mesajlarına erişim istemez. Discord da e-posta adresini, şifreni ve IP adresini Mineron\'la paylaşmaz. Mineron\'da gerçek parayla satılan bir şey olmadığı için ödeme bilgin de bizde yok.',

@@ -181,6 +181,8 @@ Pressing again gets faster at the same pace, and a rebirth or prestige never mak
 
 If you press too early, the note appears inside your card. See your own waits in `/multipliers`.
 
+**No macros:** macros and auto clickers aren't allowed. Now and then the game asks you to name an animal. Answer it and you play on.
+
 ## Garden
 
 Open your garden with `/flower` and choose what to plant. It goes into all of your free plots; you start with 3.
@@ -269,7 +271,7 @@ Every 5 prestiges raise your Prestige Master level, and each level gives somethi
 
 Source: https://mineron.vion.tr/commands
 
-Mineron has 64 commands, but you only need `/play` to start. Almost everything opens from the buttons there, the commands are shortcuts. The [guide](https://mineron.vion.tr/guide) explains how the game works.
+Mineron has 65 commands, but you only need `/play` to start. Almost everything opens from the buttons there, the commands are shortcuts. The [guide](https://mineron.vion.tr/guide) explains how the game works.
 
 ## Game
 
@@ -375,6 +377,7 @@ Mineron has 64 commands, but you only need `/play` to start. Almost everything o
 - `/help`: See all commands.
 - `/invite`: Add the bot to your own server.
 - `/statistics`: See the bot's servers, players and ping.
+- `/suggest`: Send us your idea for the bot. (suggestion: Your idea)
 - `/support`: Join the Mineron server: get help and sell for 10% more.
 
 ---
@@ -382,7 +385,7 @@ Mineron has 64 commands, but you only need `/play` to start. Almost everything o
 # Privacy Policy
 
 Source: https://mineron.vion.tr/privacy
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 Mineron is a game bot on Discord. This page explains what we store when you play, why we need it and how you can delete it.
 
@@ -402,6 +405,9 @@ Mineron is a game bot on Discord. This page explains what we store when you play
 - **Notifications, if you turn them on.** What you want to hear about and the language we write to you in.
 - **Server settings.** When an admin uses `/gambling`, we store the server's ID and whether the betting games are on.
 - **Error records.** When something breaks, our server writes down what went wrong. The record can include a command name or a Discord ID. Newer records push out the old ones.
+- **Game records.** When you start playing, delete your profile, rebirth or prestige, found a clan, pray or curse, we write your name and Discord ID to a Discord server that only our team can enter. Error records go there too. All of them are deleted after 30 days.
+- **Macro checks.** If your presses look like a macro, we ask you a question. We keep the reason, your answer and our team's decision for 30 days. If we stopped you from playing, this record stays until the block ends, even if you delete your profile.
+- **Suggestions and servers.** We keep what you send with `/suggest` together with your name and ID. When Mineron is added to or removed from a server, we also write down the server's name, its member count and its owner's ID.
 
 ## What we don't store
 
@@ -665,6 +671,8 @@ Aynı düğmenin beklemesi de aynı hızla kısalır, rebirth veya prestij atın
 
 Erken basarsan uyarı kartının içinde çıkar. Kendi sürelerini `/multipliers` ile görürsün.
 
+**Makro yok:** Makro ve oto-tıklayıcı yasak. Oyun arada bir sana bir hayvanın adını sorar, cevaplayınca kaldığın yerden devam edersin.
+
 ## Bahçe
 
 `/flower` ile bahçeni aç ve ekeceğin çiçeği seç. Bütün boş yerlere o ekilir, başta 3 yerin var.
@@ -753,7 +761,7 @@ Her 5 prestijde Prestige Master seviyen artar, her seviye yeni bir şey verir: `
 
 Kaynak: https://mineron.vion.tr/tr/commands
 
-Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey oradaki düğmelerden açılır, komutlar kestirme yoldur. Oyunun nasıl işlediğini [rehber](https://mineron.vion.tr/tr/guide) anlatır.
+Mineron'da 65 komut var ama başlamak için `/play` yeter. Neredeyse her şey oradaki düğmelerden açılır, komutlar kestirme yoldur. Oyunun nasıl işlediğini [rehber](https://mineron.vion.tr/tr/guide) anlatır.
 
 ## Oyun
 
@@ -859,6 +867,7 @@ Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey or
 - `/help`: Bütün komutları gör.
 - `/invite`: Botu kendi sunucuna ekle.
 - `/statistics`: Botun sunucu, oyuncu ve gecikme bilgilerini gör.
+- `/suggest`: Bot için önerini bize gönder. (suggestion: Önerin)
 - `/support`: Mineron sunucusuna katıl: yardım al, %10 daha pahalıya sat.
 
 ---
@@ -866,7 +875,7 @@ Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey or
 # Gizlilik Politikası
 
 Kaynak: https://mineron.vion.tr/tr/privacy
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri sakladığımızı, bunlara neden ihtiyacımız olduğunu ve nasıl silebileceğini anlatıyoruz.
 
@@ -886,6 +895,9 @@ Mineron, Discord'da çalışan bir oyun botu. Bu sayfada, oynarken neleri saklad
 - **Açtıysan bildirimlerin.** Nelerden haber almak istediğin ve sana hangi dilde yazacağımız.
 - **Sunucu ayarları.** Bir yönetici `/gambling` kullanınca sunucunun ID'sini ve bahis oyunlarının açık olup olmadığını saklarız.
 - **Hata kayıtları.** Bir şey bozulduğunda sunucumuz neyin ters gittiğini yazar. Kayıtta komutun adı veya bir Discord ID'si bulunabilir. Yeni kayıtlar geldikçe eskiler silinir.
+- **Oyun kayıtları.** Oyuna başladığında, profilini sildiğinde, rebirth veya prestij attığında, klan kurduğunda, dua veya lanet ettiğinde adını ve Discord ID'ni yalnızca ekibimizin girebildiği bir Discord sunucusuna yazarız. Hata kayıtları da oraya düşer. Hepsi 30 gün sonra silinir.
+- **Makro kontrolü.** Basışların makroya benzerse sana bir soru sorarız. Sorunun nedenini, cevabını ve ekibin kararını 30 gün saklarız. Oynaman durdurulduysa bu kayıt, profilini silsen de engel bitene kadar kalır.
+- **Öneriler ve sunucular.** `/suggest` ile yazdığın öneriyi adın ve ID'nle saklarız. Mineron bir sunucuya eklenince veya çıkarılınca sunucunun adını, üye sayısını ve sahibinin ID'sini de yazarız.
 
 ## Neleri saklamıyoruz
 
