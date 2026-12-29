@@ -217,10 +217,10 @@ In the **Duo Adventure** you and your partner (`/partner`) play for one score.
 
 **Branches:** pick one of 8 branches that fits how you play, such as Fishing or Selling: `/branch`. It levels up as you do its work, with no limit, and some of its rewards stay even after you switch.
 **Talismans:** they come with prestiges. Wear the ones that help you in `/talisman` and merge three into a better one.
-**Karma:** `/pray` gives 10 once a day. Choose what it is used for in `/karma`.
+**Karma:** every 24 hours `/pray` gives 10 to you or a friend, and `/curse` takes 10 from a rival. Choose its use in `/karma`.
 **Perfect sale:** selling again a few seconds after a sale pays more. The rhythm and the bonus of the day: `/perfect`.
 
-Everything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. If you want a direct message when your flowers, storage or rewards are ready, turn it on in `/notifications`.
+Everything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. To get a direct message when flowers, storage or rewards are ready, use `/notifications`.
 
 ## Clans
 
@@ -351,8 +351,8 @@ Mineron has 64 commands, but you only need `/play` to start. Almost everything o
 
 - `/blackjack`: Play blackjack against the dealer. (bet: How much to bet (default: choose with buttons))
 - `/coinflip`: Bet your money on a coin flip. (side: Your guess (default: choose with buttons); bet: How much to bet (default: choose with buttons))
-- `/curse`: Cast a curse and add to your curse count.
-- `/pray`: Pray and get karma once a day.
+- `/curse`: Curse a player: they lose 10 karma. Once every 24 hours. (user: Who to curse)
+- `/pray`: Pray for 10 karma, for yourself or another player. Once every 24 hours. (user: Who to pray for, leave empty for yourself)
 - `/slot`: Bet your money on the slot machine. (bet: How much to bet (default: show the payouts))
 
 ## Profile
@@ -701,7 +701,7 @@ Etkinlikteki ilk rebirth'ün, profilinde hep kalan bir rozet kazandırır. Etkin
 
 **Dallar:** Balıkçılık veya Satış gibi 8 daldan oynayışına uyanı seç: `/branch`. O dalın işini yaptıkça sınırsız gelişir, bazı ödülleri dalını değiştirsen de sende kalır.
 **Tılsımlar:** prestijle gelir. İşine yarayanı `/talisman` içinde takar, üç tanesini birleştirip daha iyisini yaparsın.
-**Karma:** `/pray` günde bir kez 10 karma verir. Neye harcanacağını `/karma` içinde seçersin.
+**Karma:** 24 saatte bir `/pray` sana veya arkadaşına 10 karma verir, `/curse` rakibinden 10 götürür. Neye harcanacağını `/karma` içinde seçersin.
 **Kusursuz satış:** satıştan birkaç saniye sonra yeniden satarsan daha çok kazanırsın. Temposu ve günün bonusu: `/perfect`.
 
 Sende olan her şey `/inventory` içinde, bonuslarının nereden geldiği `/multipliers` içinde. Oyunu `/settings` ile kendine göre ayarlarsın. Çiçeklerin, depon veya ödüllerin hazır olunca özel mesaj almak istersen `/notifications` ile açarsın.
@@ -835,8 +835,8 @@ Mineron'da 64 komut var ama başlamak için `/play` yeter. Neredeyse her şey or
 
 - `/blackjack`: Krupiyeye karşı oyun paranla blackjack oyna. (bet: Bahis miktarı (boş bırakırsan butonla seçersin))
 - `/coinflip`: Yazı turada oyun paranla bahis yap. (side: Tahminin (boş bırakırsan butonla seçersin); bet: Bahis miktarı (boş bırakırsan butonla seçersin))
-- `/curse`: Lanet oku, lanet sayını artır.
-- `/pray`: Dua et, günde bir kez karma kazan.
+- `/curse`: Bir oyuncuyu lanetle, 10 karması gitsin. 24 saatte bir kez. (user: Kimi lanetleyeceksin)
+- `/pray`: Kendine veya bir oyuncuya dua et, 10 karma gelsin. 24 saatte bir kez. (user: Kime dua edeceksin, boş bırakırsan kendine)
 - `/slot`: Slot makinesinde oyun paranla bahis yap. (bet: Bahis miktarı (boş bırakırsan kazanç tablosu))
 
 ## Profil

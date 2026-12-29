@@ -55,7 +55,7 @@
    {
     "id": "branches",
     "name": "Branches, talismans and karma",
-    "text": "**Branches:** pick one of 8 branches that fits how you play, such as Fishing or Selling: `/branch`. It levels up as you do its work, with no limit, and some of its rewards stay even after you switch.\n**Talismans:** they come with prestiges. Wear the ones that help you in `/talisman` and merge three into a better one.\n**Karma:** `/pray` gives 10 once a day. Choose what it is used for in `/karma`.\n**Perfect sale:** selling again a few seconds after a sale pays more. The rhythm and the bonus of the day: `/perfect`.\n\nEverything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. If you want a direct message when your flowers, storage or rewards are ready, turn it on in `/notifications`."
+    "text": "**Branches:** pick one of 8 branches that fits how you play, such as Fishing or Selling: `/branch`. It levels up as you do its work, with no limit, and some of its rewards stay even after you switch.\n**Talismans:** they come with prestiges. Wear the ones that help you in `/talisman` and merge three into a better one.\n**Karma:** every 24 hours `/pray` gives 10 to you or a friend, and `/curse` takes 10 from a rival. Choose its use in `/karma`.\n**Perfect sale:** selling again a few seconds after a sale pays more. The rhythm and the bonus of the day: `/perfect`.\n\nEverything you own is in `/inventory`, where your bonuses come from is in `/multipliers`, and you can set up the game in `/settings`. To get a direct message when flowers, storage or rewards are ready, use `/notifications`."
    },
    {
     "id": "clans",
@@ -137,7 +137,7 @@
    {
     "id": "branches",
     "name": "Dallar, tılsımlar ve karma",
-    "text": "**Dallar:** Balıkçılık veya Satış gibi 8 daldan oynayışına uyanı seç: `/branch`. O dalın işini yaptıkça sınırsız gelişir, bazı ödülleri dalını değiştirsen de sende kalır.\n**Tılsımlar:** prestijle gelir. İşine yarayanı `/talisman` içinde takar, üç tanesini birleştirip daha iyisini yaparsın.\n**Karma:** `/pray` günde bir kez 10 karma verir. Neye harcanacağını `/karma` içinde seçersin.\n**Kusursuz satış:** satıştan birkaç saniye sonra yeniden satarsan daha çok kazanırsın. Temposu ve günün bonusu: `/perfect`.\n\nSende olan her şey `/inventory` içinde, bonuslarının nereden geldiği `/multipliers` içinde. Oyunu `/settings` ile kendine göre ayarlarsın. Çiçeklerin, depon veya ödüllerin hazır olunca özel mesaj almak istersen `/notifications` ile açarsın."
+    "text": "**Dallar:** Balıkçılık veya Satış gibi 8 daldan oynayışına uyanı seç: `/branch`. O dalın işini yaptıkça sınırsız gelişir, bazı ödülleri dalını değiştirsen de sende kalır.\n**Tılsımlar:** prestijle gelir. İşine yarayanı `/talisman` içinde takar, üç tanesini birleştirip daha iyisini yaparsın.\n**Karma:** 24 saatte bir `/pray` sana veya arkadaşına 10 karma verir, `/curse` rakibinden 10 götürür. Neye harcanacağını `/karma` içinde seçersin.\n**Kusursuz satış:** satıştan birkaç saniye sonra yeniden satarsan daha çok kazanırsın. Temposu ve günün bonusu: `/perfect`.\n\nSende olan her şey `/inventory` içinde, bonuslarının nereden geldiği `/multipliers` içinde. Oyunu `/settings` ile kendine göre ayarlarsın. Çiçeklerin, depon veya ödüllerin hazır olunca özel mesaj almak istersen `/notifications` ile açarsın."
    },
    {
     "id": "clans",
@@ -910,18 +910,34 @@
     {
      "name": "curse",
      "text": {
-      "en": "Cast a curse and add to your curse count.",
-      "tr": "Lanet oku, lanet sayını artır."
+      "en": "Curse a player: they lose 10 karma. Once every 24 hours.",
+      "tr": "Bir oyuncuyu lanetle, 10 karması gitsin. 24 saatte bir kez."
      },
-     "options": []
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Who to curse",
+        "tr": "Kimi lanetleyeceksin"
+       }
+      }
+     ]
     },
     {
      "name": "pray",
      "text": {
-      "en": "Pray and get karma once a day.",
-      "tr": "Dua et, günde bir kez karma kazan."
+      "en": "Pray for 10 karma, for yourself or another player. Once every 24 hours.",
+      "tr": "Kendine veya bir oyuncuya dua et, 10 karma gelsin. 24 saatte bir kez."
      },
-     "options": []
+     "options": [
+      {
+       "name": "user",
+       "text": {
+        "en": "Who to pray for, leave empty for yourself",
+        "tr": "Kime dua edeceksin, boş bırakırsan kendine"
+       }
+      }
+     ]
     },
     {
      "name": "slot",
