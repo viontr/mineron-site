@@ -103,6 +103,7 @@ const PAGES = {
                     '**Error records.** When something breaks, our server writes down what went wrong. The record can include a command name or a Discord ID. Newer records push out the old ones.',
                     '**Game records.** When you start playing, delete your profile, rebirth or prestige, found a clan, pray or curse, we write your name and Discord ID to a Discord server that only our team can enter. Error records go there too. All of them are deleted after 30 days.',
                     '**Macro checks.** If your presses look like a macro, we ask you a question. We keep the reason, your answer and our team\'s decision for 30 days. If we stopped you from playing, this record stays until the block ends, even if you delete your profile.',
+                    '**Unusual gains.** If you earn an unusually large amount at once or rebirth very quickly, our team gets a note with your name, your Discord ID and what you earned. We don\'t ask you anything and you can keep playing. We keep this record for 30 days too.',
                     '**Suggestions and servers.** We keep what you send with `/suggest` together with your name and ID. When Mineron is added to or removed from a server, we also write down the server\'s name, its member count and its owner\'s ID.',
                 ]]],
                 ['What we don\'t store', [
@@ -119,6 +120,7 @@ const PAGES = {
                 ], 'We don\'t give your game data to anyone else unless the law requires it.']],
                 ['How long we keep it', [
                     'We keep your profile until you delete it, so your progress is still there when you come back after a long break. A clan is deleted when its last member leaves, and parties end on their own.',
+                    'We back up the game every night. The backups are on our server and in our Google Drive account, and only our team can open them.',
                     'After you delete your profile, a copy can stay in an older backup until we delete that backup. We only use backups to recover from a failure.',
                 ]],
                 ['Deleting your data', [
@@ -160,6 +162,7 @@ const PAGES = {
                     '**Hata kayıtları.** Bir şey bozulduğunda sunucumuz neyin ters gittiğini yazar. Kayıtta komutun adı veya bir Discord ID\'si bulunabilir. Yeni kayıtlar geldikçe eskiler silinir.',
                     '**Oyun kayıtları.** Oyuna başladığında, profilini sildiğinde, rebirth veya prestij attığında, klan kurduğunda, dua veya lanet ettiğinde adını ve Discord ID\'ni yalnızca ekibimizin girebildiği bir Discord sunucusuna yazarız. Hata kayıtları da oraya düşer. Hepsi 30 gün sonra silinir.',
                     '**Makro kontrolü.** Basışların makroya benzerse sana bir soru sorarız. Sorunun nedenini, cevabını ve ekibin kararını 30 gün saklarız. Oynaman durdurulduysa bu kayıt, profilini silsen de engel bitene kadar kalır.',
+                    '**Olağan dışı kazançlar.** Bir seferde alışılmadık kadar çok kazanırsan veya çok hızlı rebirth atarsan ekibimize adın, Discord ID\'n ve kazancınla birlikte haber gider. Sana bir şey sorulmaz, oynamaya devam edersin. Bu kaydı da 30 gün saklarız.',
                     '**Öneriler ve sunucular.** `/suggest` ile yazdığın öneriyi adın ve ID\'nle saklarız. Mineron bir sunucuya eklenince veya çıkarılınca sunucunun adını, üye sayısını ve sahibinin ID\'sini de yazarız.',
                 ]]],
                 ['Neleri saklamıyoruz', [
@@ -176,6 +179,7 @@ const PAGES = {
                 ], 'Yasa zorunlu tutmadıkça oyundaki verilerini başka kimseye vermeyiz.']],
                 ['Ne kadar süre saklıyoruz', [
                     'Profilini sen silene kadar saklarız. Böylece uzun bir aradan sonra döndüğünde ilerlemeni yerinde bulursun. Son üyesi ayrılan klan silinir, partiler de kendiliğinden biter.',
+                    'Oyunun kayıtlarını her gece yedekliyoruz. Yedekler sunucumuzda ve Google Drive hesabımızda durur, onları yalnızca ekibimiz açabilir.',
                     'Profilini sildikten sonra eski bir yedekte kopyası kalabilir, o yedeği sildiğimizde o da gider. Yedekleri yalnızca bir arızadan sonra oyunu geri getirmek için kullanırız.',
                 ]],
                 ['Verilerini silmek', [
