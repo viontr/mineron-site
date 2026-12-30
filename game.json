@@ -65,7 +65,7 @@
    {
     "id": "together",
     "name": "World boss, party and VIP",
-    "text": "**World boss:** every rebirth and prestige in Mineron hits the same boss: `/worldboss`. When it falls, everyone sells for x2 for 24 hours.\n**Party:** team up with up to 5 players for a while with `/party invite`. You wait less for fish and help each other's Fishing branch.\n**Partner:** pick one player with `/partner`. You both sell for 5% more until one of you leaves.\n**VIP:** 10 crowns give 3 days of faster digging and daily extras: `/vip`. The first 3 days are free."
+    "text": "**World boss:** every rebirth and prestige in Mineron hits the same boss: `/worldboss`. When it falls, everyone sells for x2 for 24 hours.\n**Party:** team up with up to 5 players for a while with `/party invite`. You wait less for fish and help each other's Fishing branch.\n**Partner:** pick one player with `/partner`. You both sell for 5% more until one of you leaves.\n**VIP:** 10 crowns give 3 days of faster digging, auto-sell and daily extras: `/vip`. With **auto-sell**, digging goes on at 25% speed when your storage is full and those blocks sell on their own. The money comes with your next sale. The first 3 days are free."
    },
    {
     "id": "games",
@@ -147,7 +147,7 @@
    {
     "id": "together",
     "name": "Dünya boss'u, parti ve VIP",
-    "text": "**Dünya boss'u:** Mineron'daki her rebirth ve prestij aynı boss'a vurur: `/worldboss`. Yenilince herkes 24 saat boyunca x2 fiyata satar.\n**Parti:** `/party invite` ile bir süreliğine en fazla 5 kişilik takım kurarsın. Balık için daha az bekler, birbirinizin Balıkçılık dalını geliştirirsiniz.\n**Ortak:** `/partner` ile bir oyuncu seçersin. Biriniz ayrılana kadar ikiniz de %5 pahalıya satarsınız.\n**VIP:** 10 taca 3 gün daha hızlı kazı ve günlük ekler: `/vip`. İlk 3 gün bedava."
+    "text": "**Dünya boss'u:** Mineron'daki her rebirth ve prestij aynı boss'a vurur: `/worldboss`. Yenilince herkes 24 saat boyunca x2 fiyata satar.\n**Parti:** `/party invite` ile bir süreliğine en fazla 5 kişilik takım kurarsın. Balık için daha az bekler, birbirinizin Balıkçılık dalını geliştirirsiniz.\n**Ortak:** `/partner` ile bir oyuncu seçersin. Biriniz ayrılana kadar ikiniz de %5 pahalıya satarsınız.\n**VIP:** 10 taca 3 gün daha hızlı kazı, otomatik satış ve günlük ekler: `/vip`. **Otomatik satış** açıkken depon dolunca kazı durmaz, %25 hızla sürer ve çıkan bloklar kendiliğinden satılır. Parası sıradaki satışında gelir. İlk 3 gün bedava."
    },
    {
     "id": "games",
