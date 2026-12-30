@@ -10,7 +10,7 @@
 - How it is played: slash commands, and mostly the buttons on one panel. It works on computers and phones, with nothing to install
 - Offline progress: the miner digs until the storage is full, then waits for you to sell
 - Progress: one profile per Discord account, the same on every server that has Mineron
-- Content: 9 dimensions, 49 animals, 8 branches, 14 talismans, 14 crystals, fishing, a garden, daily quests, crates, rebirth and prestige
+- Content: 9 dimensions, 86 animals, 8 branches, 14 talismans, 14 crystals, fishing, a garden, daily quests, crates, rebirth and prestige
 - Playing together: clans with weekly bosses and a shared farm, a world boss, parties, partners, a weekly race, event weeks and leaderboards
 - Languages: Turkish when your Discord is in Turkish, English in every other language. Command names are always in English
 - Permissions: view channels, send messages, embed links and use external emojis. It can't read messages

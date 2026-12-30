@@ -10,7 +10,7 @@
 - How it is played: slash commands, and mostly the buttons on one panel. It works on computers and phones, with nothing to install
 - Offline progress: the miner digs until the storage is full, then waits for you to sell
 - Progress: one profile per Discord account, the same on every server that has Mineron
-- Content: 9 dimensions, 49 animals, 8 branches, 14 talismans, 14 crystals, fishing, a garden, daily quests, crates, rebirth and prestige
+- Content: 9 dimensions, 86 animals, 8 branches, 14 talismans, 14 crystals, fishing, a garden, daily quests, crates, rebirth and prestige
 - Playing together: clans with weekly bosses and a shared farm, a world boss, parties, partners, a weekly race, event weeks and leaderboards
 - Languages: Turkish when your Discord is in Turkish, English in every other language. Command names are always in English
 - Permissions: view channels, send messages, embed links and use external emojis. It can't read messages
@@ -56,7 +56,7 @@ A better pickaxe digs faster, and a bigger storage lets you stay away longer. Th
 
 ## While your miner works
 
-- Go hunting: There are 49 animals to catch with `/hunt`. Each one gives a small bonus that stays forever.
+- Go hunting: There are 86 animals to catch with `/hunt`. Each one gives a small bonus that stays forever.
 - Go fishing: What you catch with `/fish` is sold right away. Sometimes you pull up a treasure too.
 - Grow a garden: Plant flowers with `/flower`. They never wither, so harvest whenever you like.
 
@@ -134,9 +134,9 @@ Join the Mineron server with `/support`: while you are in it, you sell for 10% m
 
 The blue upgrade button in your camp spends as much as you can afford. To pick the number of levels yourself, use `/upgrade`. Levels have no limit.
 
-**Your level** goes up as you sell blocks and improves your mine: new ores appear and the valuable ones show up more often. See the chances with `/ores`. Some levels also give a crate. It never goes down, and every rebirth and prestige asks you for a higher level.
+**Your level** goes up as you sell blocks and improves your mine: new blocks appear and the valuable ones show up more often. You dig up everything a place has, from dirt, wood and leaves to diamonds. See the chances with `/ores`. Some levels also give a crate. It never goes down, and every rebirth and prestige asks you for a higher level.
 
-**Dimensions:** the ores of a new dimension are worth more. Each one asks for a pickaxe level and a level of yours. Once it is open you choose where to dig: `/dimensions`.
+**Dimensions:** every dimension has its own blocks, and those of a new one are worth more. Each one asks for a pickaxe level and a level of yours. Once it is open you choose where to dig: `/dimensions`.
 
 ## Crates and boosters
 
@@ -251,7 +251,7 @@ Server admins can turn these games off with `/gambling`.
 
 ## Rebirth
 
-Your first `/rebirth` needs your pickaxe and your storage at level 100, yourself at level 30, and **$3M** in your pocket. Upgrades spend your money, so stop upgrading once your pickaxe and storage are ready. You see what is left in `/rebirth`, or in `/play` under **Your journey**.
+Your first `/rebirth` needs your pickaxe and your storage at level 100, yourself at level 42, and **$3M** in your pocket. Upgrades spend your money, so stop upgrading once your pickaxe and storage are ready. Crates and sell price boosters bring the money sooner, but your own level only goes up with the blocks you sell. You see what is left in `/rebirth`, or in `/play` under **Your journey**.
 
 Your money drops to 0, your pickaxe and your storage go back to the start, but you sell everything for 25% more, forever. Your level, open dimensions, crates, boosters, animals and your garden stay.
 Each rebirth asks for more than the last. After every 5 rebirths you need a prestige: rebirth 6 opens only after your first `/prestige`. Compare yourself with others in `/top`, some of its lists start over every Monday. The lists refresh every 5 minutes.
@@ -550,7 +550,7 @@ Kazman geliştikçe daha hızlı kazarsın, depon büyüdükçe daha uzun süre 
 
 ## Madencin çalışırken
 
-- Ava çık: `/hunt` ile yakalayabileceğin 49 hayvan var. Her biri sana hiç gitmeyen küçük bir bonus verir.
+- Ava çık: `/hunt` ile yakalayabileceğin 86 hayvan var. Her biri sana hiç gitmeyen küçük bir bonus verir.
 - Balık tut: `/fish` ile tuttuğun balık hemen satılır. Bazen oltaya hazine de takılır.
 - Bahçe yetiştir: `/flower` ile çiçek ek. Çiçekler solmaz, istediğin zaman toplarsın.
 
@@ -628,9 +628,9 @@ Neyin hazır olduğunu ve gerisine ne kadar kaldığını `/checklist` gösterir
 
 Kamptaki mavi yükseltme düğmesi paranın yettiği kadar yükseltir. Kaç seviye olacağını kendin seçmek için `/upgrade` kullan. Seviye sınırı yok.
 
-**Senin seviyen** blok sattıkça artar ve madenini geliştirir: yeni madenler çıkar, değerli olanlar sıklaşır. Oranları `/ores` gösterir. Bazı seviyelerde kasa da kazanırsın. Seviyen hiç sıfırlanmaz, her rebirth ve prestij senden daha yüksek bir seviye ister.
+**Senin seviyen** blok sattıkça artar ve madenini geliştirir: yeni bloklar çıkar, değerli olanlar sıklaşır. Topraktan, odundan ve yapraktan elmasa kadar o yerde ne varsa kazarsın. Oranları `/ores` gösterir. Bazı seviyelerde kasa da kazanırsın. Seviyen hiç sıfırlanmaz, her rebirth ve prestij senden daha yüksek bir seviye ister.
 
-**Boyutlar:** yeni boyutun madenleri daha değerlidir. Her biri belli bir kazma seviyesi ve belli bir seviye ister. Açılınca nerede kazacağını sen seçersin: `/dimensions`.
+**Boyutlar:** her boyutun kendi blokları vardır, yenisininkiler daha değerlidir. Her biri belli bir kazma seviyesi ve belli bir seviye ister. Açılınca nerede kazacağını sen seçersin: `/dimensions`.
 
 ## Kasalar ve güçlendirmeler
 
@@ -745,7 +745,7 @@ Sunucu yöneticileri bu oyunları `/gambling` ile kapatabilir.
 
 ## Rebirth
 
-İlk `/rebirth` için kazman da depon da 100. seviye olmalı, sen 30. seviyeye ulaşmalı ve cebinde **$3M** biriktirmelisin. Yükseltmeler paranı harcar, kazman ve depon yetince yükseltmeyi bırakıp para biriktir. Neyin kaldığını `/rebirth` yazınca veya `/play` içinde, **Yolculuğun** bölümünde görürsün.
+İlk `/rebirth` için kazman da depon da 100. seviye olmalı, sen 42. seviyeye ulaşmalı ve cebinde **$3M** biriktirmelisin. Yükseltmeler paranı harcar, kazman ve depon yetince yükseltmeyi bırakıp para biriktir. Kasalar ve satış fiyatı güçlendirmeleri parayı erken getirir ama kendi seviyen yalnızca sattığın bloklarla artar. Neyin kaldığını `/rebirth` yazınca veya `/play` içinde, **Yolculuğun** bölümünde görürsün.
 
 Paran sıfırlanır, kazman ve depon başa döner ama her şeyi kalıcı olarak %25 daha pahalıya satarsın. Seviyen, açtığın boyutlar, kasaların, güçlendirmelerin, hayvanların ve bahçen kalır.
 Her rebirth bir öncekinden daha fazlasını ister. Her 5 rebirth'ten sonra bir prestij gerekir: 6. rebirth ancak ilk `/prestige` ile açılır. Diğer oyuncularla kendini `/top` ile karşılaştırabilirsin, bazı listeleri her pazartesi baştan başlar. Listeler 5 dakikada bir yenilenir.
